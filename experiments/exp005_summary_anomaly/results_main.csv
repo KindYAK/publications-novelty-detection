@@ -1,0 +1,6 @@
+metric,n_test,spearman_r,p_value,golden_high_mean_pct,golden_high_min_pct,golden_low_mean_pct,trash_n_flagged,trash_prec_le19,trash_prec_le9,trash_max_cit
+ideas_maxpool (exp001 ref),2913,0.4039,9.4e-115,81.6,51.1,71.1,1043,89.1,79.5,1506
+ideas_D_M (ref),2913,-0.2266,3.2e-35,67.6,16.2,70.3,1040,70.9,54.3,25776
+ideas_BPI_orig (ref),2913,-0.3556,1.4e-87,60.5,20.6,58.7,1040,71.4,54.1,3229
+"abstract (k=10,mean)",2910,-0.0352,5.8e-02,60.4,14.5,49.4,1039,76.4,57.3,34143
+"summary[novelty/fulltext] (k=10,mean)",2913,-0.1005,5.5e-08,64.0,27.3,58.2,1040,72.8,54.2,5237
