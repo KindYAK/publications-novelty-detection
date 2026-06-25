@@ -1,0 +1,638 @@
+{
+  "cs.CL": {
+    "earth_quaker": [
+      [
+        "1706.03762",
+        2017,
+        "Attention Is All You Need",
+        0.99
+      ],
+      [
+        "1810.04805",
+        2018,
+        "BERT: Pre-training of Deep Bidirectional Transformers for Language Und",
+        0.99
+      ],
+      [
+        "2005.14165",
+        2020,
+        "Language Models are Few-Shot Learners",
+        0.99
+      ],
+      [
+        "1907.11692",
+        2019,
+        "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+        0.96
+      ],
+      [
+        "2203.02155",
+        2022,
+        "Training language models to follow instructions with human feedback",
+        0.92
+      ],
+      [
+        "2106.09685",
+        2021,
+        "LoRA: Low-Rank Adaptation of Large Language Models",
+        1.0
+      ],
+      [
+        "2307.09288",
+        2023,
+        "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+        0.85
+      ],
+      [
+        "2305.18290",
+        2023,
+        "Direct Preference Optimization: Your Language Model is Secretly a Rewa",
+        0.96
+      ]
+    ],
+    "popular_derivative": [
+      [
+        "1607.04606",
+        2016,
+        "Enriching Word Vectors with Subword Information",
+        0.89
+      ],
+      [
+        "1908.10084",
+        2019,
+        "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+        0.77
+      ],
+      [
+        "2009.03300",
+        2020,
+        "Measuring Massive Multitask Language Understanding",
+        0.75
+      ],
+      [
+        "1804.07461",
+        2018,
+        "GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Languag",
+        0.87
+      ],
+      [
+        "1606.05250",
+        2016,
+        "SQuAD: 100,000+ Questions for Machine Comprehension of Text",
+        0.83
+      ],
+      [
+        "2004.05150",
+        2020,
+        "Longformer: The Long-Document Transformer",
+        0.87
+      ],
+      [
+        "1910.01108",
+        2019,
+        "DistilBERT, a distilled version of BERT: smaller, faster, cheaper and ",
+        0.98
+      ],
+      [
+        "2010.11934",
+        2020,
+        "mT5: A massively multilingual pre-trained text-to-text transformer",
+        0.71
+      ]
+    ],
+    "forgotten_pioneer_candidates": [
+      [
+        "1808.01426",
+        2018,
+        "Abstractive Summarization Improved by WordNet-based Extractive Sentenc",
+        1.0,
+        0.06
+      ],
+      [
+        "2008.10820",
+        2020,
+        "Simple Unsupervised Similarity-Based Aspect Extraction",
+        1.0,
+        0.3
+      ],
+      [
+        "2005.01027",
+        2020,
+        "A Position Aware Decay Weighted Network for Aspect based Sentiment Ana",
+        1.0,
+        0.17
+      ],
+      [
+        "1909.10599",
+        2019,
+        "Multi-stage Pretraining for Abstractive Summarization",
+        1.0,
+        0.23
+      ],
+      [
+        "2002.05104",
+        2020,
+        "Component Analysis for Visual Question Answering Architectures",
+        1.0,
+        0.17
+      ],
+      [
+        "1909.00325",
+        2019,
+        "Repurposing Decoder-Transformer Language Models for Abstractive Summar",
+        1.0,
+        0.2
+      ]
+    ],
+    "ordinary": [
+      [
+        "1704.04550",
+        2017,
+        "Distributional Modeling on a Diet: One-shot Word Learning from Text On"
+      ],
+      [
+        "2311.06729",
+        2023,
+        "Comprehending Lexical and Affective Ontologies in the Demographically "
+      ],
+      [
+        "1804.08094",
+        2018,
+        "IIIDYT at SemEval-2018 Task 3: Irony detection in English tweets"
+      ],
+      [
+        "2311.01817",
+        2023,
+        "Mitigating Framing Bias with Polarity Minimization Loss"
+      ]
+    ]
+  },
+  "cs.CV": {
+    "earth_quaker": [
+      [
+        "2103.00020",
+        2021,
+        "Learning Transferable Visual Models From Natural Language Supervision",
+        0.77
+      ],
+      [
+        "2304.02643",
+        2023,
+        "Segment Anything",
+        0.97
+      ],
+      [
+        "2002.05709",
+        2020,
+        "A Simple Framework for Contrastive Learning of Visual Representations",
+        0.96
+      ],
+      [
+        "2304.08485",
+        2023,
+        "Visual Instruction Tuning",
+        0.96
+      ],
+      [
+        "2103.14030",
+        2021,
+        "Swin Transformer: Hierarchical Vision Transformer using Shifted Window",
+        0.81
+      ],
+      [
+        "2005.12872",
+        2020,
+        "End-to-End Object Detection with Transformers",
+        0.98
+      ],
+      [
+        "2301.12597",
+        2023,
+        "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image En",
+        0.79
+      ],
+      [
+        "1911.05722",
+        2019,
+        "Momentum Contrast for Unsupervised Visual Representation Learning",
+        0.7
+      ]
+    ],
+    "popular_derivative": [
+      [
+        "1709.01507",
+        2017,
+        "Squeeze-and-Excitation Networks",
+        0.47
+      ],
+      [
+        "1905.11946",
+        2019,
+        "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networ",
+        0.45
+      ],
+      [
+        "1801.04381",
+        2018,
+        "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+        0.2
+      ],
+      [
+        "2004.10934",
+        2020,
+        "YOLOv4: Optimal Speed and Accuracy of Object Detection",
+        0.45
+      ],
+      [
+        "2201.03545",
+        2022,
+        "A ConvNet for the 2020s",
+        0.82
+      ],
+      [
+        "1612.03144",
+        2016,
+        "Feature Pyramid Networks for Object Detection",
+        0.9
+      ],
+      [
+        "1910.03151",
+        2019,
+        "ECA-Net: Efficient Channel Attention for Deep Convolutional Neural Net",
+        0.66
+      ],
+      [
+        "1908.07919",
+        2019,
+        "Deep High-Resolution Representation Learning for Visual Recognition",
+        0.68
+      ]
+    ],
+    "forgotten_pioneer_candidates": [
+      [
+        "1812.01819",
+        2018,
+        "An Embarrassingly Simple Approach for Knowledge Distillation",
+        1.0,
+        0.16
+      ],
+      [
+        "1806.01260",
+        2018,
+        "Digging Into Self-Supervised Monocular Depth Estimation",
+        1.0,
+        0.19
+      ],
+      [
+        "1606.08390",
+        2016,
+        "Revisiting Visual Question Answering Baselines",
+        1.0,
+        0.03
+      ],
+      [
+        "2103.15467",
+        2021,
+        "Category-Adaptive Domain Adaptation for Semantic Segmentation",
+        1.0,
+        0.21
+      ],
+      [
+        "1909.01028",
+        2019,
+        "Unsupervised Video Depth Estimation Based on Ego-motion and Disparity ",
+        1.0,
+        0.18
+      ],
+      [
+        "2003.08934",
+        2020,
+        "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+        1.0,
+        0.03
+      ]
+    ],
+    "ordinary": [
+      [
+        "2310.15741",
+        2023,
+        "Interpretable Medical Image Classification using Prototype Learning an"
+      ],
+      [
+        "2201.02991",
+        2022,
+        "A Survey on Face Recognition Systems"
+      ],
+      [
+        "2301.09452",
+        2023,
+        "Fast and robust single particle reconstruction in 3D fluorescence micr"
+      ],
+      [
+        "2002.11061",
+        2020,
+        "Ground Texture Based Localization Using Compact Binary Descriptors"
+      ]
+    ]
+  },
+  "cs.LG": {
+    "earth_quaker": [
+      [
+        "2010.11929",
+        2020,
+        "An Image is Worth 16x16 Words: Transformers for Image Recognition at S",
+        0.94
+      ],
+      [
+        "1807.03748",
+        2018,
+        "Representation Learning with Contrastive Predictive Coding",
+        0.94
+      ],
+      [
+        "2312.00752",
+        2023,
+        "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+        0.97
+      ],
+      [
+        "2408.00714",
+        2024,
+        "SAM 2: Segment Anything in Images and Videos",
+        0.19
+      ],
+      [
+        "1812.04948",
+        2018,
+        "A Style-Based Generator Architecture for Generative Adversarial Networ",
+        0.85
+      ],
+      [
+        "2010.02502",
+        2020,
+        "Denoising Diffusion Implicit Models",
+        0.99
+      ],
+      [
+        "2303.11366",
+        2023,
+        "Reflexion: Language Agents with Verbal Reinforcement Learning",
+        0.93
+      ],
+      [
+        "1707.06347",
+        2017,
+        "Proximal Policy Optimization Algorithms",
+        0.99
+      ]
+    ],
+    "popular_derivative": [
+      [
+        "1603.02754",
+        2016,
+        "XGBoost: A Scalable Tree Boosting System",
+        0.4
+      ],
+      [
+        "1912.01703",
+        2019,
+        "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+        0.01
+      ],
+      [
+        "1608.06993",
+        2016,
+        "Densely Connected Convolutional Networks",
+        0.74
+      ],
+      [
+        "2010.16061",
+        2020,
+        "Evaluation: from precision, recall and F-measure to ROC, informedness,",
+        0.11
+      ],
+      [
+        "1802.09477",
+        2018,
+        "Addressing Function Approximation Error in Actor-Critic Methods",
+        0.69
+      ],
+      [
+        "1708.07747",
+        2017,
+        "Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning",
+        0.01
+      ],
+      [
+        "1912.06680",
+        2019,
+        "Dota 2 with Large Scale Deep Reinforcement Learning",
+        0.05
+      ],
+      [
+        "1603.04467",
+        2016,
+        "TensorFlow: Large-Scale Machine Learning on Heterogeneous Distributed ",
+        0.07
+      ]
+    ],
+    "forgotten_pioneer_candidates": [
+      [
+        "2111.02627",
+        2021,
+        "A Personalized Federated Learning Algorithm: an Application in Anomaly",
+        1.0,
+        0.18
+      ],
+      [
+        "2009.06005",
+        2020,
+        "FLaPS: Federated Learning and Privately Scaling",
+        1.0,
+        0.29
+      ],
+      [
+        "1812.05165",
+        2018,
+        "On Distributed Multi-player Multiarmed Bandit Problems in Abruptly Cha",
+        1.0,
+        0.26
+      ],
+      [
+        "2110.15252",
+        2021,
+        "Federated Learning with Heterogeneous Differential Privacy",
+        1.0,
+        0.28
+      ],
+      [
+        "2111.05641",
+        2021,
+        "Parallel Physics-Informed Neural Networks with Bidirectional Balance",
+        1.0,
+        0.23
+      ],
+      [
+        "1803.04008",
+        2018,
+        "Multi-Armed Bandits for Correlated Markovian Environments with Smoothe",
+        1.0,
+        0.28
+      ]
+    ],
+    "ordinary": [
+      [
+        "2210.17213",
+        2022,
+        "Deep Gaussian Process-based Multi-fidelity Bayesian Optimization for S"
+      ],
+      [
+        "2412.05748",
+        2024,
+        "Constrained Control for Autonomous Spacecraft Rendezvous: Learning-Bas"
+      ],
+      [
+        "2303.02599",
+        2023,
+        "Hybrid Y-Net Architecture for Singing Voice Separation"
+      ],
+      [
+        "2602.10326",
+        2026,
+        "Flow Matching with Uncertainty Quantification and Guidance"
+      ]
+    ]
+  },
+  "cs.AI": {
+    "earth_quaker": [
+      [
+        "2303.08774",
+        2023,
+        "GPT-4 Technical Report",
+        0.87
+      ],
+      [
+        "1801.01290",
+        2018,
+        "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learn",
+        0.94
+      ],
+      [
+        "2207.12598",
+        2022,
+        "Classifier-Free Diffusion Guidance",
+        0.25
+      ],
+      [
+        "2005.01643",
+        2020,
+        "Offline Reinforcement Learning: Tutorial, Review, and Perspectives on ",
+        0.96
+      ],
+      [
+        "2305.10601",
+        2023,
+        "Tree of Thoughts: Deliberate Problem Solving with Large Language Model",
+        0.96
+      ],
+      [
+        "2101.03961",
+        2021,
+        "Switch Transformers: Scaling to Trillion Parameter Models with Simple ",
+        0.79
+      ],
+      [
+        "2304.03442",
+        2023,
+        "Generative Agents: Interactive Simulacra of Human Behavior",
+        0.9
+      ],
+      [
+        "2106.01345",
+        2021,
+        "Decision Transformer: Reinforcement Learning via Sequence Modeling",
+        0.91
+      ]
+    ],
+    "popular_derivative": [
+      [
+        "2108.07258",
+        2021,
+        "On the Opportunities and Risks of Foundation Models",
+        0.94
+      ],
+      [
+        "1802.01561",
+        2018,
+        "IMPALA: Scalable Distributed Deep-RL with Importance Weighted Actor-Le",
+        0.6
+      ]
+    ],
+    "forgotten_pioneer_candidates": [
+      [
+        "1608.01856",
+        2016,
+        "The Power of Non-Ground Rules in Answer Set Programming",
+        1.0,
+        0.06
+      ],
+      [
+        "2103.04951",
+        2021,
+        "A Comparative Approach to Explainable Artificial Intelligence Methods ",
+        1.0,
+        0.29
+      ],
+      [
+        "2003.00749",
+        2020,
+        "A general framework for scientifically inspired explanations in AI",
+        1.0,
+        0.05
+      ],
+      [
+        "1705.07429",
+        2017,
+        "Sketched Answer Set Programming",
+        1.0,
+        0.15
+      ],
+      [
+        "2109.08299",
+        2021,
+        "Flexible and Explainable Solutions for Multi-Agent Path Finding Proble",
+        1.0,
+        0.19
+      ],
+      [
+        "1608.08144",
+        2016,
+        "Achievements in Answer Set Programming",
+        1.0,
+        0.23
+      ]
+    ],
+    "ordinary": [
+      [
+        "2501.01242",
+        2025,
+        "An Efficient Attention Mechanism for Sequential Recommendation Tasks: "
+      ],
+      [
+        "2601.17584",
+        2026,
+        "Prompt Driven Development with Claude Code: Building a Complete TUI Fr"
+      ],
+      [
+        "2502.09294",
+        2025,
+        "Indeterminacy in Affective Computing: Considering Meaning and Context "
+      ],
+      [
+        "2305.15220",
+        2023,
+        "Selection for short-term empowerment accelerates the evolution of home"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "n_corpus": 442507,
+  "matched": {
+    "earth_quaker": 97,
+    "popular_derivative": 45,
+    "underrated": 27
+  },
+  "headline_eq_vs_pd_hi_impact": {
+    "n": 140,
+    "n_eq": 96,
+    "n_pd": 44,
+    "auc_citations": 0.635,
+    "auc_originator": 0.758,
+    "auc_blend_loto": 0.732
+  },
+  "headline_per_topic": {
+    "cs.AI": {
+      "auc_orig": 0.5,
+      "auc_cit": 0.525,
+      "n": 12,
+      "n_eq": 10
+    },
+    "cs.CL": {
+      "auc_orig": 0.8,
+      "auc_cit": 0.685,
+      "n": 47,
+      "n_eq": 30
+    },
+    "cs.CV": {
+      "auc_orig": 0.846,
+      "auc_cit": 0.629,
+      "n": 37,
+      "n_eq": 26
+    },
+    "cs.LG": {
+      "auc_orig": 0.729,
+      "auc_cit": 0.564,
+      "n": 44,
+      "n_eq": 30
+    }
+  },
+  "orig_threshold_pct": 0.772,
+  "confusion": {
+    "earth_quaker": {
+      "EARTH-QUAKER": 73,
+      "POPULAR-DERIV": 23,
+      "FORGOTTEN-PION": 1,
+      "ORDINARY": 0
+    },
+    "popular_derivative": {
+      "EARTH-QUAKER": 14,
+      "POPULAR-DERIV": 30,
+      "FORGOTTEN-PION": 1,
+      "ORDINARY": 0
+    },
+    "underrated": {
+      "EARTH-QUAKER": 13,
+      "POPULAR-DERIV": 12,
+      "FORGOTTEN-PION": 0,
+      "ORDINARY": 2
+    }
+  },
+  "hi_impact_cell_recall": {
+    "earth_quaker": 0.76,
+    "popular_derivative": 0.682
+  },
+  "expert_orig_recall": {
+    "median_pct": 0.927,
+    "recall_top10": 0.546,
+    "recall_top25": 0.784
+  }
+}
