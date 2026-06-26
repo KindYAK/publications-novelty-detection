@@ -1,0 +1,686 @@
+{
+  "payload": {
+    "cs.CL": [
+      {
+        "n": 1,
+        "id": "1805.09927",
+        "year": 2018,
+        "title": "Robust Distant Supervision Relation Extraction via Deep Reinforcement Learning"
+      },
+      {
+        "n": 2,
+        "id": "1903.09588",
+        "year": 2019,
+        "title": "Utilizing BERT for Aspect-Based Sentiment Analysis via Constructing Auxiliary Sentence"
+      },
+      {
+        "n": 3,
+        "id": "2009.10795",
+        "year": 2020,
+        "title": "Dataset Cartography: Mapping and Diagnosing Datasets with Training Dynamics"
+      },
+      {
+        "n": 4,
+        "id": "2212.10001",
+        "year": 2022,
+        "title": "Towards Understanding Chain-of-Thought Prompting: An Empirical Study of What Matters"
+      },
+      {
+        "n": 5,
+        "id": "2006.14744",
+        "year": 2020,
+        "title": "Graph Optimal Transport for Cross-Domain Alignment"
+      },
+      {
+        "n": 6,
+        "id": "2202.00217",
+        "year": 2022,
+        "title": "WebFormer: The Web-page Transformer for Structure Information Extraction"
+      },
+      {
+        "n": 7,
+        "id": "2210.14136",
+        "year": 2022,
+        "title": "PolyHope: Two-Level Hope Speech Detection from Tweets"
+      },
+      {
+        "n": 8,
+        "id": "2105.14686",
+        "year": 2021,
+        "title": "Fully Hyperbolic Neural Networks"
+      },
+      {
+        "n": 9,
+        "id": "2202.12575",
+        "year": 2022,
+        "title": "Mining Naturally-occurring Corrections and Paraphrases from Wikipedia's Revision History"
+      },
+      {
+        "n": 10,
+        "id": "1708.07104",
+        "year": 2017,
+        "title": "Automatic Detection of Fake News"
+      },
+      {
+        "n": 11,
+        "id": "2109.10465",
+        "year": 2021,
+        "title": "Scalable and Efficient MoE Training for Multitask Multilingual Models"
+      },
+      {
+        "n": 12,
+        "id": "1809.06683",
+        "year": 2018,
+        "title": "RumourEval 2019: Determining Rumour Veracity and Support for Rumours"
+      },
+      {
+        "n": 13,
+        "id": "2109.11635",
+        "year": 2021,
+        "title": "Revisiting the Uniform Information Density Hypothesis"
+      },
+      {
+        "n": 14,
+        "id": "1705.04304",
+        "year": 2017,
+        "title": "A Deep Reinforced Model for Abstractive Summarization"
+      },
+      {
+        "n": 15,
+        "id": "2210.07558",
+        "year": 2022,
+        "title": "DyLoRA: Parameter Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Ran"
+      },
+      {
+        "n": 16,
+        "id": "1712.05181",
+        "year": 2017,
+        "title": "Rasa: Open Source Language Understanding and Dialogue Management"
+      },
+      {
+        "n": 17,
+        "id": "2110.08420",
+        "year": 2021,
+        "title": "Understanding Dataset Difficulty with $\\mathcal{V}$-Usable Information"
+      },
+      {
+        "n": 18,
+        "id": "2203.08411",
+        "year": 2022,
+        "title": "FormNet: Structural Encoding beyond Sequential Modeling in Form Document Information Extra"
+      },
+      {
+        "n": 19,
+        "id": "2212.13138",
+        "year": 2022,
+        "title": "Large Language Models Encode Clinical Knowledge"
+      },
+      {
+        "n": 20,
+        "id": "2212.08620",
+        "year": 2022,
+        "title": "POTATO: The Portable Text Annotation Tool"
+      },
+      {
+        "n": 21,
+        "id": "1904.11679",
+        "year": 2019,
+        "title": "Fake News Early Detection: An Interdisciplinary Study"
+      },
+      {
+        "n": 22,
+        "id": "2112.10684",
+        "year": 2021,
+        "title": "Efficient Large Scale Language Modeling with Mixtures of Experts"
+      },
+      {
+        "n": 23,
+        "id": "2106.13219",
+        "year": 2021,
+        "title": "Towards Understanding and Mitigating Social Biases in Language Models"
+      },
+      {
+        "n": 24,
+        "id": "2210.11610",
+        "year": 2022,
+        "title": "Large Language Models Can Self-Improve"
+      }
+    ],
+    "cs.CV": [
+      {
+        "n": 1,
+        "id": "1612.03716",
+        "year": 2016,
+        "title": "COCO-Stuff: Thing and Stuff Classes in Context"
+      },
+      {
+        "n": 2,
+        "id": "2105.06808",
+        "year": 2021,
+        "title": "Waste detection in Pomerania: non-profit project for detecting waste in environment"
+      },
+      {
+        "n": 3,
+        "id": "2111.15234",
+        "year": 2021,
+        "title": "NeRFReN: Neural Radiance Fields with Reflections"
+      },
+      {
+        "n": 4,
+        "id": "1904.10699",
+        "year": 2019,
+        "title": "The VIA Annotation Software for Images, Audio and Video"
+      },
+      {
+        "n": 5,
+        "id": "2201.08845",
+        "year": 2022,
+        "title": "Point-NeRF: Point-based Neural Radiance Fields"
+      },
+      {
+        "n": 6,
+        "id": "1910.02190",
+        "year": 2019,
+        "title": "Kornia: an Open Source Differentiable Computer Vision Library for PyTorch"
+      },
+      {
+        "n": 7,
+        "id": "2011.13961",
+        "year": 2020,
+        "title": "D-NeRF: Neural Radiance Fields for Dynamic Scenes"
+      },
+      {
+        "n": 8,
+        "id": "2012.08640",
+        "year": 2020,
+        "title": "Spectral band selection for vegetation properties retrieval using Gaussian processes regre"
+      },
+      {
+        "n": 9,
+        "id": "1904.05343",
+        "year": 2019,
+        "title": "StegaStamp: Invisible Hyperlinks in Physical Photographs"
+      },
+      {
+        "n": 10,
+        "id": "2003.13678",
+        "year": 2020,
+        "title": "Designing Network Design Spaces"
+      },
+      {
+        "n": 11,
+        "id": "2008.02268",
+        "year": 2020,
+        "title": "NeRF in the Wild: Neural Radiance Fields for Unconstrained Photo Collections"
+      },
+      {
+        "n": 12,
+        "id": "2010.07492",
+        "year": 2020,
+        "title": "NeRF++: Analyzing and Improving Neural Radiance Fields"
+      },
+      {
+        "n": 13,
+        "id": "2110.13746",
+        "year": 2021,
+        "title": "H-NeRF: Neural Radiance Fields for Rendering and Temporal Reconstruction of Humans in Moti"
+      },
+      {
+        "n": 14,
+        "id": "2112.03288",
+        "year": 2021,
+        "title": "Dense Depth Priors for Neural Radiance Fields from Sparse Input Views"
+      },
+      {
+        "n": 15,
+        "id": "1912.11976",
+        "year": 2019,
+        "title": "HoMM: Higher-order Moment Matching for Unsupervised Domain Adaptation"
+      },
+      {
+        "n": 16,
+        "id": "2008.11239",
+        "year": 2020,
+        "title": "HoloLens 2 Research Mode as a Tool for Computer Vision Research"
+      },
+      {
+        "n": 17,
+        "id": "2211.04800",
+        "year": 2022,
+        "title": "Designing Network Design Strategies Through Gradient Path Analysis"
+      },
+      {
+        "n": 18,
+        "id": "2204.13807",
+        "year": 2022,
+        "title": "A very preliminary analysis of DALL-E 2"
+      },
+      {
+        "n": 19,
+        "id": "2112.03907",
+        "year": 2021,
+        "title": "Ref-NeRF: Structured View-Dependent Appearance for Neural Radiance Fields"
+      },
+      {
+        "n": 20,
+        "id": "2206.00878",
+        "year": 2022,
+        "title": "EfficientNeRF: Efficient Neural Radiance Fields"
+      },
+      {
+        "n": 21,
+        "id": "1605.04253",
+        "year": 2016,
+        "title": "An Empirical Study and Analysis of Generalized Zero-Shot Learning for Object Recognition i"
+      },
+      {
+        "n": 22,
+        "id": "1808.01340",
+        "year": 2018,
+        "title": "A Short Note about Kinetics-600"
+      },
+      {
+        "n": 23,
+        "id": "2112.00724",
+        "year": 2021,
+        "title": "RegNeRF: Regularizing Neural Radiance Fields for View Synthesis from Sparse Inputs"
+      },
+      {
+        "n": 24,
+        "id": "2107.02791",
+        "year": 2021,
+        "title": "Depth-supervised NeRF: Fewer Views and Faster Training for Free"
+      }
+    ],
+    "cs.LG": [
+      {
+        "n": 1,
+        "id": "2111.02801",
+        "year": 2021,
+        "title": "Gradient-enhanced physics-informed neural networks for forward and inverse PDE problems"
+      },
+      {
+        "n": 2,
+        "id": "1911.03347",
+        "year": 2019,
+        "title": "Macro F1 and Macro F1"
+      },
+      {
+        "n": 3,
+        "id": "2212.09541",
+        "year": 2022,
+        "title": "Positive-incentive Noise"
+      },
+      {
+        "n": 4,
+        "id": "1810.09538",
+        "year": 2018,
+        "title": "Pyro: Deep Universal Probabilistic Programming"
+      },
+      {
+        "n": 5,
+        "id": "2010.01264",
+        "year": 2020,
+        "title": "HeteroFL: Computation and Communication Efficient Federated Learning for Heterogeneous Cli"
+      },
+      {
+        "n": 6,
+        "id": "1912.04977",
+        "year": 2019,
+        "title": "Advances and Open Problems in Federated Learning"
+      },
+      {
+        "n": 7,
+        "id": "2209.03984",
+        "year": 2022,
+        "title": "$\u0394$-PINNs: physics-informed neural networks on complex geometries"
+      },
+      {
+        "n": 8,
+        "id": "2110.09619",
+        "year": 2021,
+        "title": "Further Generalizations of the Jaccard Index"
+      },
+      {
+        "n": 9,
+        "id": "2111.00254",
+        "year": 2021,
+        "title": "Equinox: neural networks in JAX via callable PyTrees and filtered transformations"
+      },
+      {
+        "n": 10,
+        "id": "2111.14213",
+        "year": 2021,
+        "title": "Local Learning Matters: Rethinking Data Heterogeneity in Federated Learning"
+      },
+      {
+        "n": 11,
+        "id": "2111.01872",
+        "year": 2021,
+        "title": "Towards Fairness-Aware Federated Learning"
+      },
+      {
+        "n": 12,
+        "id": "2109.12298",
+        "year": 2021,
+        "title": "Opacus: User-Friendly Differential Privacy Library in PyTorch"
+      },
+      {
+        "n": 13,
+        "id": "2008.12161",
+        "year": 2020,
+        "title": "Collaborative Fairness in Federated Learning"
+      },
+      {
+        "n": 14,
+        "id": "1610.09555",
+        "year": 2016,
+        "title": "TensorLy: Tensor Learning in Python"
+      },
+      {
+        "n": 15,
+        "id": "1910.01991",
+        "year": 2019,
+        "title": "Clustered Federated Learning: Model-Agnostic Distributed Multi-Task Optimization under Pri"
+      },
+      {
+        "n": 16,
+        "id": "1812.03224",
+        "year": 2018,
+        "title": "A Hybrid Approach to Privacy-Preserving Federated Learning"
+      },
+      {
+        "n": 17,
+        "id": "2012.06047",
+        "year": 2020,
+        "title": "KNN Classification with One-step Computation"
+      },
+      {
+        "n": 18,
+        "id": "2109.09338",
+        "year": 2021,
+        "title": "Learning in Sinusoidal Spaces with Physics-Informed Neural Networks"
+      },
+      {
+        "n": 19,
+        "id": "1810.07758",
+        "year": 2018,
+        "title": "The UCR Time Series Archive"
+      },
+      {
+        "n": 20,
+        "id": "2010.03150",
+        "year": 2020,
+        "title": "PyMT5: multi-mode translation of natural language and Python code with transformers"
+      },
+      {
+        "n": 21,
+        "id": "2111.02803",
+        "year": 2021,
+        "title": "On Similarity"
+      },
+      {
+        "n": 22,
+        "id": "2011.14818",
+        "year": 2020,
+        "title": "Advancements of federated learning towards privacy preservation: from federated learning t"
+      },
+      {
+        "n": 23,
+        "id": "1808.08271",
+        "year": 2018,
+        "title": "An elementary introduction to information geometry"
+      },
+      {
+        "n": 24,
+        "id": "1806.00582",
+        "year": 2018,
+        "title": "Federated Learning with Non-IID Data"
+      }
+    ],
+    "cs.AI": [
+      {
+        "n": 1,
+        "id": "1611.00538",
+        "year": 2016,
+        "title": "An application of incomplete pairwise comparison matrices for ranking top tennis players"
+      },
+      {
+        "n": 2,
+        "id": "1704.00853",
+        "year": 2017,
+        "title": "A History of Metaheuristics"
+      },
+      {
+        "n": 3,
+        "id": "1705.01196",
+        "year": 2017,
+        "title": "Navigating Occluded Intersections with Autonomous Vehicles using Deep Reinforcement Learni"
+      },
+      {
+        "n": 4,
+        "id": "1801.07357",
+        "year": 2018,
+        "title": "CHALET: Cornell House Agent Learning Environment"
+      },
+      {
+        "n": 5,
+        "id": "2101.08758",
+        "year": 2021,
+        "title": "How can I choose an explainer? An Application-grounded Evaluation of Post-hoc Explanations"
+      },
+      {
+        "n": 6,
+        "id": "2008.06693",
+        "year": 2020,
+        "title": "Explainability in Deep Reinforcement Learning"
+      },
+      {
+        "n": 7,
+        "id": "1910.01423",
+        "year": 2019,
+        "title": "A Commentary on \"Breaking Row and Column Symmetries in Matrix Models\""
+      },
+      {
+        "n": 8,
+        "id": "1611.08555",
+        "year": 2016,
+        "title": "New Trends in Neutrosophic Theory and Applications"
+      },
+      {
+        "n": 9,
+        "id": "2209.09632",
+        "year": 2022,
+        "title": "A Reference Model for Common Understanding of Capabilities and Skills in Manufacturing"
+      },
+      {
+        "n": 10,
+        "id": "2107.03178",
+        "year": 2021,
+        "title": "Levels of explainable artificial intelligence for human-aligned conversational explanation"
+      },
+      {
+        "n": 11,
+        "id": "1812.02953",
+        "year": 2018,
+        "title": "Building Ethics into Artificial Intelligence"
+      },
+      {
+        "n": 12,
+        "id": "1610.06473",
+        "year": 2016,
+        "title": "Generalized Interval-valued OWA Operators with Interval Weights Derived from Interval-valu"
+      },
+      {
+        "n": 13,
+        "id": "2110.10790",
+        "year": 2021,
+        "title": "Human-Centered Explainable AI (XAI): From Algorithms to User Experiences"
+      },
+      {
+        "n": 14,
+        "id": "1706.07269",
+        "year": 2017,
+        "title": "Explanation in Artificial Intelligence: Insights from the Social Sciences"
+      },
+      {
+        "n": 15,
+        "id": "1907.01697",
+        "year": 2019,
+        "title": "Recommendations on Designing Practical Interval Type-2 Fuzzy Systems"
+      },
+      {
+        "n": 16,
+        "id": "2102.07817",
+        "year": 2021,
+        "title": "What Do We Want From Explainable Artificial Intelligence (XAI)? -- A Stakeholder Perspecti"
+      },
+      {
+        "n": 17,
+        "id": "1811.01439",
+        "year": 2018,
+        "title": "Explaining Explanations in AI"
+      },
+      {
+        "n": 18,
+        "id": "1710.00794",
+        "year": 2017,
+        "title": "What Does Explainable AI Really Mean? A New Conceptualization of Perspectives"
+      },
+      {
+        "n": 19,
+        "id": "1802.09119",
+        "year": 2018,
+        "title": "Prototyping Virtual Reality Serious Games for Building Earthquake Preparedness: The Auckla"
+      },
+      {
+        "n": 20,
+        "id": "1705.10868",
+        "year": 2017,
+        "title": "Lifelong Multi-Agent Path Finding for Online Pickup and Delivery Tasks"
+      },
+      {
+        "n": 21,
+        "id": "1905.02840",
+        "year": 2019,
+        "title": "ArCo: the Italian Cultural Heritage Knowledge Graph"
+      },
+      {
+        "n": 22,
+        "id": "2208.09558",
+        "year": 2022,
+        "title": "Personalized Decision Making -- A Conceptual Introduction"
+      },
+      {
+        "n": 23,
+        "id": "2208.06823",
+        "year": 2022,
+        "title": "Simply Logical -- Intelligent Reasoning by Example (Fully Interactive Online Edition)"
+      },
+      {
+        "n": 24,
+        "id": "1612.05309",
+        "year": 2016,
+        "title": "Multi-Agent Path Finding with Delay Probabilities"
+      }
+    ]
+  },
+  "guess": {
+    "2109.10465": "earth",
+    "1705.04304": "earth",
+    "1903.09588": "earth",
+    "2210.07558": "earth",
+    "1904.11679": "earth",
+    "2212.13138": "earth",
+    "2112.10684": "earth",
+    "1805.09927": "earth",
+    "2210.11610": "earth",
+    "1708.07104": "earth",
+    "2212.10001": "earth",
+    "2106.13219": "earth",
+    "2202.12575": "popular",
+    "2212.08620": "popular",
+    "2109.11635": "popular",
+    "2110.08420": "popular",
+    "2105.14686": "popular",
+    "2202.00217": "popular",
+    "2006.14744": "popular",
+    "2203.08411": "popular",
+    "2210.14136": "popular",
+    "2009.10795": "popular",
+    "1712.05181": "popular",
+    "1809.06683": "popular",
+    "2112.00724": "earth",
+    "2010.07492": "earth",
+    "2206.00878": "earth",
+    "2111.15234": "earth",
+    "2011.13961": "earth",
+    "2112.03907": "earth",
+    "2008.02268": "earth",
+    "2201.08845": "earth",
+    "2112.03288": "earth",
+    "1605.04253": "earth",
+    "2107.02791": "earth",
+    "2110.13746": "earth",
+    "2008.11239": "popular",
+    "1910.02190": "popular",
+    "1904.05343": "popular",
+    "1912.11976": "popular",
+    "2003.13678": "popular",
+    "2105.06808": "popular",
+    "1612.03716": "popular",
+    "2012.08640": "popular",
+    "2211.04800": "popular",
+    "1808.01340": "popular",
+    "2204.13807": "popular",
+    "1904.10699": "popular",
+    "1912.04977": "earth",
+    "2111.02801": "earth",
+    "2010.01264": "earth",
+    "1812.03224": "earth",
+    "2111.14213": "earth",
+    "2008.12161": "earth",
+    "1806.00582": "earth",
+    "2111.01872": "earth",
+    "2209.03984": "earth",
+    "1910.01991": "earth",
+    "2109.09338": "earth",
+    "2011.14818": "earth",
+    "2110.09619": "popular",
+    "1911.03347": "popular",
+    "2111.00254": "popular",
+    "1810.07758": "popular",
+    "2111.02803": "popular",
+    "1810.09538": "popular",
+    "2010.03150": "popular",
+    "1610.09555": "popular",
+    "2109.12298": "popular",
+    "2012.06047": "popular",
+    "1808.08271": "popular",
+    "2212.09541": "popular",
+    "1706.07269": "earth",
+    "2107.03178": "earth",
+    "2110.10790": "earth",
+    "1612.05309": "earth",
+    "1811.01439": "earth",
+    "1812.02953": "earth",
+    "2101.08758": "earth",
+    "1705.10868": "earth",
+    "2008.06693": "earth",
+    "2102.07817": "earth",
+    "1710.00794": "earth",
+    "1705.01196": "earth",
+    "1910.01423": "popular",
+    "2208.06823": "popular",
+    "1801.07357": "popular",
+    "1905.02840": "popular",
+    "2208.09558": "popular",
+    "1611.08555": "popular",
+    "1611.00538": "popular",
+    "1704.00853": "popular",
+    "1802.09119": "popular",
+    "1610.06473": "popular",
+    "1907.01697": "popular",
+    "2209.09632": "popular"
+  }
+}

@@ -1,0 +1,20 @@
+{
+ "_note": "origpct=originator pct (axis1, citation-free); citpct=own-citation pct (impact, axis2). Corpus 2016+. REMEMBERED=vindicated, now high citpct, sit in EARTH cell (method caught them early). STILL=low citpct now, sit in FORGOTTEN cell. Strong+STILL is rare (strong ideas accrue some cites). FORGOTTEN-cell metrics gold = the 4 high-origpct STILL ones.",
+ "REMEMBERED_vindicated_now_EARTH": [
+  {"id":"1711.00937","year":2017,"title":"VQ-VAE","prefigured":"VQGAN / DALL-E / visual tokenizers","origpct":0.93,"citpct":1.00,"strength":"strong"},
+  {"id":"2010.00747","year":2020,"title":"ConVIRT","prefigured":"CLIP (image-text contrastive)","origpct":0.84,"citpct":0.99,"strength":"strong"},
+  {"id":"1906.01618","year":2019,"title":"Scene Representation Networks","prefigured":"NeRF","origpct":0.69,"citpct":0.99,"strength":"strong"},
+  {"id":"1603.08575","year":2016,"title":"Attend, Infer, Repeat","prefigured":"Slot Attention","origpct":0.84,"citpct":0.93,"strength":"strong"},
+  {"id":"1906.05909","year":2019,"title":"Stand-Alone Self-Attention","prefigured":"ViT","origpct":0.67,"citpct":0.99,"strength":"strong"},
+  {"id":"2106.02039","year":2021,"title":"Trajectory Transformer","prefigured":"Decision Transformer","origpct":0.89,"citpct":1.00,"strength":"moderate"},
+  {"id":"1802.05751","year":2018,"title":"Image Transformer","prefigured":"iGPT / ViT","origpct":0.69,"citpct":0.99,"strength":"moderate"}
+ ],
+ "STILL_forgotten_low_cit_now": [
+  {"id":"2009.06857","year":2020,"title":"What You Need is Retrieval","prefigured":"RETRO","origpct":0.94,"citpct":0.20,"strength":"strong","method":"caught"},
+  {"id":"1805.00613","year":2018,"title":"Deep Perm-Set Net","prefigured":"DETR (set prediction)","origpct":0.16,"citpct":0.46,"strength":"strong","method":"MISSED (low origpct)"},
+  {"id":"2005.09167","year":2020,"title":"MOTS Few-Shot","prefigured":"open-vocabulary MOT","origpct":0.99,"citpct":0.08,"strength":"moderate","method":"caught"},
+  {"id":"2008.00312","year":2020,"title":"Trojaning Language Models","prefigured":"generative-trigger backdoors","origpct":0.99,"citpct":0.05,"strength":"moderate","method":"caught"},
+  {"id":"1711.02604","year":2017,"title":"Unbounded Cache","prefigured":"kNN-LM","origpct":0.84,"citpct":0.72,"strength":"moderate","method":"mid"},
+  {"id":"1607.00279","year":2016,"title":"Meaningful Models","prefigured":"TCAV","origpct":0.96,"citpct":0.32,"strength":"weak","method":"caught"}
+ ]
+}

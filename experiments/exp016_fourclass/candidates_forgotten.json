@@ -1,0 +1,1440 @@
+{
+  "cs.CL": [
+    {
+      "id": "2007.12626",
+      "year": 2020,
+      "cit": 0,
+      "citpct": 0.05,
+      "orig_pct": 0.99,
+      "title": "SummEval: Re-evaluating Summarization Evaluation",
+      "best_sim": 0.763,
+      "gap": 2,
+      "lookalikes": [
+        {
+          "id": "2212.07981",
+          "year": 2022,
+          "cit": 161,
+          "sim": 0.763,
+          "title": "Revisiting the Gold Standard: Grounding Summarization Evaluation with Robus"
+        },
+        {
+          "id": "2209.12356",
+          "year": 2022,
+          "cit": 477,
+          "sim": 0.629,
+          "title": "News Summarization and Evaluation in the Era of GPT-3"
+        }
+      ]
+    },
+    {
+      "id": "1902.06843",
+      "year": 2019,
+      "cit": 4,
+      "citpct": 0.17,
+      "orig_pct": 0.94,
+      "title": "Fusing Visual, Textual and Connectivity Clues for Studying Mental Health",
+      "best_sim": 0.757,
+      "gap": 6,
+      "lookalikes": [
+        {
+          "id": "2511.07914",
+          "year": 2025,
+          "cit": 9,
+          "sim": 0.757,
+          "title": "Social Media for Mental Health: Data, Methods, and Findings"
+        },
+        {
+          "id": "2207.14087",
+          "year": 2022,
+          "cit": 168,
+          "sim": 0.596,
+          "title": "CubeMLP: An MLP-based Model for Multimodal Sentiment Analysis and Depressio"
+        },
+        {
+          "id": "2511.18751",
+          "year": 2025,
+          "cit": 9,
+          "sim": 0.581,
+          "title": "Robust Multimodal Sentiment Analysis of Image-Text Pairs by Distribution-Ba"
+        }
+      ]
+    },
+    {
+      "id": "2004.03794",
+      "year": 2020,
+      "cit": 7,
+      "citpct": 0.32,
+      "orig_pct": 0.99,
+      "title": "CALM: Continuous Adaptive Learning for Language Modeling",
+      "best_sim": 0.756,
+      "gap": 2,
+      "lookalikes": [
+        {
+          "id": "2205.12393",
+          "year": 2022,
+          "cit": 163,
+          "sim": 0.756,
+          "title": "Fine-tuned Language Models are Continual Learners"
+        },
+        {
+          "id": "2308.08747",
+          "year": 2023,
+          "cit": 574,
+          "sim": 0.744,
+          "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models Duri"
+        },
+        {
+          "id": "2207.07061",
+          "year": 2022,
+          "cit": 247,
+          "sim": 0.738,
+          "title": "Confident Adaptive Language Modeling"
+        }
+      ]
+    },
+    {
+      "id": "1806.06187",
+      "year": 2018,
+      "cit": 7,
+      "citpct": 0.25,
+      "orig_pct": 0.96,
+      "title": "Scheduled Policy Optimization for Natural Language Communication with Intelligent Agents",
+      "best_sim": 0.744,
+      "gap": 7,
+      "lookalikes": [
+        {
+          "id": "2507.19849",
+          "year": 2025,
+          "cit": 69,
+          "sim": 0.744,
+          "title": "Agentic Reinforced Policy Optimization"
+        },
+        {
+          "id": "2510.14967",
+          "year": 2025,
+          "cit": 8,
+          "sim": 0.732,
+          "title": "Information Gain-based Policy Optimization: A Simple and Effective Approach"
+        },
+        {
+          "id": "2510.08191",
+          "year": 2025,
+          "cit": 17,
+          "sim": 0.711,
+          "title": "Training-Free Group Relative Policy Optimization"
+        }
+      ]
+    },
+    {
+      "id": "2011.11523",
+      "year": 2020,
+      "cit": 3,
+      "citpct": 0.2,
+      "orig_pct": 0.99,
+      "title": "An Online Multilingual Hate speech Recognition System",
+      "best_sim": 0.736,
+      "gap": 5,
+      "lookalikes": [
+        {
+          "id": "2510.01995",
+          "year": 2025,
+          "cit": 18,
+          "sim": 0.736,
+          "title": "LLM-Based Multi-Task Bangla Hate Speech Detection: Type, Severity, and Targ"
+        },
+        {
+          "id": "2412.13698",
+          "year": 2024,
+          "cit": 165,
+          "sim": 0.627,
+          "title": "Towards Efficient and Explainable Hate Speech Detection via Model Distillat"
+        },
+        {
+          "id": "2203.09509",
+          "year": 2022,
+          "cit": 540,
+          "sim": 0.614,
+          "title": "ToxiGen: A Large-Scale Machine-Generated Dataset for Adversarial and Implic"
+        }
+      ]
+    },
+    {
+      "id": "1710.11169",
+      "year": 2017,
+      "cit": 9,
+      "citpct": 0.28,
+      "orig_pct": 0.99,
+      "title": "Indirect Supervision for Relation Extraction using Question-Answer Pairs",
+      "best_sim": 0.73,
+      "gap": 2,
+      "lookalikes": [
+        {
+          "id": "1905.05529",
+          "year": 2019,
+          "cit": 377,
+          "sim": 0.73,
+          "title": "Entity-Relation Extraction as Multi-Turn Question Answering"
+        },
+        {
+          "id": "2010.11304",
+          "year": 2020,
+          "cit": 347,
+          "sim": 0.653,
+          "title": "Document-Level Relation Extraction with Adaptive Thresholding and Localized"
+        },
+        {
+          "id": "1906.06127",
+          "year": 2019,
+          "cit": 544,
+          "sim": 0.641,
+          "title": "DocRED: A Large-Scale Document-Level Relation Extraction Dataset"
+        }
+      ]
+    },
+    {
+      "id": "2009.06857",
+      "year": 2020,
+      "cit": 3,
+      "citpct": 0.2,
+      "orig_pct": 0.94,
+      "title": "Current Limitations of Language Models: What You Need is Retrieval",
+      "best_sim": 0.72,
+      "gap": 3,
+      "lookalikes": [
+        {
+          "id": "2305.15294",
+          "year": 2023,
+          "cit": 436,
+          "sim": 0.72,
+          "title": "Enhancing Retrieval-Augmented Large Language Models with Iterative Retrieva"
+        },
+        {
+          "id": "2205.12393",
+          "year": 2022,
+          "cit": 163,
+          "sim": 0.706,
+          "title": "Fine-tuned Language Models are Continual Learners"
+        },
+        {
+          "id": "2510.05381",
+          "year": 2025,
+          "cit": 30,
+          "sim": 0.703,
+          "title": "Context Length Alone Hurts LLM Performance Despite Perfect Retrieval"
+        }
+      ]
+    },
+    {
+      "id": "1810.06818",
+      "year": 2018,
+      "cit": 1,
+      "citpct": 0.06,
+      "orig_pct": 0.98,
+      "title": "Large Language Models for Few-Shot Named Entity Recognition",
+      "best_sim": 0.719,
+      "gap": 3,
+      "lookalikes": [
+        {
+          "id": "2109.13532",
+          "year": 2021,
+          "cit": 201,
+          "sim": 0.719,
+          "title": "Template-free Prompt Tuning for Few-shot NER"
+        },
+        {
+          "id": "2104.14690",
+          "year": 2021,
+          "cit": 194,
+          "sim": 0.708,
+          "title": "Entailment as Few-Shot Learner"
+        },
+        {
+          "id": "2012.15723",
+          "year": 2020,
+          "cit": 2224,
+          "sim": 0.706,
+          "title": "Making Pre-trained Language Models Better Few-shot Learners"
+        }
+      ]
+    },
+    {
+      "id": "2008.00312",
+      "year": 2020,
+      "cit": 0,
+      "citpct": 0.05,
+      "orig_pct": 0.99,
+      "title": "Trojaning Language Models for Fun and Profit",
+      "best_sim": 0.718,
+      "gap": 3,
+      "lookalikes": [
+        {
+          "id": "2308.14132",
+          "year": 2023,
+          "cit": 400,
+          "sim": 0.718,
+          "title": "Detecting Language Model Attacks with Perplexity"
+        },
+        {
+          "id": "2309.00614",
+          "year": 2023,
+          "cit": 623,
+          "sim": 0.703,
+          "title": "Baseline Defenses for Adversarial Attacks Against Aligned Language Models"
+        }
+      ]
+    },
+    {
+      "id": "1912.02206",
+      "year": 2019,
+      "cit": 3,
+      "citpct": 0.14,
+      "orig_pct": 0.98,
+      "title": "Cooperative Reasoning on Knowledge Graph and Corpus: A Multi-agentReinforcement Learning A",
+      "best_sim": 0.718,
+      "gap": 3,
+      "lookalikes": [
+        {
+          "id": "2212.00959",
+          "year": 2022,
+          "cit": 154,
+          "sim": 0.718,
+          "title": "UniKGQA: Unified Retrieval and Reasoning for Solving Multi-hop Question Ans"
+        },
+        {
+          "id": "2310.01061",
+          "year": 2023,
+          "cit": 449,
+          "sim": 0.701,
+          "title": "Reasoning on Graphs: Faithful and Interpretable Large Language Model Reason"
+        },
+        {
+          "id": "2307.07697",
+          "year": 2023,
+          "cit": 214,
+          "sim": 0.695,
+          "title": "Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on K"
+        }
+      ]
+    },
+    {
+      "id": "2005.07486",
+      "year": 2020,
+      "cit": 5,
+      "citpct": 0.27,
+      "orig_pct": 0.99,
+      "title": "Adaptive Transformers for Learning Multimodal Representations",
+      "best_sim": 0.716,
+      "gap": 4,
+      "lookalikes": [
+        {
+          "id": "2411.04996",
+          "year": 2024,
+          "cit": 73,
+          "sim": 0.716,
+          "title": "Mixture-of-Transformers: A Sparse and Scalable Architecture for Multi-Modal"
+        },
+        {
+          "id": "2307.10802",
+          "year": 2023,
+          "cit": 195,
+          "sim": 0.705,
+          "title": "Meta-Transformer: A Unified Framework for Multimodal Learning"
+        },
+        {
+          "id": "2209.05451",
+          "year": 2022,
+          "cit": 723,
+          "sim": 0.687,
+          "title": "Perceiver-Actor: A Multi-Task Transformer for Robotic Manipulation"
+        }
+      ]
+    },
+    {
+      "id": "2010.12864",
+      "year": 2020,
+      "cit": 5,
+      "citpct": 0.27,
+      "orig_pct": 0.95,
+      "title": "On Transferability of Bias Mitigation Effects in Language Model Fine-Tuning",
+      "best_sim": 0.702,
+      "gap": 4,
+      "lookalikes": [
+        {
+          "id": "2407.06551",
+          "year": 2024,
+          "cit": 87,
+          "sim": 0.702,
+          "title": "OffsetBias: Leveraging Debiased Data for Tuning Evaluators"
+        },
+        {
+          "id": "2411.10915",
+          "year": 2024,
+          "cit": 92,
+          "sim": 0.667,
+          "title": "Bias in Large Language Models: Origin, Evaluation, and Mitigation"
+        }
+      ]
+    }
+  ],
+  "cs.CV": [
+    {
+      "id": "1806.01260",
+      "year": 2018,
+      "cit": 5,
+      "citpct": 0.19,
+      "orig_pct": 1.0,
+      "title": "Digging Into Self-Supervised Monocular Depth Estimation",
+      "best_sim": 0.819,
+      "gap": 2,
+      "lookalikes": [
+        {
+          "id": "2005.06209",
+          "year": 2020,
+          "cit": 310,
+          "sim": 0.819,
+          "title": "On the uncertainty of self-supervised monocular depth estimation"
+        },
+        {
+          "id": "2007.06936",
+          "year": 2020,
+          "cit": 383,
+          "sim": 0.758,
+          "title": "Self-Supervised Monocular Depth Estimation: Solving the Dynamic Object Prob"
+        }
+      ]
+    },
+    {
+      "id": "1712.01059",
+      "year": 2017,
+      "cit": 11,
+      "citpct": 0.3,
+      "orig_pct": 1.0,
+      "title": "SOT for MOT",
+      "best_sim": 0.812,
+      "gap": 2,
+      "lookalikes": [
+        {
+          "id": "1909.12605",
+          "year": 2019,
+          "cit": 1056,
+          "sim": 0.812,
+          "title": "Towards Real-Time Multi-Object Tracking"
+        },
+        {
+          "id": "2403.16848",
+          "year": 2024,
+          "cit": 62,
+          "sim": 0.775,
+          "title": "Multiple Object Tracking as ID Prediction"
+        },
+        {
+          "id": "2110.06864",
+          "year": 2021,
+          "cit": 2118,
+          "sim": 0.769,
+          "title": "ByteTrack: Multi-Object Tracking by Associating Every Detection Box"
+        }
+      ]
+    },
+    {
+      "id": "2005.09167",
+      "year": 2020,
+      "cit": 1,
+      "citpct": 0.08,
+      "orig_pct": 0.99,
+      "title": "MOTS: Multiple Object Tracking for General Categories Based On Few-Shot Method",
+      "best_sim": 0.802,
+      "gap": 4,
+      "lookalikes": [
+        {
+          "id": "2403.16848",
+          "year": 2024,
+          "cit": 62,
+          "sim": 0.802,
+          "title": "Multiple Object Tracking as ID Prediction"
+        },
+        {
+          "id": "2303.10404",
+          "year": 2023,
+          "cit": 124,
+          "sim": 0.781,
+          "title": "MotionTrack: Learning Robust Short-term and Long-term Motions for Multi-Obj"
+        },
+        {
+          "id": "2206.14651",
+          "year": 2022,
+          "cit": 787,
+          "sim": 0.763,
+          "title": "BoT-SORT: Robust Associations Multi-Pedestrian Tracking"
+        }
+      ]
+    },
+    {
+      "id": "1905.02292",
+      "year": 2019,
+      "cit": 8,
+      "citpct": 0.29,
+      "orig_pct": 0.99,
+      "title": "Frame-wise Motion and Appearance for Real-time Multiple Object Tracking",
+      "best_sim": 0.799,
+      "gap": 5,
+      "lookalikes": [
+        {
+          "id": "2403.16848",
+          "year": 2024,
+          "cit": 62,
+          "sim": 0.799,
+          "title": "Multiple Object Tracking as ID Prediction"
+        },
+        {
+          "id": "2303.10404",
+          "year": 2023,
+          "cit": 124,
+          "sim": 0.789,
+          "title": "MotionTrack: Learning Robust Short-term and Long-term Motions for Multi-Obj"
+        },
+        {
+          "id": "2110.06864",
+          "year": 2021,
+          "cit": 2118,
+          "sim": 0.771,
+          "title": "ByteTrack: Multi-Object Tracking by Associating Every Detection Box"
+        }
+      ]
+    },
+    {
+      "id": "1812.01819",
+      "year": 2018,
+      "cit": 4,
+      "citpct": 0.16,
+      "orig_pct": 1.0,
+      "title": "An Embarrassingly Simple Approach for Knowledge Distillation",
+      "best_sim": 0.794,
+      "gap": 4,
+      "lookalikes": [
+        {
+          "id": "2203.14001",
+          "year": 2022,
+          "cit": 247,
+          "sim": 0.794,
+          "title": "Knowledge Distillation with the Reused Teacher Classifier"
+        },
+        {
+          "id": "2205.10536",
+          "year": 2022,
+          "cit": 378,
+          "sim": 0.791,
+          "title": "Knowledge Distillation from A Stronger Teacher"
+        }
+      ]
+    },
+    {
+      "id": "2005.09163",
+      "year": 2020,
+      "cit": 4,
+      "citpct": 0.21,
+      "orig_pct": 1.0,
+      "title": "Learning from a Lightweight Teacher for Efficient Knowledge Distillation",
+      "best_sim": 0.791,
+      "gap": 2,
+      "lookalikes": [
+        {
+          "id": "2203.14001",
+          "year": 2022,
+          "cit": 247,
+          "sim": 0.791,
+          "title": "Knowledge Distillation with the Reused Teacher Classifier"
+        },
+        {
+          "id": "2303.13005",
+          "year": 2023,
+          "cit": 137,
+          "sim": 0.768,
+          "title": "From Knowledge Distillation to Self-Knowledge Distillation: A Unified Appro"
+        }
+      ]
+    },
+    {
+      "id": "2010.09236",
+      "year": 2020,
+      "cit": 5,
+      "citpct": 0.24,
+      "orig_pct": 1.0,
+      "title": "Continual Unsupervised Domain Adaptation for Semantic Segmentation",
+      "best_sim": 0.789,
+      "gap": 2,
+      "lookalikes": [
+        {
+          "id": "2204.13132",
+          "year": 2022,
+          "cit": 303,
+          "sim": 0.789,
+          "title": "HRDA: Context-Aware High-Resolution Domain-Adaptive Semantic Segmentation"
+        },
+        {
+          "id": "2202.06687",
+          "year": 2022,
+          "cit": 229,
+          "sim": 0.704,
+          "title": "Domain Adaptation via Prompt Learning"
+        }
+      ]
+    },
+    {
+      "id": "2007.06344",
+      "year": 2020,
+      "cit": 0,
+      "citpct": 0.03,
+      "orig_pct": 0.99,
+      "title": "End-to-End Multi-Object Tracking with Global Response Map",
+      "best_sim": 0.787,
+      "gap": 2,
+      "lookalikes": [
+        {
+          "id": "2211.09791",
+          "year": 2022,
+          "cit": 241,
+          "sim": 0.787,
+          "title": "MOTRv2: Bootstrapping End-to-End Multi-Object Tracking by Pretrained Object"
+        },
+        {
+          "id": "2303.10404",
+          "year": 2023,
+          "cit": 124,
+          "sim": 0.787,
+          "title": "MotionTrack: Learning Robust Short-term and Long-term Motions for Multi-Obj"
+        },
+        {
+          "id": "2403.16848",
+          "year": 2024,
+          "cit": 62,
+          "sim": 0.786,
+          "title": "Multiple Object Tracking as ID Prediction"
+        }
+      ]
+    },
+    {
+      "id": "2002.12411",
+      "year": 2020,
+      "cit": 3,
+      "citpct": 0.17,
+      "orig_pct": 0.96,
+      "title": "Cognitively-Inspired Model for Incremental Learning Using a Few Examples",
+      "best_sim": 0.778,
+      "gap": 2,
+      "lookalikes": [
+        {
+          "id": "2203.17030",
+          "year": 2022,
+          "cit": 181,
+          "sim": 0.778,
+          "title": "Few-Shot Class-Incremental Learning by Sampling Multi-Phase Tasks"
+        },
+        {
+          "id": "2203.16588",
+          "year": 2022,
+          "cit": 192,
+          "sim": 0.772,
+          "title": "Constrained Few-shot Class-incremental Learning"
+        }
+      ]
+    },
+    {
+      "id": "2011.12850",
+      "year": 2020,
+      "cit": 5,
+      "citpct": 0.24,
+      "orig_pct": 0.99,
+      "title": "Relation3DMOT: Exploiting Deep Affinity for 3D Multi-Object Tracking from View Aggregation",
+      "best_sim": 0.777,
+      "gap": 3,
+      "lookalikes": [
+        {
+          "id": "2303.10404",
+          "year": 2023,
+          "cit": 124,
+          "sim": 0.777,
+          "title": "MotionTrack: Learning Robust Short-term and Long-term Motions for Multi-Obj"
+        },
+        {
+          "id": "2403.16848",
+          "year": 2024,
+          "cit": 62,
+          "sim": 0.762,
+          "title": "Multiple Object Tracking as ID Prediction"
+        },
+        {
+          "id": "2203.16761",
+          "year": 2022,
+          "cit": 226,
+          "sim": 0.744,
+          "title": "MeMOT: Multi-Object Tracking with Memory"
+        }
+      ]
+    },
+    {
+      "id": "2012.00573",
+      "year": 2020,
+      "cit": 6,
+      "citpct": 0.27,
+      "orig_pct": 1.0,
+      "title": "Multi-level Knowledge Distillation via Knowledge Alignment and Correlation",
+      "best_sim": 0.776,
+      "gap": 5,
+      "lookalikes": [
+        {
+          "id": "2502.18510",
+          "year": 2025,
+          "cit": 17,
+          "sim": 0.776,
+          "title": "Multi-Teacher Knowledge Distillation with Reinforcement Learning for Visual"
+        },
+        {
+          "id": "2203.08679",
+          "year": 2022,
+          "cit": 792,
+          "sim": 0.764,
+          "title": "Decoupled Knowledge Distillation"
+        }
+      ]
+    },
+    {
+      "id": "1912.12184",
+      "year": 2019,
+      "cit": 11,
+      "citpct": 0.34,
+      "orig_pct": 0.99,
+      "title": "Detecting Deepfake-Forged Contents with Separable Convolutional Neural Network and Image S",
+      "best_sim": 0.775,
+      "gap": 5,
+      "lookalikes": [
+        {
+          "id": "2403.01786",
+          "year": 2024,
+          "cit": 86,
+          "sim": 0.775,
+          "title": "Exposing the Deception: Uncovering More Forgery Clues for Deepfake Detectio"
+        },
+        {
+          "id": "2103.02406",
+          "year": 2021,
+          "cit": 858,
+          "sim": 0.759,
+          "title": "Multi-attentional Deepfake Detection"
+        },
+        {
+          "id": "2102.11126",
+          "year": 2021,
+          "cit": 256,
+          "sim": 0.732,
+          "title": "Deepfake Video Detection Using Convolutional Vision Transformer"
+        }
+      ]
+    }
+  ],
+  "cs.LG": [
+    {
+      "id": "1911.06270",
+      "year": 2019,
+      "cit": 4,
+      "citpct": 0.24,
+      "orig_pct": 0.99,
+      "title": "Federated Learning for Healthcare Informatics",
+      "best_sim": 0.84,
+      "gap": 3,
+      "lookalikes": [
+        {
+          "id": "2211.07893",
+          "year": 2022,
+          "cit": 151,
+          "sim": 0.84,
+          "title": "Federated Learning for Healthcare Domain - Pipeline, Applications and Chall"
+        },
+        {
+          "id": "2409.09727",
+          "year": 2024,
+          "cit": 60,
+          "sim": 0.801,
+          "title": "From Challenges and Pitfalls to Recommendations and Opportunities: Implemen"
+        }
+      ]
+    },
+    {
+      "id": "2009.08831",
+      "year": 2020,
+      "cit": 4,
+      "citpct": 0.25,
+      "orig_pct": 0.98,
+      "title": "Fused Deep Convolutional Neural Network for Precision Diagnosis of COVID-19 Using Chest X-",
+      "best_sim": 0.773,
+      "gap": 3,
+      "lookalikes": [
+        {
+          "id": "2311.16593",
+          "year": 2023,
+          "cit": 92,
+          "sim": 0.773,
+          "title": "Empowering COVID-19 Detection: Optimizing Performance Through Fine-Tuned Ef"
+        },
+        {
+          "id": "2312.07965",
+          "year": 2023,
+          "cit": 157,
+          "sim": 0.683,
+          "title": "Pneumonia Detection on chest X-ray images Using Ensemble of Deep Convolutio"
+        },
+        {
+          "id": "2502.02673",
+          "year": 2025,
+          "cit": 41,
+          "sim": 0.607,
+          "title": "MedRAX: Medical Reasoning Agent for Chest X-ray"
+        }
+      ]
+    },
+    {
+      "id": "1707.03538",
+      "year": 2017,
+      "cit": 7,
+      "citpct": 0.25,
+      "orig_pct": 0.98,
+      "title": "An Introduction to the Practical and Theoretical Aspects of Mixture-of-Experts Modeling",
+      "best_sim": 0.771,
+      "gap": 8,
+      "lookalikes": [
+        {
+          "id": "2501.16352",
+          "year": 2025,
+          "cit": 24,
+          "sim": 0.771,
+          "title": "Mixture of Experts (MoE): A Big Data Perspective"
+        },
+        {
+          "id": "2505.05799",
+          "year": 2025,
+          "cit": 13,
+          "sim": 0.762,
+          "title": "MxMoE: Mixed-precision Quantization for MoE with Accuracy and Performance C"
+        }
+      ]
+    },
+    {
+      "id": "2010.08924",
+      "year": 2020,
+      "cit": 1,
+      "citpct": 0.1,
+      "orig_pct": 0.99,
+      "title": "Meta-path Free Semi-supervised Learning for Heterogeneous Networks",
+      "best_sim": 0.77,
+      "gap": 4,
+      "lookalikes": [
+        {
+          "id": "2410.17617",
+          "year": 2024,
+          "cit": 55,
+          "sim": 0.77,
+          "title": "Self-Supervised Graph Neural Networks for Enhanced Feature Extraction in He"
+        },
+        {
+          "id": "2210.07606",
+          "year": 2022,
+          "cit": 281,
+          "sim": 0.738,
+          "title": "Revisiting Heterophily For Graph Neural Networks"
+        },
+        {
+          "id": "2302.11640",
+          "year": 2023,
+          "cit": 340,
+          "sim": 0.734,
+          "title": "A critical look at the evaluation of GNNs under heterophily: Are we really "
+        }
+      ]
+    },
+    {
+      "id": "2012.07437",
+      "year": 2020,
+      "cit": 6,
+      "citpct": 0.33,
+      "orig_pct": 0.99,
+      "title": "Rethinking the Promotion Brought by Contrastive Learning to Semi-Supervised Node Classific",
+      "best_sim": 0.768,
+      "gap": 3,
+      "lookalikes": [
+        {
+          "id": "2310.18884",
+          "year": 2023,
+          "cit": 69,
+          "sim": 0.768,
+          "title": "Simple and Asymmetric Graph Contrastive Learning without Augmentations"
+        },
+        {
+          "id": "2302.08191",
+          "year": 2023,
+          "cit": 364,
+          "sim": 0.76,
+          "title": "LightGCL: Simple Yet Effective Graph Contrastive Learning for Recommendatio"
+        }
+      ]
+    },
+    {
+      "id": "2009.01867",
+      "year": 2020,
+      "cit": 6,
+      "citpct": 0.33,
+      "orig_pct": 0.99,
+      "title": "ESMFL: Efficient and Secure Models for Federated Learning",
+      "best_sim": 0.767,
+      "gap": 5,
+      "lookalikes": [
+        {
+          "id": "2503.02017",
+          "year": 2025,
+          "cit": 24,
+          "sim": 0.767,
+          "title": "A Lightweight and Secure Deep Learning Model for Privacy-Preserving Federat"
+        },
+        {
+          "id": "2303.10837",
+          "year": 2023,
+          "cit": 117,
+          "sim": 0.757,
+          "title": "FedML-HE: An Efficient Homomorphic-Encryption-Based Privacy-Preserving Fede"
+        }
+      ]
+    },
+    {
+      "id": "1911.05256",
+      "year": 2019,
+      "cit": 7,
+      "citpct": 0.33,
+      "orig_pct": 0.98,
+      "title": "A Hierarchy of Graph Neural Networks Based on Learnable Local Features",
+      "best_sim": 0.767,
+      "gap": 2,
+      "lookalikes": [
+        {
+          "id": "2110.13197",
+          "year": 2021,
+          "cit": 203,
+          "sim": 0.767,
+          "title": "Nested Graph Neural Networks"
+        },
+        {
+          "id": "2410.17617",
+          "year": 2024,
+          "cit": 55,
+          "sim": 0.683,
+          "title": "Self-Supervised Graph Neural Networks for Enhanced Feature Extraction in He"
+        },
+        {
+          "id": "2302.07090",
+          "year": 2023,
+          "cit": 83,
+          "sim": 0.683,
+          "title": "A Complete Expressiveness Hierarchy for Subgraph GNNs via Subgraph Weisfeil"
+        }
+      ]
+    },
+    {
+      "id": "2009.06005",
+      "year": 2020,
+      "cit": 5,
+      "citpct": 0.29,
+      "orig_pct": 1.0,
+      "title": "FLaPS: Federated Learning and Privately Scaling",
+      "best_sim": 0.76,
+      "gap": 4,
+      "lookalikes": [
+        {
+          "id": "2406.10416",
+          "year": 2024,
+          "cit": 69,
+          "sim": 0.76,
+          "title": "Byzantine-Robust Decentralized Federated Learning"
+        }
+      ]
+    },
+    {
+      "id": "2011.07229",
+      "year": 2020,
+      "cit": 4,
+      "citpct": 0.25,
+      "orig_pct": 0.99,
+      "title": "CatFedAvg: Optimising Communication-efficiency and Classification Accuracy in Federated Le",
+      "best_sim": 0.751,
+      "gap": 4,
+      "lookalikes": [
+        {
+          "id": "2404.18962",
+          "year": 2024,
+          "cit": 68,
+          "sim": 0.751,
+          "title": "An Aggregation-Free Federated Learning for Tackling Data Heterogeneity"
+        },
+        {
+          "id": "2310.05077",
+          "year": 2023,
+          "cit": 132,
+          "sim": 0.732,
+          "title": "FedFed: Feature Distillation against Data Heterogeneity in Federated Learni"
+        },
+        {
+          "id": "2212.01197",
+          "year": 2022,
+          "cit": 412,
+          "sim": 0.729,
+          "title": "FedALA: Adaptive Local Aggregation for Personalized Federated Learning"
+        }
+      ]
+    },
+    {
+      "id": "2009.12999",
+      "year": 2020,
+      "cit": 1,
+      "citpct": 0.1,
+      "orig_pct": 1.0,
+      "title": "Loosely Coupled Federated Learning Over Generative Models",
+      "best_sim": 0.75,
+      "gap": 3,
+      "lookalikes": [
+        {
+          "id": "2303.13137",
+          "year": 2023,
+          "cit": 156,
+          "sim": 0.75,
+          "title": "FedGH: Heterogeneous Federated Learning with Generalized Global Header"
+        }
+      ]
+    },
+    {
+      "id": "1909.02746",
+      "year": 2019,
+      "cit": 7,
+      "citpct": 0.33,
+      "orig_pct": 0.98,
+      "title": "NEAR: Neighborhood Edge AggregatoR for Graph Classification",
+      "best_sim": 0.745,
+      "gap": 2,
+      "lookalikes": [
+        {
+          "id": "2110.13197",
+          "year": 2021,
+          "cit": 203,
+          "sim": 0.745,
+          "title": "Nested Graph Neural Networks"
+        },
+        {
+          "id": "2109.05641",
+          "year": 2021,
+          "cit": 129,
+          "sim": 0.698,
+          "title": "Is Heterophily A Real Nightmare For Graph Neural Networks To Do Node Classi"
+        },
+        {
+          "id": "2110.15777",
+          "year": 2021,
+          "cit": 149,
+          "sim": 0.684,
+          "title": "GBK-GNN: Gated Bi-Kernel Graph Neural Networks for Modeling Both Homophily "
+        }
+      ]
+    },
+    {
+      "id": "2010.01931",
+      "year": 2020,
+      "cit": 4,
+      "citpct": 0.25,
+      "orig_pct": 0.97,
+      "title": "Offline Learning for Planning: A Summary",
+      "best_sim": 0.743,
+      "gap": 5,
+      "lookalikes": [
+        {
+          "id": "2502.14819",
+          "year": 2025,
+          "cit": 28,
+          "sim": 0.743,
+          "title": "Learning from Reward-Free Offline Data: A Case for Planning with Latent Dyn"
+        },
+        {
+          "id": "2302.02948",
+          "year": 2023,
+          "cit": 298,
+          "sim": 0.707,
+          "title": "Efficient Online Reinforcement Learning with Offline Data"
+        }
+      ]
+    }
+  ],
+  "cs.AI": [
+    {
+      "id": "2010.01175",
+      "year": 2020,
+      "cit": 3,
+      "citpct": 0.26,
+      "orig_pct": 0.99,
+      "title": "Towards Bidirectional Protection in Federated Learning",
+      "best_sim": 0.777,
+      "gap": 5,
+      "lookalikes": [
+        {
+          "id": "2502.05547",
+          "year": 2025,
+          "cit": 18,
+          "sim": 0.777,
+          "title": "Dual Defense: Enhancing Privacy and Mitigating Poisoning Attacks in Federat"
+        },
+        {
+          "id": "2411.01583",
+          "year": 2024,
+          "cit": 58,
+          "sim": 0.74,
+          "title": "Trustworthy Federated Learning: Privacy, Security, and Beyond"
+        },
+        {
+          "id": "2202.01971",
+          "year": 2022,
+          "cit": 115,
+          "sim": 0.726,
+          "title": "Aggregation Service for Federated Learning: An Efficient, Secure, and More "
+        }
+      ]
+    },
+    {
+      "id": "1607.00279",
+      "year": 2016,
+      "cit": 4,
+      "citpct": 0.32,
+      "orig_pct": 0.96,
+      "title": "Meaningful Models: Utilizing Conceptual Structure to Improve Machine Learning Interpretabi",
+      "best_sim": 0.772,
+      "gap": 3,
+      "lookalikes": [
+        {
+          "id": "1901.04592",
+          "year": 2019,
+          "cit": 1672,
+          "sim": 0.772,
+          "title": "Interpretable machine learning: definitions, methods, and applications"
+        },
+        {
+          "id": "1802.07810",
+          "year": 2018,
+          "cit": 796,
+          "sim": 0.761,
+          "title": "Manipulating and Measuring Model Interpretability"
+        },
+        {
+          "id": "1811.01439",
+          "year": 2018,
+          "cit": 743,
+          "sim": 0.678,
+          "title": "Explaining Explanations in AI"
+        }
+      ]
+    },
+    {
+      "id": "1606.05174",
+      "year": 2016,
+      "cit": 4,
+      "citpct": 0.32,
+      "orig_pct": 0.99,
+      "title": "Deep Reinforcement Learning Discovers Internal Models",
+      "best_sim": 0.741,
+      "gap": 5,
+      "lookalikes": [
+        {
+          "id": "2102.12344",
+          "year": 2021,
+          "cit": 128,
+          "sim": 0.741,
+          "title": "Memory-based Deep Reinforcement Learning for POMDPs"
+        },
+        {
+          "id": "2106.15691",
+          "year": 2021,
+          "cit": 161,
+          "sim": 0.661,
+          "title": "Deep Multiagent Reinforcement Learning: Challenges and Directions"
+        }
+      ]
+    },
+    {
+      "id": "1703.02245",
+      "year": 2017,
+      "cit": 2,
+      "citpct": 0.22,
+      "orig_pct": 0.93,
+      "title": "Design of the Artificial: lessons from the biological roots of general intelligence",
+      "best_sim": 0.737,
+      "gap": 6,
+      "lookalikes": [
+        {
+          "id": "2303.15935",
+          "year": 2023,
+          "cit": 116,
+          "sim": 0.737,
+          "title": "When Brain-inspired AI Meets AGI"
+        },
+        {
+          "id": "2105.00691",
+          "year": 2021,
+          "cit": 488,
+          "sim": 0.658,
+          "title": "Hybrid Intelligence"
+        },
+        {
+          "id": "2201.04200",
+          "year": 2022,
+          "cit": 170,
+          "sim": 0.648,
+          "title": "The Turing Trap: The Promise & Peril of Human-Like Artificial Intelligence"
+        }
+      ]
+    },
+    {
+      "id": "1608.02763",
+      "year": 2016,
+      "cit": 1,
+      "citpct": 0.16,
+      "orig_pct": 1.0,
+      "title": "Resolving Spatial-Time Conflicts In A Set Of Any-angle Or Angle-constrained Grid Paths",
+      "best_sim": 0.728,
+      "gap": 4,
+      "lookalikes": [
+        {
+          "id": "2005.07371",
+          "year": 2020,
+          "cit": 304,
+          "sim": 0.728,
+          "title": "Lifelong Multi-Agent Path Finding in Large-Scale Warehouses"
+        },
+        {
+          "id": "1812.06356",
+          "year": 2018,
+          "cit": 272,
+          "sim": 0.7,
+          "title": "Searching with Consistent Prioritization for Multi-Agent Path Finding"
+        }
+      ]
+    },
+    {
+      "id": "2006.07301",
+      "year": 2020,
+      "cit": 2,
+      "citpct": 0.2,
+      "orig_pct": 0.99,
+      "title": "Human and Multi-Agent collaboration in a human-MARL teaming framework",
+      "best_sim": 0.726,
+      "gap": 5,
+      "lookalikes": [
+        {
+          "id": "2508.04652",
+          "year": 2025,
+          "cit": 16,
+          "sim": 0.726,
+          "title": "LLM Collaboration With Multi-Agent Reinforcement Learning"
+        },
+        {
+          "id": "2304.09870",
+          "year": 2023,
+          "cit": 125,
+          "sim": 0.715,
+          "title": "Heterogeneous-Agent Reinforcement Learning"
+        },
+        {
+          "id": "2504.16129",
+          "year": 2025,
+          "cit": 24,
+          "sim": 0.691,
+          "title": "MARFT: Multi-Agent Reinforcement Fine-Tuning"
+        }
+      ]
+    },
+    {
+      "id": "1603.00964",
+      "year": 2016,
+      "cit": 1,
+      "citpct": 0.16,
+      "orig_pct": 0.98,
+      "title": "Object Manipulation Learning by Imitation",
+      "best_sim": 0.726,
+      "gap": 5,
+      "lookalikes": [
+        {
+          "id": "2108.03298",
+          "year": 2021,
+          "cit": 751,
+          "sim": 0.726,
+          "title": "What Matters in Learning from Offline Human Demonstrations for Robot Manipu"
+        },
+        {
+          "id": "2003.06085",
+          "year": 2020,
+          "cit": 166,
+          "sim": 0.711,
+          "title": "Learning to Generalize Across Long-Horizon Tasks from Human Demonstrations"
+        },
+        {
+          "id": "2410.21845",
+          "year": 2024,
+          "cit": 108,
+          "sim": 0.686,
+          "title": "Precise and Dexterous Robotic Manipulation via Human-in-the-Loop Reinforcem"
+        }
+      ]
+    },
+    {
+      "id": "2001.07993",
+      "year": 2020,
+      "cit": 2,
+      "citpct": 0.2,
+      "orig_pct": 0.99,
+      "title": "On Solving Cooperative MARL Problems with a Few Good Experiences",
+      "best_sim": 0.718,
+      "gap": 3,
+      "lookalikes": [
+        {
+          "id": "2304.09870",
+          "year": 2023,
+          "cit": 125,
+          "sim": 0.718,
+          "title": "Heterogeneous-Agent Reinforcement Learning"
+        },
+        {
+          "id": "2508.04652",
+          "year": 2025,
+          "cit": 16,
+          "sim": 0.699,
+          "title": "LLM Collaboration With Multi-Agent Reinforcement Learning"
+        },
+        {
+          "id": "2504.16129",
+          "year": 2025,
+          "cit": 24,
+          "sim": 0.669,
+          "title": "MARFT: Multi-Agent Reinforcement Fine-Tuning"
+        }
+      ]
+    },
+    {
+      "id": "1909.05232",
+      "year": 2019,
+      "cit": 2,
+      "citpct": 0.19,
+      "orig_pct": 0.97,
+      "title": "On Memory Mechanism in Multi-Agent Reinforcement Learning",
+      "best_sim": 0.712,
+      "gap": 6,
+      "lookalikes": [
+        {
+          "id": "2506.15841",
+          "year": 2025,
+          "cit": 75,
+          "sim": 0.712,
+          "title": "MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon"
+        },
+        {
+          "id": "2505.16067",
+          "year": 2025,
+          "cit": 33,
+          "sim": 0.683,
+          "title": "How Memory Management Impacts LLM Agents: An Empirical Study of Experience-"
+        }
+      ]
+    },
+    {
+      "id": "1903.09518",
+      "year": 2019,
+      "cit": 0,
+      "citpct": 0.05,
+      "orig_pct": 0.97,
+      "title": "Trial of an AI: Empowering people to explore law and science challenges",
+      "best_sim": 0.706,
+      "gap": 7,
+      "lookalikes": [
+        {
+          "id": "2601.22255",
+          "year": 2026,
+          "cit": 4,
+          "sim": 0.706,
+          "title": "AI Narrative Breakdown. A Critical Assessment of Power and Promise"
+        },
+        {
+          "id": "2301.01602",
+          "year": 2022,
+          "cit": 95,
+          "sim": 0.679,
+          "title": "Unpacking the \"Black Box\" of AI in Education"
+        },
+        {
+          "id": "2101.02032",
+          "year": 2021,
+          "cit": 205,
+          "sim": 0.676,
+          "title": "Socially Responsible AI Algorithms: Issues, Purposes, and Challenges"
+        }
+      ]
+    },
+    {
+      "id": "1610.07862",
+      "year": 2016,
+      "cit": 0,
+      "citpct": 0.06,
+      "orig_pct": 0.97,
+      "title": "Intelligence in Artificial Intelligence",
+      "best_sim": 0.686,
+      "gap": 2,
+      "lookalikes": [
+        {
+          "id": "1803.04263",
+          "year": 2018,
+          "cit": 257,
+          "sim": 0.686,
+          "title": "The Challenge of Crafting Intelligible Intelligence"
+        },
+        {
+          "id": "2201.04200",
+          "year": 2022,
+          "cit": 170,
+          "sim": 0.679,
+          "title": "The Turing Trap: The Promise & Peril of Human-Like Artificial Intelligence"
+        },
+        {
+          "id": "2105.00691",
+          "year": 2021,
+          "cit": 488,
+          "sim": 0.675,
+          "title": "Hybrid Intelligence"
+        }
+      ]
+    },
+    {
+      "id": "1604.04096",
+      "year": 2016,
+      "cit": 2,
+      "citpct": 0.23,
+      "orig_pct": 0.93,
+      "title": "A General Framework for Describing Creative Agents",
+      "best_sim": 0.682,
+      "gap": 7,
+      "lookalikes": [
+        {
+          "id": "2312.00506",
+          "year": 2023,
+          "cit": 400,
+          "sim": 0.682,
+          "title": "Generative artificial intelligence enhances creativity but reduces the dive"
+        },
+        {
+          "id": "2306.04141",
+          "year": 2023,
+          "cit": 526,
+          "sim": 0.665,
+          "title": "Art and the science of generative AI: A deeper dive"
+        }
+      ]
+    }
+  ]
+}

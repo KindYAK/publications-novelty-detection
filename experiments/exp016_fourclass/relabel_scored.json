@@ -1,0 +1,143 @@
+{
+  "crosstab": {
+    "earth": {
+      "earthquaker": 7,
+      "popular": 18,
+      "neither": 23
+    },
+    "popular": {
+      "earthquaker": 2,
+      "popular": 17,
+      "neither": 29
+    }
+  },
+  "confirmed_eq": [
+    [
+      "cs.CL",
+      "1705.04304",
+      "A Deep Reinforced Model for Abstractive Summarization"
+    ],
+    [
+      "cs.CL",
+      "2210.11610",
+      "Large Language Models Can Self-Improve"
+    ],
+    [
+      "cs.CV",
+      "2011.13961",
+      "D-NeRF: Neural Radiance Fields for Dynamic Scenes"
+    ],
+    [
+      "cs.CV",
+      "2008.02268",
+      "NeRF in the Wild: Neural Radiance Fields for Unconstrained Photo Collections"
+    ],
+    [
+      "cs.LG",
+      "1912.04977",
+      "Advances and Open Problems in Federated Learning"
+    ],
+    [
+      "cs.LG",
+      "1806.00582",
+      "Federated Learning with Non-IID Data"
+    ],
+    [
+      "cs.AI",
+      "1706.07269",
+      "Explanation in Artificial Intelligence: Insights from the Social Sciences"
+    ]
+  ],
+  "false_pos": [
+    [
+      "cs.CL",
+      "1903.09588",
+      "Utilizing BERT for Aspect-Based Sentiment Analysis via Constructing Auxiliary Sentence"
+    ],
+    [
+      "cs.CL",
+      "2212.10001",
+      "Towards Understanding Chain-of-Thought Prompting: An Empirical Study of What Matters"
+    ],
+    [
+      "cs.CL",
+      "2210.07558",
+      "DyLoRA: Parameter Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Ran"
+    ],
+    [
+      "cs.CL",
+      "2212.13138",
+      "Large Language Models Encode Clinical Knowledge"
+    ],
+    [
+      "cs.CL",
+      "2112.10684",
+      "Efficient Large Scale Language Modeling with Mixtures of Experts"
+    ],
+    [
+      "cs.CV",
+      "2201.08845",
+      "Point-NeRF: Point-based Neural Radiance Fields"
+    ],
+    [
+      "cs.CV",
+      "2010.07492",
+      "NeRF++: Analyzing and Improving Neural Radiance Fields"
+    ],
+    [
+      "cs.CV",
+      "2112.03907",
+      "Ref-NeRF: Structured View-Dependent Appearance for Neural Radiance Fields"
+    ],
+    [
+      "cs.CV",
+      "1605.04253",
+      "An Empirical Study and Analysis of Generalized Zero-Shot Learning for Object Recognition i"
+    ],
+    [
+      "cs.CV",
+      "2112.00724",
+      "RegNeRF: Regularizing Neural Radiance Fields for View Synthesis from Sparse Inputs"
+    ],
+    [
+      "cs.CV",
+      "2107.02791",
+      "Depth-supervised NeRF: Fewer Views and Faster Training for Free"
+    ],
+    [
+      "cs.LG",
+      "2111.02801",
+      "Gradient-enhanced physics-informed neural networks for forward and inverse PDE problems"
+    ],
+    [
+      "cs.LG",
+      "2010.01264",
+      "HeteroFL: Computation and Communication Efficient Federated Learning for Heterogeneous Cli"
+    ],
+    [
+      "cs.LG",
+      "2111.01872",
+      "Towards Fairness-Aware Federated Learning"
+    ],
+    [
+      "cs.LG",
+      "1910.01991",
+      "Clustered Federated Learning: Model-Agnostic Distributed Multi-Task Optimization under Pri"
+    ],
+    [
+      "cs.AI",
+      "2110.10790",
+      "Human-Centered Explainable AI (XAI): From Algorithms to User Experiences"
+    ],
+    [
+      "cs.AI",
+      "1811.01439",
+      "Explaining Explanations in AI"
+    ],
+    [
+      "cs.AI",
+      "1705.10868",
+      "Lifelong Multi-Agent Path Finding for Online Pickup and Delivery Tasks"
+    ]
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "axis_medians": {
+    "earth_quaker": {
+      "impact": 1.0,
+      "orig": 0.927,
+      "n": 97
+    },
+    "popular_derivative": {
+      "impact": 0.999,
+      "orig": 0.712,
+      "n": 45
+    },
+    "underrated": {
+      "impact": 0.986,
+      "orig": 0.761,
+      "n": 27
+    }
+  },
+  "binary_hi_impact": {
+    "n": 140,
+    "n_eq": 96,
+    "n_pd": 44,
+    "auc": 0.758,
+    "earth_class": {
+      "precision": 0.83,
+      "recall": 0.76,
+      "f1": 0.793,
+      "tp": 73,
+      "fp": 15,
+      "fn": 23,
+      "tn": 29
+    },
+    "popular_class": {
+      "precision": 0.558,
+      "recall": 0.659,
+      "f1": 0.604,
+      "tp": 29,
+      "fp": 23,
+      "fn": 15,
+      "tn": 73
+    },
+    "macro_f1": 0.699,
+    "accuracy": 0.729
+  },
+  "per_topic": {
+    "cs.AI": {
+      "precision": 0.875,
+      "recall": 0.7,
+      "f1": 0.778,
+      "auc": 0.5,
+      "n": 12
+    },
+    "cs.CL": {
+      "precision": 0.758,
+      "recall": 0.833,
+      "f1": 0.794,
+      "auc": 0.8,
+      "n": 47
+    },
+    "cs.CV": {
+      "precision": 0.913,
+      "recall": 0.808,
+      "f1": 0.857,
+      "auc": 0.846,
+      "n": 37
+    },
+    "cs.LG": {
+      "precision": 0.833,
+      "recall": 0.667,
+      "f1": 0.741,
+      "auc": 0.729,
+      "n": 44
+    }
+  }
+}

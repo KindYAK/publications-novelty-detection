@@ -1,0 +1,626 @@
+{
+  "cs.CL": {
+    "method_says_earthquaker": [
+      [
+        "1705.04304",
+        2017,
+        "A Deep Reinforced Model for Abstractive Summarization"
+      ],
+      [
+        "2212.10403",
+        2022,
+        "Towards Reasoning in Large Language Models: A Survey"
+      ],
+      [
+        "2312.10997",
+        2023,
+        "Retrieval-Augmented Generation for Large Language Models: A Survey"
+      ],
+      [
+        "2109.10465",
+        2021,
+        "Scalable and Efficient MoE Training for Multitask Multilingual Models"
+      ],
+      [
+        "2507.18910",
+        2025,
+        "A Systematic Review of Key Retrieval-Augmented Generation (RAG) Systems: Progres"
+      ],
+      [
+        "2407.13193",
+        2024,
+        "Retrieval-Augmented Generation for Natural Language Processing: A Survey"
+      ],
+      [
+        "1903.09588",
+        2019,
+        "Utilizing BERT for Aspect-Based Sentiment Analysis via Constructing Auxiliary Se"
+      ],
+      [
+        "2601.02972",
+        2026,
+        "Correct, Concise and Complete: Multi-stage Training For Adaptive Reasoning"
+      ],
+      [
+        "2311.05232",
+        2023,
+        "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challe"
+      ],
+      [
+        "2210.07558",
+        2022,
+        "DyLoRA: Parameter Efficient Tuning of Pre-trained Models using Dynamic Search-Fr"
+      ],
+      [
+        "1904.11679",
+        2019,
+        "Fake News Early Detection: An Interdisciplinary Study"
+      ],
+      [
+        "2407.01219",
+        2024,
+        "Searching for Best Practices in Retrieval-Augmented Generation"
+      ],
+      [
+        "2509.08827",
+        2025,
+        "A Survey of Reinforcement Learning for Large Reasoning Models"
+      ],
+      [
+        "2309.01219",
+        2023,
+        "Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models"
+      ],
+      [
+        "2212.13138",
+        2022,
+        "Large Language Models Encode Clinical Knowledge"
+      ]
+    ],
+    "method_says_popular": [
+      [
+        "2410.10116",
+        2024,
+        "How to Construct Random Unitaries"
+      ],
+      [
+        "2508.04830",
+        2025,
+        "Federal Reserve Communication and the COVID-19 Pandemic"
+      ],
+      [
+        "2602.24071",
+        2026,
+        "SongSong: A Time Phonograph for Chinese SongCi Music from Thousand of Years Away"
+      ],
+      [
+        "2409.19005",
+        2024,
+        "What is a Digital Twin Anyway? Deriving the Definition for the Built Environment"
+      ],
+      [
+        "2602.22200",
+        2026,
+        "SumTablets: A Transliteration Dataset of Sumerian Tablets"
+      ],
+      [
+        "2603.09785",
+        2026,
+        "EPIC-EuroParl-UdS: Information-Theoretic Perspectives on Translation and Interpr"
+      ],
+      [
+        "2603.02860",
+        2026,
+        "The Distribution of Phoneme Frequencies across the World's Languages: Macroscopi"
+      ],
+      [
+        "2603.10160",
+        2026,
+        "ReMix: Reinforcement routing for mixtures of LoRAs in LLM finetuning"
+      ],
+      [
+        "2508.16303",
+        2025,
+        "JaParaPat: A Large-Scale Japanese-English Parallel Patent Application Corpus"
+      ],
+      [
+        "2006.02633",
+        2020,
+        "Stopwords in Technical Language Processing"
+      ],
+      [
+        "2603.09758",
+        2026,
+        "Beyond Fine-Tuning: Robust Food Entity Linking under Ontology Drift with FoodOnt"
+      ],
+      [
+        "2510.19996",
+        2025,
+        "A Fundamental Algorithm for Dependency Parsing (With Corrections)"
+      ],
+      [
+        "2004.11204",
+        2020,
+        "Classification using Hyperdimensional Computing: A Review"
+      ],
+      [
+        "2106.11342",
+        2021,
+        "Dive into Deep Learning"
+      ],
+      [
+        "2601.03267",
+        2025,
+        "OpenAI GPT-5 System Card"
+      ]
+    ]
+  },
+  "cs.CV": {
+    "method_says_earthquaker": [
+      [
+        "2010.07492",
+        2020,
+        "NeRF++: Analyzing and Improving Neural Radiance Fields"
+      ],
+      [
+        "2403.11134",
+        2024,
+        "Recent Advances in 3D Gaussian Splatting"
+      ],
+      [
+        "1607.05910",
+        2016,
+        "Visual Question Answering: A Survey of Methods and Datasets"
+      ],
+      [
+        "2112.00724",
+        2021,
+        "RegNeRF: Regularizing Neural Radiance Fields for View Synthesis from Sparse Inpu"
+      ],
+      [
+        "2206.00878",
+        2022,
+        "EfficientNeRF: Efficient Neural Radiance Fields"
+      ],
+      [
+        "2401.03890",
+        2024,
+        "A Survey on 3D Gaussian Splatting"
+      ],
+      [
+        "2111.15234",
+        2021,
+        "NeRFReN: Neural Radiance Fields with Reflections"
+      ],
+      [
+        "2011.13961",
+        2020,
+        "D-NeRF: Neural Radiance Fields for Dynamic Scenes"
+      ],
+      [
+        "2404.10484",
+        2024,
+        "AbsGS: Recovering Fine Details for 3D Gaussian Splatting"
+      ],
+      [
+        "2501.13975",
+        2025,
+        "3DGS$^2$: Near Second-order Converging 3D Gaussian Splatting"
+      ],
+      [
+        "2304.10517",
+        2023,
+        "Segment Anything Model for Medical Image Analysis: an Experimental Study"
+      ],
+      [
+        "2112.03907",
+        2021,
+        "Ref-NeRF: Structured View-Dependent Appearance for Neural Radiance Fields"
+      ],
+      [
+        "2501.01926",
+        2025,
+        "Mitigating Hallucination for Large Vision Language Model by Inter-Modality Corre"
+      ],
+      [
+        "2008.02268",
+        2020,
+        "NeRF in the Wild: Neural Radiance Fields for Unconstrained Photo Collections"
+      ],
+      [
+        "2311.13681",
+        2023,
+        "Compact 3D Gaussian Representation for Radiance Field"
+      ]
+    ],
+    "method_says_popular": [
+      [
+        "2410.09979",
+        2024,
+        "Facial Width-to-Height Ratio Does Not Predict Self-Reported Behavioral Tendencie"
+      ],
+      [
+        "2511.02717",
+        2025,
+        "An unscented Kalman filter method for real time input-parameter-state estimation"
+      ],
+      [
+        "2511.02426",
+        2025,
+        "A Kullback-Leibler divergence method for input-system-state identification"
+      ],
+      [
+        "2511.21143",
+        2025,
+        "STAR: Smartphone-analogous Typing in Augmented Reality"
+      ],
+      [
+        "2106.06158",
+        2021,
+        "PyGAD: An Intuitive Genetic Algorithm Python Library"
+      ],
+      [
+        "2410.06001",
+        2024,
+        "TapType: Ten-finger text entry on everyday surfaces via Bayesian inference"
+      ],
+      [
+        "2301.11198",
+        2023,
+        "I-24 MOTION: An instrument for freeway traffic science"
+      ],
+      [
+        "2008.00103",
+        2020,
+        "F*: An Interpretable Transformation of the F-measure"
+      ],
+      [
+        "2503.18955",
+        2025,
+        "Is there a future for AI without representation?"
+      ],
+      [
+        "2008.11239",
+        2020,
+        "HoloLens 2 Research Mode as a Tool for Computer Vision Research"
+      ],
+      [
+        "2207.09442",
+        2022,
+        "Theseus: A Library for Differentiable Nonlinear Optimization"
+      ],
+      [
+        "2209.03245",
+        2022,
+        "The HoloLens in Medicine: A systematic Review and Taxonomy"
+      ],
+      [
+        "2401.14444",
+        2024,
+        "ICASSP 2024 Speech Signal Improvement Challenge"
+      ],
+      [
+        "2601.10687",
+        2026,
+        "A continental-scale dataset of ground beetles with high-resolution images and va"
+      ],
+      [
+        "2409.18839",
+        2024,
+        "MinerU: An Open-Source Solution for Precise Document Content Extraction"
+      ]
+    ]
+  },
+  "cs.LG": {
+    "method_says_earthquaker": [
+      [
+        "1912.04977",
+        2019,
+        "Advances and Open Problems in Federated Learning"
+      ],
+      [
+        "2501.14859",
+        2025,
+        "Dynamic Adaptation of LoRA Fine-Tuning for Efficient and Task-Specific Optimizat"
+      ],
+      [
+        "2111.02801",
+        2021,
+        "Gradient-enhanced physics-informed neural networks for forward and inverse PDE p"
+      ],
+      [
+        "2405.09673",
+        2024,
+        "LoRA Learns Less and Forgets Less"
+      ],
+      [
+        "1804.08333",
+        2018,
+        "Client Selection for Federated Learning with Heterogeneous Resources in Mobile E"
+      ],
+      [
+        "1703.06856",
+        2017,
+        "Counterfactual Fairness"
+      ],
+      [
+        "2502.01755",
+        2025,
+        "Robust Federated Finetuning of LLMs via Alternating Optimization of LoRA"
+      ],
+      [
+        "2402.12354",
+        2024,
+        "LoRA+: Efficient Low Rank Adaptation of Large Models"
+      ],
+      [
+        "2309.02411",
+        2023,
+        "Delta-LoRA: Fine-Tuning High-Rank Parameters with the Delta of Low-Rank Matrices"
+      ],
+      [
+        "2401.04151",
+        2024,
+        "Chain of LoRA: Efficient Fine-tuning of Language Models via Residual Learning"
+      ],
+      [
+        "2504.00254",
+        2025,
+        "ElaLoRA: Elastic & Learnable Low-Rank Adaptation for Efficient Model Fine-Tuning"
+      ],
+      [
+        "2502.14816",
+        2025,
+        "Dynamic Low-Rank Sparse Adaptation for Large Language Models"
+      ],
+      [
+        "1806.00069",
+        2018,
+        "Explaining Explanations: An Overview of Interpretability of Machine Learning"
+      ],
+      [
+        "2010.01264",
+        2020,
+        "HeteroFL: Computation and Communication Efficient Federated Learning for Heterog"
+      ],
+      [
+        "2211.01549",
+        2022,
+        "Client Selection in Federated Learning: Principles, Challenges, and Opportunitie"
+      ]
+    ],
+    "method_says_popular": [
+      [
+        "2302.13088",
+        2023,
+        "Kahramanmaras-Gaziantep, Turkiye Mw 7.8 Earthquake on February 6, 2023: Prelimin"
+      ],
+      [
+        "2503.10278",
+        2025,
+        "Climate land use and other drivers impacts on island ecosystem services: a globa"
+      ],
+      [
+        "2410.18123",
+        2024,
+        "Movement Control of Smart Mosque's Domes using CSRNet and Fuzzy Logic Techniques"
+      ],
+      [
+        "2312.10127",
+        2023,
+        "How Does It Function? Characterizing Long-term Trends in Production Serverless W"
+      ],
+      [
+        "2506.05631",
+        2025,
+        "The TESS Ten Thousand Catalog: 10,001 uniformly-vetted and -validated Eclipsing "
+      ],
+      [
+        "2401.09356",
+        2024,
+        "Swing: Short-cutting Rings for Higher Bandwidth Allreduce"
+      ],
+      [
+        "2502.01520",
+        2025,
+        "Prioritizing App Reviews for Developer Responses on Google Play"
+      ],
+      [
+        "2307.04427",
+        2023,
+        "Observation of high-energy neutrinos from the Galactic plane"
+      ],
+      [
+        "2010.02047",
+        2020,
+        "Discovering Object-Centric Petri Nets"
+      ],
+      [
+        "2505.19083",
+        2025,
+        "New Expansion Rate Anomalies at Characteristic Redshifts Geometrically Determine"
+      ],
+      [
+        "2512.19007",
+        2025,
+        "The 6th International Verification of Neural Networks Competition (VNN-COMP 2025"
+      ],
+      [
+        "2301.00363",
+        2023,
+        "Mapping smallholder cashew plantations to inform sustainable tree crop expansion"
+      ],
+      [
+        "2403.18833",
+        2024,
+        "A New Method for Sensorless Estimation of the Speed and Position in Brushed DC M"
+      ],
+      [
+        "2603.04915",
+        2026,
+        "EVMbench: Evaluating AI Agents on Smart Contract Security"
+      ],
+      [
+        "2501.17880",
+        2025,
+        "Assessment of the January 2025 Los Angeles County wildfires: A multi-modal analy"
+      ]
+    ]
+  },
+  "cs.AI": {
+    "method_says_earthquaker": [
+      [
+        "2006.00093",
+        2020,
+        "Explainable Artificial Intelligence: a Systematic Review"
+      ],
+      [
+        "2502.03671",
+        2025,
+        "Advancing Reasoning in Large Language Models: Promising Methods and Approaches"
+      ],
+      [
+        "2402.00888",
+        2024,
+        "Security and Privacy Challenges of Large Language Models: A Survey"
+      ],
+      [
+        "1706.07269",
+        2017,
+        "Explanation in Artificial Intelligence: Insights from the Social Sciences"
+      ],
+      [
+        "2305.19860",
+        2023,
+        "A Survey on Large Language Models for Recommendation"
+      ],
+      [
+        "1902.01876",
+        2019,
+        "Explanation in Human-AI Systems: A Literature Meta-Review, Synopsis of Key Ideas"
+      ],
+      [
+        "2501.09686",
+        2025,
+        "Towards Large Reasoning Models: A Survey of Reinforced Reasoning with Large Lang"
+      ],
+      [
+        "2401.09042",
+        2024,
+        "LLMs for Relational Reasoning: How Far are We?"
+      ],
+      [
+        "2502.09100",
+        2025,
+        "Logical Reasoning in Large Language Models: A Survey"
+      ],
+      [
+        "2210.11584",
+        2022,
+        "Towards Human-centered Explainable AI: A Survey of User Studies for Model Explan"
+      ],
+      [
+        "2107.07045",
+        2021,
+        "Explainable AI: current status and future directions"
+      ],
+      [
+        "2403.08424",
+        2024,
+        "Distract Large Language Models for Automatic Jailbreak Attack"
+      ],
+      [
+        "2501.09136",
+        2025,
+        "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG"
+      ],
+      [
+        "2401.06824",
+        2024,
+        "Revisiting Jailbreaking for Large Language Models: A Representation Engineering "
+      ],
+      [
+        "2601.11044",
+        2026,
+        "AgencyBench: Benchmarking the Frontiers of Autonomous Agents in 1M-Token Real-Wo"
+      ]
+    ],
+    "method_says_popular": [
+      [
+        "2103.15206",
+        2021,
+        "Knowledge, beliefs, attitudes and perceived risk about COVID-19 vaccine and dete"
+      ],
+      [
+        "2603.09942",
+        2026,
+        "Towards Flexible Spectrum Access: Data-Driven Insights into Spectrum Demand"
+      ],
+      [
+        "2211.00221",
+        2022,
+        "Review on Monitoring, Operation and Maintenance of Smart Offshore Wind Farms"
+      ],
+      [
+        "1910.01423",
+        2019,
+        "A Commentary on \"Breaking Row and Column Symmetries in Matrix Models\""
+      ],
+      [
+        "2511.20843",
+        2025,
+        "A Review of Pseudospectral Optimal Control: From Theory to Flight"
+      ],
+      [
+        "2602.16807",
+        2026,
+        "Improved Upper Bounds for Slicing the Hypercube"
+      ],
+      [
+        "1606.04327",
+        2016,
+        "Entropy/IP: Uncovering Structure in IPv6 Addresses"
+      ],
+      [
+        "2110.10617",
+        2021,
+        "Colosseum: Large-Scale Wireless Experimentation Through Hardware-in-the-Loop Net"
+      ],
+      [
+        "2511.08072",
+        2025,
+        "Clustering-based Anomaly Detection in Multivariate Time Series Data"
+      ],
+      [
+        "2308.00382",
+        2023,
+        "Artificial-Intelligence-Based Triple Phase Shift Modulation for Dual Active Brid"
+      ],
+      [
+        "2103.10213",
+        2021,
+        "ICDAR2019 Competition on Scanned Receipt OCR and Information Extraction"
+      ],
+      [
+        "2601.07854",
+        2026,
+        "Immunological Density Shapes Recovery Trajectories in Long COVID"
+      ],
+      [
+        "2512.21419",
+        2025,
+        "Three-way conflict analysis based on alliance and conflict functions"
+      ],
+      [
+        "2501.02975",
+        2025,
+        "Fuzzy Granule Density-Based Outlier Detection with Multi-Scale Granular Balls"
+      ],
+      [
+        "2512.21421",
+        2025,
+        "Three-way decision with incomplete information based on similarity and satisfiab"
+      ]
+    ]
+  }
+}
