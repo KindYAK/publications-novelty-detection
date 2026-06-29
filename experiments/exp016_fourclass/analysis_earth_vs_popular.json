@@ -1,0 +1,63 @@
+{
+ "target": "earth_vs_popular",
+ "n": 142,
+ "positives": 97,
+ "n_eval": 142,
+ "auc_full": 0.648,
+ "auc_pure": 0.621,
+ "single_auc": {
+  "r_after_density": 0.759,
+  "r_frac_after": 0.67,
+  "r_prior_nov": 0.425,
+  "r_n_before": 0.423,
+  "r_nbr_mean": 0.433,
+  "r_nbr_p90": 0.422,
+  "r_nbr_max": 0.403,
+  "r_after_cit": 0.603,
+  "lead_pct": 0.488
+ },
+ "leave_one_out_auc": {
+  "r_after_density": 0.577,
+  "r_frac_after": 0.671,
+  "r_prior_nov": 0.666,
+  "r_n_before": 0.635,
+  "r_nbr_mean": 0.661,
+  "r_nbr_p90": 0.651,
+  "r_nbr_max": 0.631,
+  "r_after_cit": 0.631,
+  "lead_pct": 0.65
+ },
+ "shap_mean_abs": {
+  "r_after_density": 1.2174,
+  "r_frac_after": 0.7725,
+  "r_prior_nov": 0.2809,
+  "r_n_before": 0.3559,
+  "r_nbr_mean": 0.4147,
+  "r_nbr_p90": 0.3166,
+  "r_nbr_max": 0.4601,
+  "r_after_cit": 0.5905,
+  "lead_pct": 0.7261
+ },
+ "stability_field": [
+  {
+   "field": "cs.CL",
+   "auc": 0.802,
+   "n": 48
+  },
+  {
+   "field": "cs.CV",
+   "auc": 0.852,
+   "n": 38
+  },
+  {
+   "field": "cs.LG",
+   "auc": 0.729,
+   "n": 44
+  },
+  {
+   "field": "cs.AI",
+   "auc": 0.5,
+   "n": 12
+  }
+ ]
+}

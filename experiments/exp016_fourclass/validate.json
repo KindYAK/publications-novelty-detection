@@ -1,0 +1,190 @@
+{
+ "gap": [
+  {
+   "regime": "экспертный gold (earth vs popular)",
+   "auc": 0.759,
+   "n": 142
+  },
+  {
+   "regime": "agent на gold-срезе",
+   "auc": 0.796,
+   "n": 55
+  },
+  {
+   "regime": "agent, только hi-impact",
+   "auc": 0.613,
+   "n": 165
+  },
+  {
+   "regime": "agent, открытый корпус (non-gold)",
+   "auc": 0.415,
+   "n": 220
+  }
+ ],
+ "quadrant_orig_rate": [
+  {
+   "cell": "EARTH",
+   "pct": 39.1,
+   "n": 92
+  },
+  {
+   "cell": "FORGOTTEN",
+   "pct": 1.8,
+   "n": 55
+  },
+  {
+   "cell": "POPULAR",
+   "pct": 23.3,
+   "n": 73
+  },
+  {
+   "cell": "ordinary",
+   "pct": 5.5,
+   "n": 55
+  }
+ ],
+ "honest_4class": [
+  {
+   "cls": "EARTH",
+   "P": 0.39,
+   "R": 0.68,
+   "F1": 0.5,
+   "n": 53
+  },
+  {
+   "cls": "FORGOTTEN",
+   "P": 0.02,
+   "R": 0.25,
+   "F1": 0.03,
+   "n": 4
+  },
+  {
+   "cls": "POPULAR",
+   "P": 0.77,
+   "R": 0.5,
+   "F1": 0.61,
+   "n": 112
+  },
+  {
+   "cls": "ordinary",
+   "P": 0.95,
+   "R": 0.49,
+   "F1": 0.65,
+   "n": 106
+  }
+ ],
+ "new_originators": [
+  {
+   "id": "1912.05074",
+   "title": "UNet++: Redesigning Skip Connections to Exploit Multiscale Features in",
+   "agree": 1,
+   "o": 0.85,
+   "i": 1.0,
+   "quad": "EARTH"
+  },
+  {
+   "id": "2404.13013",
+   "title": "Groma: Localized Visual Tokenization for Grounding Multimodal Large La",
+   "agree": 1,
+   "o": 0.46,
+   "i": 0.99,
+   "quad": "POPULAR"
+  },
+  {
+   "id": "1703.06114",
+   "title": "Deep Sets",
+   "agree": 1,
+   "o": 0.35,
+   "i": 0.99,
+   "quad": "POPULAR"
+  },
+  {
+   "id": "2203.15102",
+   "title": "Rethinking Semantic Segmentation: A Prototype View",
+   "agree": 1,
+   "o": 0.6,
+   "i": 0.98,
+   "quad": "POPULAR"
+  },
+  {
+   "id": "1704.08847",
+   "title": "Parseval Networks: Improving Robustness to Adversarial Examples",
+   "agree": 1,
+   "o": 0.18,
+   "i": 0.96,
+   "quad": "POPULAR"
+  },
+  {
+   "id": "1811.03163",
+   "title": "Contrastive Explanation: A Structural-Model Approach",
+   "agree": 1,
+   "o": 0.86,
+   "i": 0.95,
+   "quad": "EARTH"
+  },
+  {
+   "id": "2003.04668",
+   "title": "Incremental Few-Shot Object Detection",
+   "agree": 1,
+   "o": 0.95,
+   "i": 0.94,
+   "quad": "EARTH"
+  },
+  {
+   "id": "2203.05818",
+   "title": "ZIN: When and How to Learn Invariance Without Environment Partition?",
+   "agree": 1,
+   "o": 0.09,
+   "i": 0.94,
+   "quad": "POPULAR"
+  },
+  {
+   "id": "2207.10342",
+   "title": "Language Model Cascades",
+   "agree": 1,
+   "o": 0.67,
+   "i": 0.93,
+   "quad": "POPULAR"
+  },
+  {
+   "id": "2310.10773",
+   "title": "Gotta be SAFE: A New Framework for Molecular Design",
+   "agree": 1,
+   "o": 0.52,
+   "i": 0.92,
+   "quad": "POPULAR"
+  },
+  {
+   "id": "2111.00899",
+   "title": "Equivariant Contrastive Learning",
+   "agree": 1,
+   "o": 0.87,
+   "i": 0.92,
+   "quad": "EARTH"
+  },
+  {
+   "id": "2603.06679",
+   "title": "MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Ga",
+   "agree": 1,
+   "o": 0.06,
+   "i": 0.45,
+   "quad": "ordinary"
+  },
+  {
+   "id": "2405.13972",
+   "title": "Infinite-Dimensional Feature Interaction",
+   "agree": 1,
+   "o": 0.24,
+   "i": 0.45,
+   "quad": "ordinary"
+  },
+  {
+   "id": "2402.10575",
+   "title": "Symbolic Autoencoding for Self-Supervised Sequence Learning",
+   "agree": 1,
+   "o": 0.55,
+   "i": 0.35,
+   "quad": "ordinary"
+  }
+ ]
+}
