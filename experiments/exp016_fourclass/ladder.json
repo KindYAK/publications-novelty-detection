@@ -1,0 +1,158 @@
+{
+ "gold_earth_vs_popular": {
+  "n": 142,
+  "pos": 97,
+  "singles": {
+   "r_after_density": 0.759,
+   "r_frac_after": 0.67,
+   "r_prior_nov": 0.425,
+   "r_n_before": 0.423,
+   "r_nbr_mean": 0.433,
+   "r_nbr_p90": 0.422,
+   "r_nbr_max": 0.403,
+   "r_after_cit": 0.603,
+   "lead_pct": 0.488,
+   "r_fm": 0.652,
+   "r_wl": 0.688,
+   "ew": 0.578
+  },
+  "ladder": [
+   {
+    "added": "r_after_density",
+    "feats": [
+     "r_after_density"
+    ],
+    "auc": 0.759
+   },
+   {
+    "added": "r_wl",
+    "feats": [
+     "r_after_density",
+     "r_wl"
+    ],
+    "auc": 0.74
+   },
+   {
+    "added": "r_n_before",
+    "feats": [
+     "r_after_density",
+     "r_wl",
+     "r_n_before"
+    ],
+    "auc": 0.747
+   },
+   {
+    "added": "r_nbr_max",
+    "feats": [
+     "r_after_density",
+     "r_wl",
+     "r_n_before",
+     "r_nbr_max"
+    ],
+    "auc": 0.757
+   },
+   {
+    "added": "ew",
+    "feats": [
+     "r_after_density",
+     "r_wl",
+     "r_n_before",
+     "r_nbr_max",
+     "ew"
+    ],
+    "auc": 0.757
+   }
+  ],
+  "start_ci": [
+   0.759,
+   0.675,
+   0.839
+  ],
+  "best_ci": [
+   0.759,
+   0.675,
+   0.839
+  ],
+  "best_feats": [
+   "r_after_density"
+  ]
+ },
+ "agent_hi_impact_corpus": {
+  "n": 110,
+  "pos": 14,
+  "singles": {
+   "r_after_density": 0.39,
+   "r_frac_after": 0.42,
+   "r_prior_nov": 0.629,
+   "r_n_before": 0.56,
+   "r_nbr_mean": 0.539,
+   "r_nbr_p90": 0.558,
+   "r_nbr_max": 0.538,
+   "r_after_cit": 0.431,
+   "lead_pct": 0.561,
+   "r_fm": 0.535,
+   "r_wl": 0.447,
+   "ew": 0.392
+  },
+  "ladder": [
+   {
+    "added": "r_prior_nov",
+    "feats": [
+     "r_prior_nov"
+    ],
+    "auc": 0.629
+   },
+   {
+    "added": "r_after_density",
+    "feats": [
+     "r_prior_nov",
+     "r_after_density"
+    ],
+    "auc": 0.542
+   },
+   {
+    "added": "ew",
+    "feats": [
+     "r_prior_nov",
+     "r_after_density",
+     "ew"
+    ],
+    "auc": 0.554
+   },
+   {
+    "added": "r_fm",
+    "feats": [
+     "r_prior_nov",
+     "r_after_density",
+     "ew",
+     "r_fm"
+    ],
+    "auc": 0.552
+   },
+   {
+    "added": "r_after_cit",
+    "feats": [
+     "r_prior_nov",
+     "r_after_density",
+     "ew",
+     "r_fm",
+     "r_after_cit"
+    ],
+    "auc": 0.555
+   }
+  ],
+  "start_ci": [
+   0.629,
+   0.477,
+   0.768
+  ],
+  "best_ci": [
+   0.629,
+   0.477,
+   0.768
+  ],
+  "best_feats": [
+   "r_prior_nov"
+  ]
+ }
+}

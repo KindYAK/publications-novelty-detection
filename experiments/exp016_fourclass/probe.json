@@ -1,0 +1,75 @@
+{
+ "models_ci": {
+  "single_after_density": [
+   0.759,
+   0.676,
+   0.84
+  ],
+  "pure4_loyo": [
+   0.625,
+   0.529,
+   0.72
+  ],
+  "full9_loyo": [
+   0.648,
+   0.55,
+   0.743
+  ],
+  "p_single_beats_full9": 0.996
+ },
+ "agent_label_predictors_open_corpus": {
+  "citations (fame)": [
+   0.694,
+   0.588,
+   0.8
+  ],
+  "after_density": [
+   0.415,
+   0.28,
+   0.555
+  ],
+  "frac_after": [
+   0.53,
+   0.401,
+   0.664
+  ]
+ },
+ "fame_word_share_in_originator_reasons": 0.474,
+ "year_buckets_open_corpus": [
+  {
+   "bucket": "≤2023 (знакомая эра)",
+   "n": 120,
+   "orig_rate": 0.092,
+   "auc_cit": 0.821,
+   "auc_geom": 0.505
+  },
+  {
+   "bucket": "2024",
+   "n": 35,
+   "orig_rate": 0.086,
+   "auc_cit": 0.484,
+   "auc_geom": 0.156
+  },
+  {
+   "bucket": "≥2025 (post-cutoff)",
+   "n": 65,
+   "orig_rate": 0.062,
+   "auc_cit": 0.523,
+   "auc_geom": 0.385
+  }
+ ],
+ "expert_vs_agent_gold": {
+  "underrated": {
+   "n": 9,
+   "agent_originator_rate": 0.56
+  },
+  "earth": {
+   "n": 31,
+   "agent_originator_rate": 0.94
+  },
+  "popular": {
+   "n": 15,
+   "agent_originator_rate": 0.33
+  }
+ }
+}
