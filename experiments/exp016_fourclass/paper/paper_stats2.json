@@ -1,0 +1,318 @@
+{
+ "coverage_hi_impact": {
+  "r_frac_after": 1.0,
+  "r_prior_nov": 1.0,
+  "r_after_density": 1.0,
+  "r_n_before": 1.0,
+  "r_nbr_mean": 1.0,
+  "r_nbr_p90": 1.0,
+  "r_nbr_max": 1.0,
+  "r_after_cit": 1.0,
+  "lead_pct": 0.393,
+  "r_wl": 1.0,
+  "r_fm": 1.0,
+  "cit": 1.0
+ },
+ "delta_auc": {
+  "after_density − own citations": {
+   "delta": 0.123,
+   "ci": [
+    -0.005,
+    0.249
+   ],
+   "p_one_sided": 0.03
+  },
+  "after_density − FULL-9 (pooled OOF)": {
+   "delta": 0.094,
+   "ci": [
+    0.015,
+    0.177
+   ],
+   "p_one_sided": 0.011
+  },
+  "after_density − PURE-4 (pooled OOF)": {
+   "delta": 0.118,
+   "ci": [
+    0.045,
+    0.197
+   ],
+   "p_one_sided": 0.001
+  },
+  "O2 − after_density": {
+   "delta": 0.02,
+   "ci": [
+    -0.053,
+    0.097
+   ],
+   "p_one_sided": 0.309
+  }
+ },
+ "pooled_vs_perfold": {
+  "after_density": {
+   "pooled": 0.758,
+   "mean_per_fold": 0.764
+  },
+  "own citations": {
+   "pooled": 0.635,
+   "mean_per_fold": 0.619
+  },
+  "FULL-9": {
+   "pooled": 0.664,
+   "mean_per_fold": 0.705
+  },
+  "PURE-4": {
+   "pooled": 0.64,
+   "mean_per_fold": 0.73
+  }
+ },
+ "nested_single_feature": {
+  "picked_per_fold": {
+   "cs.CL": "r_after_density",
+   "cs.AI": "r_after_density",
+   "cs.CV": "r_after_density",
+   "cs.LG": "r_after_density"
+  },
+  "auc_pooled": 0.758,
+  "auc_mean_per_fold": 0.764
+ },
+ "max_statistic": {
+  "observed_max": 0.758,
+  "null_free_max_ci": [
+   0.683,
+   0.839
+  ],
+  "n_candidates": 11
+ },
+ "negative_genre_counts": {
+  "method-variant": 27,
+  "resource": 17
+ },
+ "negative_genre_listing": {
+  "resource": [
+   "Albumentations: fast and flexible image augmentations",
+   "BERTScore: Evaluating Text Generation with BERT",
+   "Benchmarking Deep Reinforcement Learning for Continuous Cont",
+   "Dota 2 with Large Scale Deep Reinforcement Learning",
+   "EMNIST: an extension of MNIST to handwritten letters",
+   "Fashion-MNIST: a Novel Image Dataset for Benchmarking Machin",
+   "GLUE: A Multi-Task Benchmark and Analysis Platform for Natur",
+   "HuggingFace's Transformers: State-of-the-art Natural Languag",
+   "Know What You Don't Know: Unanswerable Questions for SQuAD",
+   "On the Opportunities and Risks of Foundation Models",
+   "OpenAI Gym",
+   "PyTorch: An Imperative Style, High-Performance Deep Learning",
+   "SQuAD: 100,000+ Questions for Machine Comprehension of Text",
+   "SuperGLUE: A Stickier Benchmark for General-Purpose Language",
+   "TensorFlow: Large-Scale Machine Learning on Heterogeneous Di",
+   "XGBoost: A Scalable Tree Boosting System",
+   "XNLI: Evaluating Cross-lingual Sentence Representations"
+  ],
+  "method-variant": [
+   "A Call for Clarity in Reporting BLEU Scores",
+   "A ConvNet for the 2020s",
+   "A Distributional Perspective on Reinforcement Learning",
+   "ALBERT: A Lite BERT for Self-supervised Learning of Language",
+   "Addressing Function Approximation Error in Actor-Critic Meth",
+   "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent ",
+   "Bidirectional Attention Flow for Machine Comprehension",
+   "Decoupled Weight Decay Regularization",
+   "Deep High-Resolution Representation Learning for Visual Reco",
+   "Densely Connected Convolutional Networks",
+   "DistilBERT, a distilled version of BERT: smaller, faster, ch",
+   "ECA-Net: Efficient Channel Attention for Deep Convolutional ",
+   "ESRGAN: Enhanced Super-Resolution Generative Adversarial Net",
+   "EfficientNet: Rethinking Model Scaling for Convolutional Neu",
+   "Enriching Word Vectors with Subword Information",
+   "Evaluation: from precision, recall and F-measure to ROC, inf",
+   "Feature Pyramid Networks for Object Detection",
+   "IMPALA: Scalable Distributed Deep-RL with Importance Weighte",
+   "Improved Techniques for Training GANs",
+   "Longformer: The Long-Document Transformer",
+   "Measuring Massive Multitask Language Understanding",
+   "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+   "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networ",
+   "Soft Actor-Critic Algorithms and Applications",
+   "Squeeze-and-Excitation Networks",
+   "YOLOv4: Optimal Speed and Accuracy of Object Detection",
+   "mT5: A massively multilingual pre-trained text-to-text trans"
+  ]
+ },
+ "genre_split": {
+  "resource": {
+   "n_neg": 17,
+   "after_density": 0.818,
+   "ci": [
+    0.704,
+    0.915
+   ],
+   "own_citations": 0.689,
+   "median_orig_neg": 0.516
+  },
+  "method-variant": {
+   "n_neg": 27,
+   "after_density": 0.72,
+   "ci": [
+    0.607,
+    0.824
+   ],
+   "own_citations": 0.601,
+   "median_orig_neg": 0.732
+  },
+  "all negatives": {
+   "n_neg": 44,
+   "after_density": 0.758,
+   "median_orig_neg": 0.711
+  },
+  "positives median_orig": 0.927
+ },
+ "contested": {
+  "n_contested_in_contrast": 19,
+  "titles": [
+   "Concrete Problems in AI Safety",
+   "Wasserstein GAN",
+   "Mask R-CNN",
+   "Hindsight Experience Replay",
+   "Proximal Policy Optimization Algorithms",
+   "Rainbow: Combining Improvements in Deep Reinforcement Learni",
+   "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforce",
+   "BERT: Pre-training of Deep Bidirectional Transformers for La",
+   "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+   "Exploring the Limits of Transfer Learning with a Unified Tex",
+   "BART: Denoising Sequence-to-Sequence Pre-training for Natura",
+   "Unsupervised Cross-lingual Representation Learning at Scale",
+   "Retrieval-Augmented Generation for Knowledge-Intensive NLP T",
+   "Language Models are Few-Shot Learners",
+   "An Image is Worth 16x16 Words: Transformers for Image Recogn",
+   "Swin Transformer: Hierarchical Vision Transformer using Shif",
+   "Training language models to follow instructions with human f",
+   "ReAct: Synergizing Reasoning and Acting in Language Models",
+   "Tree of Thoughts: Deliberate Problem Solving with Large Lang"
+  ],
+  "auc_without_contested": 0.746,
+  "ci": [
+   0.65,
+   0.831
+  ],
+  "n": 121
+ },
+ "label_regimes_ci": {
+  "LLM labels, gold slice": {
+   "n": 55,
+   "pos": 39,
+   "originator_axis": [
+    0.796,
+    0.652,
+    0.91
+   ],
+   "citations": [
+    0.598,
+    0.42,
+    0.762
+   ]
+  },
+  "LLM labels, open corpus": {
+   "n": 220,
+   "pos": 18,
+   "originator_axis": [
+    0.415,
+    0.281,
+    0.552
+   ],
+   "citations": [
+    0.694,
+    0.587,
+    0.794
+   ]
+  },
+  "LLM labels, open corpus, top decile": {
+   "n": 110,
+   "pos": 14,
+   "originator_axis": [
+    0.39,
+    0.226,
+    0.568
+   ],
+   "citations": [
+    0.517,
+    0.33,
+    0.708
+   ]
+  },
+  "gold contrast (earthquake vs popular)": {
+   "n": 140,
+   "pos": 96,
+   "originator_axis": [
+    0.758,
+    0.67,
+    0.838
+   ]
+  }
+ },
+ "expert_annotator_agreement": {
+  "earthquake": {
+   "n": 31,
+   "agreement": 0.935
+  },
+  "popular derivative": {
+   "n": 15,
+   "agreement": 0.667
+  },
+  "underrated": {
+   "n": 9,
+   "agreement": 0.556
+  }
+ },
+ "underrated_placement": {
+  "n": 27,
+  "median_impact_pct": 0.986,
+  "share_impact_below_0.90": 0.074,
+  "share_orig_below_thr": 0.519,
+  "n_in_forgotten_cell": 0
+ },
+ "four_class_nongold": {
+  "n": 220,
+  "rows": [
+   {
+    "cls": "EARTH",
+    "P": 0.09,
+    "R": 0.36,
+    "F1": 0.14,
+    "n_true": 14
+   },
+   {
+    "cls": "POPULAR",
+    "P": 0.84,
+    "R": 0.48,
+    "F1": 0.61,
+    "n_true": 96
+   },
+   {
+    "cls": "FORGOTTEN",
+    "P": 0.02,
+    "R": 0.25,
+    "F1": 0.03,
+    "n_true": 4
+   },
+   {
+    "cls": "ORDINARY",
+    "P": 0.95,
+    "R": 0.5,
+    "F1": 0.65,
+    "n_true": 106
+   }
+  ]
+ },
+ "impact_threshold_citations_by_year": {
+  "2016": 318,
+  "2017": 308,
+  "2018": 223,
+  "2019": 177,
+  "2020": 126,
+  "2021": 102,
+  "2022": 70,
+  "2023": 55,
+  "2024": 28,
+  "2025": 7,
+  "2026": 1
+ }
+}
