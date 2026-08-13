@@ -1,0 +1,74 @@
+{
+ "n_embedded": 74976,
+ "models": {
+  "all-MiniLM-L6-v2": {
+   "auc": 0.679,
+   "ci": [
+    0.585,
+    0.77
+   ],
+   "n": 140,
+   "n_pos": 96,
+   "openai_same_subset": {
+    "auc": 0.758,
+    "ci": [
+     0.672,
+     0.841
+    ]
+   },
+   "delta_openai_minus_this": 0.079,
+   "delta_ci": [
+    0.004,
+    0.153
+   ],
+   "p_one_sided": 0.019,
+   "spearman_with_openai": 0.685
+  },
+  "SPECTER": {
+   "auc": 0.512,
+   "ci": [
+    0.418,
+    0.613
+   ],
+   "n": 140,
+   "n_pos": 96,
+   "openai_same_subset": {
+    "auc": 0.758,
+    "ci": [
+     0.672,
+     0.841
+    ]
+   },
+   "delta_openai_minus_this": 0.246,
+   "delta_ci": [
+    0.127,
+    0.357
+   ],
+   "p_one_sided": 0.0,
+   "spearman_with_openai": 0.255
+  },
+  "SciNCL": {
+   "auc": 0.635,
+   "ci": [
+    0.54,
+    0.731
+   ],
+   "n": 140,
+   "n_pos": 96,
+   "openai_same_subset": {
+    "auc": 0.758,
+    "ci": [
+     0.672,
+     0.841
+    ]
+   },
+   "delta_openai_minus_this": 0.123,
+   "delta_ci": [
+    0.014,
+    0.227
+   ],
+   "p_one_sided": 0.013,
+   "spearman_with_openai": 0.466
+  }
+ }
+}

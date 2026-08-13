@@ -1,0 +1,666 @@
+{
+ "_what": "external non-LLM validation with Semantic Scholar highly-influential citations (Valenzuela, Ha & Etzioni 2015)",
+ "_ratio": "influential_citation_count / (1 + citation_count)",
+ "_bootstrap": {
+  "replicates": 4000,
+  "ci": "percentile 2.5/97.5",
+  "seed": 0,
+  "unit": "papers for the gold contrast, matched PAIRS for the built contrast",
+  "p_one_sided": "fraction of paired replicates with AUC(after_density) - AUC(other) <= 0"
+ },
+ "data": {
+  "n_corpus": 442507,
+  "ss_join_rate": 1.0,
+  "citation_count_agrees_with_dataset_v3": true,
+  "influential_never_exceeds_total": true,
+  "median_influential_ratio_all": 0.0,
+  "spearman_ratio_vs_citation_pct_all": 0.5187
+ },
+ "task1_label_validation": {
+  "n_originator_nominations": 97,
+  "n_derivative_nominations": 45,
+  "n_top_decile": 140,
+  "n_originator_top_decile": 96,
+  "n_derivative_top_decile": 44,
+  "top_decile": {
+   "ratio": {
+    "auc": 0.532,
+    "ci": [
+     0.429,
+     0.636
+    ],
+    "n": 140
+   },
+   "ic": {
+    "auc": 0.533,
+    "ci": [
+     0.436,
+     0.63
+    ],
+    "n": 140
+   },
+   "cit": {
+    "auc": 0.635,
+    "ci": [
+     0.531,
+     0.731
+    ],
+    "n": 140
+   },
+   "r_after_density": {
+    "auc": 0.758,
+    "ci": [
+     0.672,
+     0.841
+    ],
+    "n": 140
+   },
+   "v2": {
+    "auc": 0.778,
+    "ci": [
+     0.694,
+     0.855
+    ],
+    "n": 140
+   },
+   "after_density_minus_ratio": {
+    "delta": 0.226,
+    "delta_ci": [
+     0.099,
+     0.355
+    ],
+    "p_one_sided_after_density_worse_or_equal": 0.0005
+   }
+  },
+  "all_nominations": {
+   "ratio": {
+    "auc": 0.537,
+    "ci": [
+     0.436,
+     0.641
+    ],
+    "n": 142
+   },
+   "ic": {
+    "auc": 0.538,
+    "ci": [
+     0.44,
+     0.635
+    ],
+    "n": 142
+   },
+   "cit": {
+    "auc": 0.637,
+    "ci": [
+     0.537,
+     0.734
+    ],
+    "n": 142
+   },
+   "r_after_density": {
+    "auc": 0.759,
+    "ci": [
+     0.676,
+     0.84
+    ],
+    "n": 142
+   },
+   "v2": {
+    "auc": 0.778,
+    "ci": [
+     0.698,
+     0.854
+    ],
+    "n": 142
+   },
+   "after_density_minus_ratio": {
+    "delta": 0.222,
+    "delta_ci": [
+     0.096,
+     0.341
+    ],
+    "p_one_sided_after_density_worse_or_equal": 0.0005
+   }
+  },
+  "influential_ratio_by_class_top_decile": {
+   "originator": {
+    "n": 96,
+    "median_ratio": 0.1344,
+    "mean_ratio": 0.1312,
+    "median_citations": 6418.5
+   },
+   "derivative": {
+    "n": 44,
+    "median_ratio": 0.1186,
+    "mean_ratio": 0.1267,
+    "median_citations": 6157.0
+   },
+   "underrated": {
+    "n": 25,
+    "median_ratio": 0.098,
+    "mean_ratio": 0.1091,
+    "median_citations": 2599.0
+   },
+   "unnominated": {
+    "n": 44517,
+    "median_ratio": 0.0827,
+    "mean_ratio": 0.0911,
+    "median_citations": 91.0
+   }
+  }
+ },
+ "top_decile_pool": {
+  "n": 44682,
+  "median_citations": 92.0,
+  "frac_ratio_zero": 0.1557
+ },
+ "caliper_sweep": {
+  "0.05": {
+   "n_pairs": 9931,
+   "auc_citation_pct": 0.5666,
+   "auc_after_density": 0.4756
+  },
+  "0.01": {
+   "n_pairs": 7146,
+   "auc_citation_pct": 0.517,
+   "auc_after_density": 0.4738
+  },
+  "0.005": {
+   "n_pairs": 5867,
+   "auc_citation_pct": 0.5056,
+   "auc_after_density": 0.4735
+  },
+  "0.002": {
+   "n_pairs": 5175,
+   "auc_citation_pct": 0.502,
+   "auc_after_density": 0.4741
+  },
+  "0.001": {
+   "n_pairs": 4697,
+   "auc_citation_pct": 0.5009,
+   "auc_after_density": 0.4764
+  }
+ },
+ "task2_contrast": {
+  "n_pairs": 5175,
+  "n_papers": 10350,
+  "max_citation_pct_gap_within_pair": 0.002,
+  "mean_citation_pct_gap": 0.000239,
+  "MATCH_CHECK_auc_citation_pct": 0.502,
+  "MATCH_CHECK_auc_log_citation_count": 0.5012,
+  "MATCH_CHECK_smd_citation_pct": 0.0072,
+  "median_citations_hi_ratio_arm": 93.0,
+  "median_citations_lo_ratio_arm": 92.0,
+  "median_influential_ratio_hi_arm": 0.1732,
+  "median_influential_ratio_lo_arm": 0.026,
+  "fields": {
+   "cs.LG": 4892,
+   "cs.CV": 2754,
+   "cs.CL": 1594,
+   "cs.AI": 1110
+  },
+  "years": {
+   "2016": 228,
+   "2017": 380,
+   "2018": 688,
+   "2019": 648,
+   "2020": 1274,
+   "2021": 1006,
+   "2022": 728,
+   "2023": 1126,
+   "2024": 2708,
+   "2025": 1564
+  },
+  "caliper": 0.002
+ },
+ "task2_axis": {
+  "r_after_density": {
+   "auc": 0.474,
+   "ci": [
+    0.463,
+    0.485
+   ],
+   "ci_paper_level_bootstrap": [
+    0.463,
+    0.485
+   ]
+  },
+  "originator_axis_v2": {
+   "auc": 0.517,
+   "ci": [
+    0.506,
+    0.528
+   ],
+   "ci_paper_level_bootstrap": [
+    0.506,
+    0.528
+   ]
+  },
+  "citation_pct_MATCH_CHECK": {
+   "auc": 0.502,
+   "ci": [
+    0.502,
+    0.502
+   ],
+   "ci_paper_level_bootstrap": [
+    0.491,
+    0.513
+   ],
+   "_note": "the pair bootstrap holds the matched pairs together, so this CI is tight by construction; the residual citation advantage is 0.002 of AUC either way"
+  },
+  "_note": "AUC > 0.5 means the axis is HIGHER for papers with a high influential-citation ratio, the direction the paper predicts.",
+  "per_field_year": {
+   "cs.AI 2018": {
+    "n": 40,
+    "auc": 0.5
+   },
+   "cs.AI 2019": {
+    "n": 56,
+    "auc": 0.445
+   },
+   "cs.AI 2020": {
+    "n": 134,
+    "auc": 0.464
+   },
+   "cs.AI 2021": {
+    "n": 234,
+    "auc": 0.453
+   },
+   "cs.AI 2024": {
+    "n": 408,
+    "auc": 0.431
+   },
+   "cs.AI 2025": {
+    "n": 154,
+    "auc": 0.488
+   },
+   "cs.CL 2017": {
+    "n": 64,
+    "auc": 0.446
+   },
+   "cs.CL 2018": {
+    "n": 108,
+    "auc": 0.463
+   },
+   "cs.CL 2019": {
+    "n": 176,
+    "auc": 0.395
+   },
+   "cs.CL 2020": {
+    "n": 260,
+    "auc": 0.379
+   },
+   "cs.CL 2021": {
+    "n": 302,
+    "auc": 0.344
+   },
+   "cs.CL 2022": {
+    "n": 336,
+    "auc": 0.34
+   },
+   "cs.CL 2025": {
+    "n": 284,
+    "auc": 0.544
+   },
+   "cs.CV 2016": {
+    "n": 90,
+    "auc": 0.507
+   },
+   "cs.CV 2017": {
+    "n": 146,
+    "auc": 0.482
+   },
+   "cs.CV 2018": {
+    "n": 214,
+    "auc": 0.551
+   },
+   "cs.CV 2019": {
+    "n": 332,
+    "auc": 0.506
+   },
+   "cs.CV 2020": {
+    "n": 530,
+    "auc": 0.405
+   },
+   "cs.CV 2021": {
+    "n": 132,
+    "auc": 0.451
+   },
+   "cs.CV 2022": {
+    "n": 44,
+    "auc": 0.529
+   },
+   "cs.CV 2023": {
+    "n": 70,
+    "auc": 0.509
+   },
+   "cs.CV 2024": {
+    "n": 914,
+    "auc": 0.487
+   },
+   "cs.CV 2025": {
+    "n": 282,
+    "auc": 0.535
+   },
+   "cs.LG 2016": {
+    "n": 92,
+    "auc": 0.48
+   },
+   "cs.LG 2017": {
+    "n": 150,
+    "auc": 0.436
+   },
+   "cs.LG 2018": {
+    "n": 326,
+    "auc": 0.456
+   },
+   "cs.LG 2019": {
+    "n": 84,
+    "auc": 0.407
+   },
+   "cs.LG 2020": {
+    "n": 350,
+    "auc": 0.531
+   },
+   "cs.LG 2021": {
+    "n": 338,
+    "auc": 0.517
+   },
+   "cs.LG 2022": {
+    "n": 334,
+    "auc": 0.559
+   },
+   "cs.LG 2023": {
+    "n": 1000,
+    "auc": 0.491
+   },
+   "cs.LG 2024": {
+    "n": 1374,
+    "auc": 0.479
+   },
+   "cs.LG 2025": {
+    "n": 844,
+    "auc": 0.506
+   }
+  },
+  "per_field_year_frac_above_half": 0.333
+ },
+ "task2_partial_spearman": {
+  "n": 44653,
+  "raw_spearman_axis_vs_ratio": 0.004,
+  "partial_spearman_given_citation_pct": -0.0202,
+  "ci_1000_boot": [
+   -0.0295,
+   -0.011
+  ],
+  "p_value": 2.06e-05,
+  "within_field_year_ranked_ratio": {
+   "raw": -0.0197,
+   "partial": -0.042,
+   "p_value": 6.41e-19
+  },
+  "spearman_ratio_vs_citation_pct": 0.1786
+ },
+ "task3_head_to_head": {
+  "r_after_density": {
+   "auc": 0.474,
+   "ci": [
+    0.463,
+    0.485
+   ],
+   "n": 10350
+  },
+  "cit": {
+   "auc": 0.502,
+   "ci": [
+    0.502,
+    0.502
+   ],
+   "n": 10350,
+   "delta_after_density": -0.028,
+   "delta_ci": [
+    -0.039,
+    -0.017
+   ],
+   "p_one_sided_after_density_worse_or_equal": 1.0
+  },
+  "r_frac_after": {
+   "auc": 0.5,
+   "ci": [
+    0.49,
+    0.511
+   ],
+   "n": 10350,
+   "delta_after_density": -0.026,
+   "delta_ci": [
+    -0.038,
+    -0.013
+   ],
+   "p_one_sided_after_density_worse_or_equal": 1.0
+  },
+  "r_prior_nov": {
+   "auc": 0.532,
+   "ci": [
+    0.521,
+    0.543
+   ],
+   "n": 10350,
+   "delta_after_density": -0.058,
+   "delta_ci": [
+    -0.078,
+    -0.037
+   ],
+   "p_one_sided_after_density_worse_or_equal": 1.0
+  },
+  "r_n_before": {
+   "auc": 0.52,
+   "ci": [
+    0.509,
+    0.53
+   ],
+   "n": 10350,
+   "delta_after_density": -0.045,
+   "delta_ci": [
+    -0.062,
+    -0.03
+   ],
+   "p_one_sided_after_density_worse_or_equal": 1.0
+  },
+  "r_after_cit": {
+   "auc": 0.485,
+   "ci": [
+    0.474,
+    0.496
+   ],
+   "n": 10350,
+   "delta_after_density": -0.011,
+   "delta_ci": [
+    -0.023,
+    0.002
+   ],
+   "p_one_sided_after_density_worse_or_equal": 0.9463
+  },
+  "r_nbr_mean": {
+   "auc": 0.486,
+   "ci": [
+    0.475,
+    0.497
+   ],
+   "n": 10350,
+   "delta_after_density": -0.012,
+   "delta_ci": [
+    -0.027,
+    0.003
+   ],
+   "p_one_sided_after_density_worse_or_equal": 0.94
+  },
+  "v2": {
+   "auc": 0.517,
+   "ci": [
+    0.506,
+    0.528
+   ],
+   "n": 10350,
+   "delta_after_density": -0.043,
+   "delta_ci": [
+    -0.05,
+    -0.036
+   ],
+   "p_one_sided_after_density_worse_or_equal": 1.0
+  },
+  "r_arts_new_terms": {
+   "auc": 0.498,
+   "ci": [
+    0.488,
+    0.508
+   ],
+   "n": 10350,
+   "delta_after_density": -0.024,
+   "delta_ci": [
+    -0.038,
+    -0.009
+   ],
+   "p_one_sided_after_density_worse_or_equal": 0.9992
+  },
+  "r_arts_reuse": {
+   "auc": 0.497,
+   "ci": [
+    0.487,
+    0.507
+   ],
+   "n": 10350,
+   "delta_after_density": -0.023,
+   "delta_ci": [
+    -0.037,
+    -0.008
+   ],
+   "p_one_sided_after_density_worse_or_equal": 0.9998
+  },
+  "r_arts_reuse_per_term": {
+   "auc": 0.497,
+   "ci": [
+    0.487,
+    0.508
+   ],
+   "n": 10350,
+   "delta_after_density": -0.023,
+   "delta_ci": [
+    -0.038,
+    -0.009
+   ],
+   "p_one_sided_after_density_worse_or_equal": 0.9998
+  },
+  "_positive_control": {
+   "features_whose_CI_clears_0.5": {
+    "r_prior_nov": 0.532,
+    "r_n_before": 0.52,
+    "v2": 0.517
+   },
+   "_why": "the contrast is not pure noise: some features do separate it above chance, so a near-chance or below-chance result for after_density is not a power problem"
+  }
+ },
+ "task3_sparse_coverage": {
+  "r_kelly_backward": {
+   "auc": 0.52,
+   "ci": [
+    0.467,
+    0.572
+   ],
+   "n": 472,
+   "delta_after_density": -0.055,
+   "delta_ci": [
+    -0.117,
+    0.007
+   ],
+   "p_one_sided_after_density_worse_or_equal": 0.9557,
+   "coverage_of_contrast": 0.046,
+   "MATCH_CHECK_auc_citation_pct_on_this_subset": 0.535,
+   "_caveat": "scored on a small non-matched subset: pairs are broken by the missing values, so the citation control is only approximate here",
+   "after_density_on_same_subset": 0.465
+  },
+  "r_kelly_forward": {
+   "auc": 0.585,
+   "ci": [
+    0.532,
+    0.634
+   ],
+   "n": 473,
+   "delta_after_density": -0.12,
+   "delta_ci": [
+    -0.172,
+    -0.069
+   ],
+   "p_one_sided_after_density_worse_or_equal": 1.0,
+   "coverage_of_contrast": 0.046,
+   "MATCH_CHECK_auc_citation_pct_on_this_subset": 0.535,
+   "_caveat": "scored on a small non-matched subset: pairs are broken by the missing values, so the citation control is only approximate here",
+   "after_density_on_same_subset": 0.464
+  },
+  "r_kelly_ratio": {
+   "auc": 0.544,
+   "ci": [
+    0.489,
+    0.596
+   ],
+   "n": 472,
+   "delta_after_density": -0.079,
+   "delta_ci": [
+    -0.146,
+    -0.013
+   ],
+   "p_one_sided_after_density_worse_or_equal": 0.9898,
+   "coverage_of_contrast": 0.046,
+   "MATCH_CHECK_auc_citation_pct_on_this_subset": 0.535,
+   "_caveat": "scored on a small non-matched subset: pairs are broken by the missing values, so the citation control is only approximate here",
+   "after_density_on_same_subset": 0.465
+  }
+ },
+ "sensitivity": {
+  "min_20_citations": {
+   "n_pairs": 4783,
+   "MATCH_CHECK_auc_citation_pct": 0.5025,
+   "auc_after_density": 0.471,
+   "ci": [
+    0.46,
+    0.483
+   ],
+   "auc_axis_v2": 0.52,
+   "median_ratio_hi_arm": 0.1733,
+   "median_ratio_lo_arm": 0.0291
+  },
+  "years_le_2023": {
+   "n_pairs": 3039,
+   "MATCH_CHECK_auc_citation_pct": 0.5033,
+   "auc_after_density": 0.463,
+   "ci": [
+    0.449,
+    0.477
+   ],
+   "auc_axis_v2": 0.491,
+   "median_ratio_hi_arm": 0.1731,
+   "median_ratio_lo_arm": 0.0364
+  },
+  "min_50_citations_years_le_2022": {
+   "n_pairs": 2461,
+   "MATCH_CHECK_auc_citation_pct": 0.5036,
+   "auc_after_density": 0.457,
+   "ci": [
+    0.442,
+    0.473
+   ],
+   "auc_axis_v2": 0.482,
+   "median_ratio_hi_arm": 0.1737,
+   "median_ratio_lo_arm": 0.0407
+  },
+  "decile_split": {
+   "n_pairs": 1610,
+   "MATCH_CHECK_auc_citation_pct": 0.5032,
+   "auc_after_density": 0.474,
+   "ci": [
+    0.455,
+    0.494
+   ],
+   "auc_axis_v2": 0.535
+  }
+ }
+}

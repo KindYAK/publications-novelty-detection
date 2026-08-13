@@ -1,0 +1,75 @@
+{
+ "n_embedded": 74976,
+ "ref_per_year": 400,
+ "est_tokens_per_model": 15172939,
+ "text_hash": "3e24ac25512f",
+ "models": {
+  "text-embedding-3-large": {
+   "auc": 0.74,
+   "ci": [
+    0.656,
+    0.818
+   ],
+   "n": 140,
+   "n_pos": 96,
+   "openai_same_subset": {
+    "auc": 0.758,
+    "ci": [
+     0.672,
+     0.841
+    ]
+   },
+   "delta_openai_minus_this": 0.018,
+   "delta_ci": [
+    -0.035,
+    0.072
+   ],
+   "p_one_sided": 0.262,
+   "spearman_with_openai": 0.844
+  },
+  "text-embedding-3-small": {
+   "auc": 0.746,
+   "ci": [
+    0.658,
+    0.831
+   ],
+   "n": 140,
+   "n_pos": 96,
+   "openai_same_subset": {
+    "auc": 0.758,
+    "ci": [
+     0.672,
+     0.841
+    ]
+   },
+   "delta_openai_minus_this": 0.012,
+   "delta_ci": [
+    -0.009,
+    0.034
+   ],
+   "p_one_sided": 0.136,
+   "spearman_with_openai": 0.972
+  }
+ },
+ "cost": {
+  "text-embedding-3-large": {
+   "billed_tokens": 15172939,
+   "usd": 1.9725
+  },
+  "total_usd": 2.276,
+  "text-embedding-3-small": {
+   "billed_tokens": 15172939,
+   "usd": 0.3035
+  }
+ },
+ "large_vs_small_rerun": {
+  "delta_large_minus_small": -0.006,
+  "delta_ci": [
+   -0.057,
+   0.045
+  ],
+  "p_one_sided_large_le_small": 0.591,
+  "spearman": 0.868,
+  "n": 140
+ }
+}

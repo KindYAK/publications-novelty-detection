@@ -1,0 +1,123 @@
+{
+ "n_resolved": 154,
+ "n_in_contrast": 125,
+ "n_pos": 83,
+ "zero_reference_share": 0.368,
+ "truncated_share": 0.472,
+ "auc": {
+  "all": {
+   "n": 125,
+   "n_pos": 83,
+   "DI1_nok": {
+    "auc": 0.622,
+    "ci": [
+     0.522,
+     0.72
+    ],
+    "n": 125
+   },
+   "DI5_nok": {
+    "auc": 0.598,
+    "ci": [
+     0.495,
+     0.701
+    ],
+    "n": 124
+   },
+   "after_density": {
+    "auc": 0.752,
+    "ci": [
+     0.66,
+     0.838
+    ],
+    "n": 125
+   },
+   "citations": {
+    "auc": 0.631,
+    "ci": [
+     0.517,
+     0.733
+    ],
+    "n": 125
+   }
+  },
+  "with_references": {
+   "n": 79,
+   "n_pos": 45,
+   "DI1_nok": {
+    "auc": 0.473,
+    "ci": [
+     0.345,
+     0.605
+    ],
+    "n": 79
+   },
+   "DI5_nok": {
+    "auc": 0.445,
+    "ci": [
+     0.318,
+     0.578
+    ],
+    "n": 78
+   },
+   "after_density": {
+    "auc": 0.771,
+    "ci": [
+     0.662,
+     0.866
+    ],
+    "n": 79
+   },
+   "citations": {
+    "auc": 0.621,
+    "ci": [
+     0.486,
+     0.74
+    ],
+    "n": 79
+   }
+  }
+ },
+ "delta": {
+  "all": {
+   "DI1_nok": {
+    "after_density_minus_this": 0.13,
+    "ci": [
+     -0.006,
+     0.27
+    ],
+    "p_one_sided": 0.03,
+    "n": 125
+   },
+   "DI5_nok": {
+    "after_density_minus_this": 0.151,
+    "ci": [
+     0.012,
+     0.294
+    ],
+    "p_one_sided": 0.018,
+    "n": 124
+   }
+  },
+  "with_references": {
+   "DI1_nok": {
+    "after_density_minus_this": 0.298,
+    "ci": [
+     0.127,
+     0.458
+    ],
+    "p_one_sided": 0.0,
+    "n": 79
+   },
+   "DI5_nok": {
+    "after_density_minus_this": 0.321,
+    "ci": [
+     0.148,
+     0.492
+    ],
+    "p_one_sided": 0.0,
+    "n": 78
+   }
+  }
+ }
+}
