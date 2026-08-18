@@ -1,0 +1,11 @@
+{
+ "n_patterns": 159,
+ "n_candidate_files": 210994,
+ "n_links": 529323,
+ "n_mentions": 626738,
+ "by_kind": {
+  "ay": 301324,
+  "num": 227999
+ },
+ "papers_with_frames": 128
+}

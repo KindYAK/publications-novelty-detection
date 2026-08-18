@@ -1,0 +1,346 @@
+{
+ "_what": "robustness of the citation-frame reference standard",
+ "A_within_field_year": {
+  "n_cells": 20,
+  "n": 4707,
+  "n_pos": 2369,
+  "after_density": {
+   "auc": 0.572,
+   "ci": [
+    0.555,
+    0.588
+   ],
+   "n": 4707
+  },
+  "citation_count": {
+   "auc": 0.457,
+   "ci": [
+    0.441,
+    0.473
+   ],
+   "n": 4707
+  },
+  "delta": {
+   "delta": 0.115,
+   "ci": [
+    0.093,
+    0.137
+   ],
+   "p_one_sided": 0.0,
+   "n": 4707
+  },
+  "median_citation_pct": {
+   "origin_framed": 0.961,
+   "use_framed": 0.967
+  },
+  "median_year": {
+   "origin_framed": 2019,
+   "use_framed": 2019
+  }
+ },
+ "B_quintiles": {
+  "n": 6947,
+  "spearman_axis_vs_framing_rate": 0.118,
+  "spearman_citations_vs_framing_rate": -0.068,
+  "by_quintile": [
+   {
+    "quintile": 1,
+    "n": 1390,
+    "framing_rate_median": 0.116,
+    "after_density_median": 0.648,
+    "citation_pct_median": 0.968
+   },
+   {
+    "quintile": 2,
+    "n": 1396,
+    "framing_rate_median": 0.226,
+    "after_density_median": 0.74,
+    "citation_pct_median": 0.968
+   },
+   {
+    "quintile": 3,
+    "n": 1388,
+    "framing_rate_median": 0.308,
+    "after_density_median": 0.771,
+    "citation_pct_median": 0.967
+   },
+   {
+    "quintile": 4,
+    "n": 1391,
+    "framing_rate_median": 0.4,
+    "after_density_median": 0.771,
+    "citation_pct_median": 0.965
+   },
+   {
+    "quintile": 5,
+    "n": 1382,
+    "framing_rate_median": 0.552,
+    "after_density_median": 0.771,
+    "citation_pct_median": 0.96
+   }
+  ]
+ },
+ "C_subgroups": {
+  "topic": {
+   "cs.AI": {
+    "auc": 0.55,
+    "ci": [
+     0.436,
+     0.659
+    ],
+    "n": 113,
+    "citations": 0.407
+   },
+   "cs.CL": {
+    "auc": 0.602,
+    "ci": [
+     0.566,
+     0.637
+    ],
+    "n": 1006,
+    "citations": 0.471
+   },
+   "cs.CV": {
+    "auc": 0.532,
+    "ci": [
+     0.508,
+     0.555
+    ],
+    "n": 2339,
+    "citations": 0.467
+   },
+   "cs.LG": {
+    "auc": 0.625,
+    "ci": [
+     0.595,
+     0.656
+    ],
+    "n": 1249,
+    "citations": 0.428
+   }
+  },
+  "yr": {
+   "2016": {
+    "auc": 0.586,
+    "ci": [
+     0.532,
+     0.641
+    ],
+    "n": 413,
+    "citations": 0.371
+   },
+   "2017": {
+    "auc": 0.621,
+    "ci": [
+     0.574,
+     0.667
+    ],
+    "n": 567,
+    "citations": 0.428
+   },
+   "2018": {
+    "auc": 0.561,
+    "ci": [
+     0.521,
+     0.602
+    ],
+    "n": 780,
+    "citations": 0.409
+   },
+   "2019": {
+    "auc": 0.554,
+    "ci": [
+     0.519,
+     0.59
+    ],
+    "n": 951,
+    "citations": 0.467
+   },
+   "2020": {
+    "auc": 0.596,
+    "ci": [
+     0.56,
+     0.63
+    ],
+    "n": 961,
+    "citations": 0.475
+   },
+   "2021": {
+    "auc": 0.543,
+    "ci": [
+     0.507,
+     0.578
+    ],
+    "n": 1035,
+    "citations": 0.524
+   }
+  }
+ },
+ "D_attenuation": [
+  {
+   "min_citers": 5,
+   "min_framed": 6,
+   "n_eligible": 9579,
+   "median_framed_mentions": 24,
+   "auc": 0.568,
+   "ci": [
+    0.555,
+    0.583
+   ],
+   "n": 6555,
+   "citations": 0.466
+  },
+  {
+   "min_citers": 10,
+   "min_framed": 12,
+   "n_eligible": 7072,
+   "median_framed_mentions": 33,
+   "auc": 0.576,
+   "ci": [
+    0.559,
+    0.592
+   ],
+   "n": 4716,
+   "citations": 0.46
+  },
+  {
+   "min_citers": 20,
+   "min_framed": 25,
+   "n_eligible": 4165,
+   "median_framed_mentions": 56,
+   "auc": 0.594,
+   "ci": [
+    0.573,
+    0.615
+   ],
+   "n": 2789,
+   "citations": 0.466
+  },
+  {
+   "min_citers": 30,
+   "min_framed": 40,
+   "n_eligible": 2739,
+   "median_framed_mentions": 80,
+   "auc": 0.603,
+   "ci": [
+    0.576,
+    0.629
+   ],
+   "n": 1841,
+   "citations": 0.467
+  },
+  {
+   "min_citers": 50,
+   "min_framed": 70,
+   "n_eligible": 1486,
+   "median_framed_mentions": 133,
+   "auc": 0.606,
+   "ci": [
+    0.57,
+    0.641
+   ],
+   "n": 992,
+   "citations": 0.489
+  },
+  {
+   "min_citers": 80,
+   "min_framed": 120,
+   "n_eligible": 795,
+   "median_framed_mentions": 215,
+   "auc": 0.64,
+   "ci": [
+    0.594,
+    0.687
+   ],
+   "n": 530,
+   "citations": 0.51
+  }
+ ],
+ "E_gold_agreement": {
+  "n_matched": 103,
+  "n_with_frames": 102,
+  "citer_orig_rate_citers>=5": {
+   "auc": 0.84,
+   "ci": [
+    0.746,
+    0.919
+   ],
+   "n": 100,
+   "n_pos": 66,
+   "median_origin_nom": 0.391,
+   "median_deriv_nom": 0.212
+  },
+  "citer_orig_rate_citers>=10": {
+   "auc": 0.84,
+   "ci": [
+    0.751,
+    0.92
+   ],
+   "n": 99,
+   "n_pos": 65,
+   "median_origin_nom": 0.397,
+   "median_deriv_nom": 0.212
+  },
+  "citer_orig_rate_citers>=20": {
+   "auc": 0.838,
+   "ci": [
+    0.745,
+    0.919
+   ],
+   "n": 98,
+   "n_pos": 64,
+   "median_origin_nom": 0.391,
+   "median_deriv_nom": 0.212
+  },
+  "orig_share_citers>=5": {
+   "auc": 0.826,
+   "ci": [
+    0.729,
+    0.908
+   ],
+   "n": 100,
+   "n_pos": 66,
+   "median_origin_nom": 0.344,
+   "median_deriv_nom": 0.192
+  },
+  "orig_share_citers>=10": {
+   "auc": 0.825,
+   "ci": [
+    0.733,
+    0.909
+   ],
+   "n": 99,
+   "n_pos": 65,
+   "median_origin_nom": 0.339,
+   "median_deriv_nom": 0.192
+  },
+  "orig_share_citers>=20": {
+   "auc": 0.823,
+   "ci": [
+    0.726,
+    0.907
+   ],
+   "n": 98,
+   "n_pos": 64,
+   "median_origin_nom": 0.333,
+   "median_deriv_nom": 0.192
+  },
+  "spearman_frames_vs_axis": 0.346,
+  "axis_on_same_subset": {
+   "auc": 0.794,
+   "ci": [
+    0.697,
+    0.883
+   ],
+   "n": 99
+  },
+  "citations_on_same_subset": {
+   "auc": 0.65,
+   "ci": [
+    0.531,
+    0.763
+   ],
+   "n": 99
+  }
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "pool": 14149,
+ "indexable": 13370,
+ "shingles": 36995,
+ "n_links": 2989195,
+ "n_cited_papers": 13314,
+ "config": {
+  "gram": 5,
+  "per_title": 3,
+  "years": [
+   2016,
+   2021
+  ],
+  "min_cites": 50,
+  "cit_pct": 0.9
+ },
+ "contrasts": {
+  "citers>=10": {
+   "min_citers": 10,
+   "min_framed": 12,
+   "n_eligible": 6905,
+   "n": 4607,
+   "n_pos": 2305,
+   "cut_low": 0.239,
+   "cut_high": 0.387,
+   "median_citation_pct": {
+    "origin_framed": 0.961,
+    "use_framed": 0.967
+   },
+   "median_citation_count": {
+    "origin_framed": 503,
+    "use_framed": 425
+   },
+   "auc": {
+    "after_density": {
+     "auc": 0.576,
+     "ci": [
+      0.561,
+      0.593
+     ],
+     "n": 4607
+    },
+    "citation_count": {
+     "auc": 0.459,
+     "ci": [
+      0.442,
+      0.476
+     ],
+     "n": 4607
+    },
+    "prior_nov": {
+     "auc": 0.466,
+     "ci": [
+      0.449,
+      0.482
+     ],
+     "n": 4602
+    },
+    "frac_after": {
+     "auc": 0.506,
+     "ci": [
+      0.491,
+      0.522
+     ],
+     "n": 4607
+    }
+   },
+   "delta_after_density_minus_citations": {
+    "delta": 0.117,
+    "ci": [
+     0.095,
+     0.14
+    ],
+    "p_one_sided": 0.0,
+    "n": 4607
+   }
+  },
+  "citers>=20": {
+   "min_citers": 20,
+   "min_framed": 25,
+   "n_eligible": 4001,
+   "n": 2685,
+   "n_pos": 1335,
+   "cut_low": 0.238,
+   "cut_high": 0.37,
+   "median_citation_pct": {
+    "origin_framed": 0.975,
+    "use_framed": 0.979
+   },
+   "median_citation_count": {
+    "origin_framed": 760,
+    "use_framed": 647
+   },
+   "auc": {
+    "after_density": {
+     "auc": 0.592,
+     "ci": [
+      0.571,
+      0.613
+     ],
+     "n": 2685
+    },
+    "citation_count": {
+     "auc": 0.467,
+     "ci": [
+      0.446,
+      0.49
+     ],
+     "n": 2685
+    },
+    "prior_nov": {
+     "auc": 0.444,
+     "ci": [
+      0.422,
+      0.466
+     ],
+     "n": 2683
+    },
+    "frac_after": {
+     "auc": 0.502,
+     "ci": [
+      0.48,
+      0.524
+     ],
+     "n": 2685
+    }
+   },
+   "delta_after_density_minus_citations": {
+    "delta": 0.124,
+    "ci": [
+     0.095,
+     0.154
+    ],
+    "p_one_sided": 0.0,
+    "n": 2685
+   }
+  },
+  "citers>=30": {
+   "min_citers": 30,
+   "min_framed": 40,
+   "n_eligible": 2593,
+   "n": 1735,
+   "n_pos": 869,
+   "cut_low": 0.231,
+   "cut_high": 0.361,
+   "median_citation_pct": {
+    "origin_framed": 0.982,
+    "use_framed": 0.985
+   },
+   "median_citation_count": {
+    "origin_framed": 970,
+    "use_framed": 828
+   },
+   "auc": {
+    "after_density": {
+     "auc": 0.592,
+     "ci": [
+      0.566,
+      0.618
+     ],
+     "n": 1735
+    },
+    "citation_count": {
+     "auc": 0.471,
+     "ci": [
+      0.446,
+      0.499
+     ],
+     "n": 1735
+    },
+    "prior_nov": {
+     "auc": 0.447,
+     "ci": [
+      0.42,
+      0.473
+     ],
+     "n": 1735
+    },
+    "frac_after": {
+     "auc": 0.5,
+     "ci": [
+      0.474,
+      0.528
+     ],
+     "n": 1735
+    }
+   },
+   "delta_after_density_minus_citations": {
+    "delta": 0.121,
+    "ci": [
+     0.083,
+     0.158
+    ],
+    "p_one_sided": 0.0,
+    "n": 1735
+   }
+  }
+ }
+}
