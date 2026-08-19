@@ -1,0 +1,82 @@
+{
+ "Attention Is All You Need": {
+  "arxiv_id": "1706.03762",
+  "year": 2017,
+  "axis": 0.99,
+  "impact": 1.0,
+  "citations": 169119,
+  "nomination": "originator"
+ },
+ "BERT": {
+  "arxiv_id": "1810.04805",
+  "year": 2018,
+  "axis": 0.99,
+  "impact": 1.0,
+  "citations": 111398,
+  "nomination": "originator"
+ },
+ "GPT-3": {
+  "arxiv_id": "2005.14165",
+  "year": 2020,
+  "axis": 0.99,
+  "impact": 1.0,
+  "citations": 55246,
+  "nomination": "originator"
+ },
+ "PyTorch": {
+  "arxiv_id": "1912.01703",
+  "year": 2019,
+  "axis": 0.01,
+  "impact": 1.0,
+  "citations": 50328,
+  "nomination": "derivative"
+ },
+ "OpenAI Gym": {
+  "arxiv_id": "1606.01540",
+  "year": 2016,
+  "axis": 0.08,
+  "impact": 0.992,
+  "citations": 5476,
+  "nomination": "derivative"
+ },
+ "MobileNetV2": {
+  "arxiv_id": "1801.04381",
+  "year": 2018,
+  "axis": 0.2,
+  "impact": 1.0,
+  "citations": 23543,
+  "nomination": "derivative"
+ },
+ "XGBoost": {
+  "arxiv_id": "1603.02754",
+  "year": 2016,
+  "axis": 0.4,
+  "impact": 1.0,
+  "citations": 50356,
+  "nomination": "derivative"
+ },
+ "EfficientNet": {
+  "arxiv_id": "1905.11946",
+  "year": 2019,
+  "axis": 0.45,
+  "impact": 1.0,
+  "citations": 22749,
+  "nomination": "derivative"
+ },
+ "DistilBERT": {
+  "arxiv_id": "1910.01108",
+  "year": 2019,
+  "axis": 0.98,
+  "impact": 0.999,
+  "citations": 9283,
+  "nomination": "derivative"
+ },
+ "ALBERT": {
+  "arxiv_id": "1909.11942",
+  "year": 2019,
+  "axis": 0.93,
+  "impact": 0.999,
+  "citations": 7307,
+  "nomination": "derivative"
+ }
+}
