@@ -1,0 +1,70 @@
+{
+ "_what": "four-cell typology against the LLM-free citation-frame standard",
+ "config": {
+  "theta_O": 0.772,
+  "theta_I": 0.9,
+  "min_citers": 10,
+  "min_framed": 12,
+  "cut_low": 0.239,
+  "cut_high": 0.387
+ },
+ "n_eligible": 6905,
+ "n": 4607,
+ "n_origin_framed": 2305,
+ "n_top_decile": 4607,
+ "cells": {
+  "conceptual earthquake": {
+   "support": 2305,
+   "predicted": 2050,
+   "precision": 0.558,
+   "recall": 0.496,
+   "f1": 0.525
+  },
+  "popular derivative": {
+   "support": 2302,
+   "predicted": 2557,
+   "precision": 0.546,
+   "recall": 0.606,
+   "f1": 0.575
+  },
+  "forgotten pioneer": {
+   "support": 0,
+   "predicted": 0,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "note": "not testable: the standard needs citers, and a paper below the top decile rarely has enough framed mentions to qualify"
+  },
+  "ordinary": {
+   "support": 0,
+   "predicted": 0,
+   "precision": null,
+   "recall": null,
+   "f1": null,
+   "note": "not testable: the standard needs citers, and a paper below the top decile rarely has enough framed mentions to qualify"
+  }
+ },
+ "strata": {
+  "top decile": {
+   "n": 4607,
+   "n_origin_framed": 2305,
+   "after_density": {
+    "auc": 0.576,
+    "ci": [
+     0.56,
+     0.592
+    ],
+    "n": 4607
+   },
+   "citation_count": {
+    "auc": 0.459,
+    "ci": [
+     0.441,
+     0.476
+    ],
+    "n": 4607
+   }
+  }
+ },
+ "macro_f1_testable_cells": 0.55
+}
