@@ -1,0 +1,572 @@
+{
+ "_what": "vocabulary-centrality control for after_density",
+ "_contrast": "earth-quaker (1) vs popular-derivative (0), own-citation pct >= 0.90",
+ "_bootstrap": {
+  "replicates": 4000,
+  "type": "percentile, resampling papers",
+  "seed": 0
+ },
+ "verification": {
+  "cs.CL": {
+   "npy_shape": [
+    72236,
+    1536
+   ],
+   "meta_rows": 72236,
+   "n_in_filename": 72236,
+   "dtype": "float32",
+   "shape_matches_meta_and_filename": true,
+   "l2_norm_min_max_raw": [
+    0.99942,
+    1.00059
+   ],
+   "rows_with_unparseable_date": 0,
+   "pioneer_arxiv_id_order_identical": true,
+   "recompute_n": 599,
+   "recompute_corr_with_stored": 1.0,
+   "recompute_max_abs_diff": 0.0,
+   "neg_control_shift1_corr": 0.1304
+  },
+  "cs.CV": {
+   "npy_shape": [
+    146136,
+    1536
+   ],
+   "meta_rows": 146136,
+   "n_in_filename": 146136,
+   "dtype": "float32",
+   "shape_matches_meta_and_filename": true,
+   "l2_norm_min_max_raw": [
+    0.99944,
+    1.00062
+   ],
+   "rows_with_unparseable_date": 0,
+   "pioneer_arxiv_id_order_identical": true,
+   "recompute_n": 597,
+   "recompute_corr_with_stored": 0.9701,
+   "recompute_max_abs_diff": 0.0471,
+   "neg_control_shift1_corr": 0.1949
+  },
+  "cs.LG": {
+   "npy_shape": [
+    161664,
+    1536
+   ],
+   "meta_rows": 161664,
+   "n_in_filename": 161664,
+   "dtype": "float32",
+   "shape_matches_meta_and_filename": true,
+   "l2_norm_min_max_raw": [
+    0.99935,
+    1.00061
+   ],
+   "rows_with_unparseable_date": 0,
+   "pioneer_arxiv_id_order_identical": true,
+   "recompute_n": 599,
+   "recompute_corr_with_stored": 1.0,
+   "recompute_max_abs_diff": 0.0,
+   "neg_control_shift1_corr": 0.3204
+  },
+  "cs.AI": {
+   "npy_shape": [
+    62471,
+    1536
+   ],
+   "meta_rows": 62471,
+   "n_in_filename": 62471,
+   "dtype": "float32",
+   "shape_matches_meta_and_filename": true,
+   "l2_norm_min_max_raw": [
+    0.99945,
+    1.00057
+   ],
+   "rows_with_unparseable_date": 0,
+   "pioneer_arxiv_id_order_identical": true,
+   "recompute_n": 598,
+   "recompute_corr_with_stored": 0.98,
+   "recompute_max_abs_diff": 0.07167,
+   "neg_control_shift1_corr": 0.1755
+  }
+ },
+ "_verification_note": "Alignment proof: for every field the .npy row count == meta parquet rows == n in the filename, rows are L2-normalised, and the arxiv_id order of pioneer_<cat>_v3.parquet is identical to meta_<cat>.parquet. after_density was then RE-DERIVED from the raw embeddings with the published recipe: cs.CL and cs.LG reproduce the stored feature EXACTLY (max|diff| = 0.0, r = 1.000) because they were the first field of their pioneer_v3.py batch and so drew anchors from a fresh default_rng(0); cs.CV and cs.AI ran second in their batch, so their stored anchors came from an already-advanced RNG state and a fresh seed-0 draw reproduces them at r = 0.97 / 0.98 (max|diff| ~ 0.05-0.07), i.e. anchor-resampling noise, not misalignment. NEGATIVE CONTROL: rolling the embedding matrix by a single row collapses the correlation to 0.13-0.32 in every field.",
+ "coverage": {
+  "corpus_n": 442507,
+  "controls_matched": 442507,
+  "rC2_defined": 245608,
+  "rC2_defined_frac": 0.555,
+  "future_window_years_by_year": {
+   "2016": 20601,
+   "2017": 24179,
+   "2018": 27054,
+   "2019": 28971,
+   "2020": 30000,
+   "2021": 24844,
+   "2022": 14844,
+   "2023": 4844,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  }
+ },
+ "contrast": {
+  "n": 140,
+  "n_earth": 96,
+  "n_popular": 44,
+  "n_missing_rC2_median_filled": 1
+ },
+ "q1_control_aucs": {
+  "after_density (the paper's feature)": {
+   "auc": 0.758,
+   "ci": [
+    0.672,
+    0.841
+   ],
+   "n": 140
+  },
+  "C1 contemporaneous centrality": {
+   "auc": 0.693,
+   "ci": [
+    0.596,
+    0.784
+   ],
+   "n": 140
+  },
+  "C2 FUTURE centrality (y+3..y+5)": {
+   "auc": 0.723,
+   "ci": [
+    0.625,
+    0.813
+   ],
+   "n": 140
+  },
+  "C3 drift toward future centre": {
+   "auc": 0.553,
+   "ci": [
+    0.443,
+    0.658
+   ],
+   "n": 140
+  },
+  "C2all centrality to all later years (supplementary)": {
+   "auc": 0.718,
+   "ci": [
+    0.616,
+    0.81
+   ],
+   "n": 140
+  }
+ },
+ "q1_class_medians": {
+  "r_after_density": {
+   "earth": 0.927,
+   "popular_derivative": 0.711
+  },
+  "rC1": {
+   "earth": 0.631,
+   "popular_derivative": 0.457
+  },
+  "rC2": {
+   "earth": 0.802,
+   "popular_derivative": 0.461
+  },
+  "rC3": {
+   "earth": 0.793,
+   "popular_derivative": 0.766
+  },
+  "rC2all": {
+   "earth": 0.782,
+   "popular_derivative": 0.465
+  }
+ },
+ "q1_head_to_head": {
+  "after_density - C2": {
+   "delta": 0.035,
+   "ci": [
+    -0.056,
+    0.13
+   ],
+   "p_delta_le_0": 0.2215,
+   "p_delta_ge_0": 0.7795
+  },
+  "after_density - C1": {
+   "delta": 0.065,
+   "ci": [
+    -0.037,
+    0.169
+   ],
+   "p_delta_le_0": 0.1082,
+   "p_delta_ge_0": 0.892
+  },
+  "C2 - C1": {
+   "delta": 0.029,
+   "ci": [
+    -0.026,
+    0.086
+   ],
+   "p_delta_le_0": 0.155,
+   "p_delta_ge_0": 0.8455
+  }
+ },
+ "q2_correlations": {
+  "n_scored_papers": 245608,
+  "note": "partial = Spearman of after_density with the named control, controlling for the other two centrality controls (rank-transform + linear partialling)",
+  "rC1": {
+   "spearman": 0.566,
+   "p": 0.0,
+   "partial_spearman": 0.013,
+   "p_partial": 2.49e-10
+  },
+  "rC2": {
+   "spearman": 0.589,
+   "p": 0.0,
+   "partial_spearman": 0.112,
+   "p_partial": 0.0
+  },
+  "rC3": {
+   "spearman": 0.037,
+   "p": 5.48e-77,
+   "partial_spearman": -0.012,
+   "p_partial": 3.56e-09
+  },
+  "by_field_spearman": {
+   "cs.AI": {
+    "rC1": 0.618,
+    "rC2": 0.64,
+    "rC3": 0.081
+   },
+   "cs.CL": {
+    "rC1": 0.646,
+    "rC2": 0.674,
+    "rC3": 0.116
+   },
+   "cs.CV": {
+    "rC1": 0.551,
+    "rC2": 0.583,
+    "rC3": 0.01
+   },
+   "cs.LG": {
+    "rC1": 0.515,
+    "rC2": 0.526,
+    "rC3": 0.004
+   }
+  },
+  "R2_of_after_density_on_C1_C2": 0.349
+ },
+ "q3_residual_key_test": {
+  "fit_sample": {
+   "n": 245440,
+   "excludes": "all gold-labelled papers (earth/popular/underrated)",
+   "coef_rC1": 0.1117,
+   "coef_rC2": 0.4844,
+   "intercept": 0.2018,
+   "R2": 0.349
+  },
+  "auc_raw_after_density": {
+   "auc": 0.758,
+   "ci": [
+    0.668,
+    0.839
+   ],
+   "n": 140
+  },
+  "auc_centrality_projection_of_after_density": {
+   "auc": 0.72,
+   "ci": [
+    0.625,
+    0.809
+   ],
+   "n": 140
+  },
+  "auc_residual_on_C1_C2": {
+   "auc": 0.607,
+   "ci": [
+    0.494,
+    0.711
+   ],
+   "p_auc_le_0.5": 0.0302,
+   "n": 140
+  },
+  "auc_residual_on_C1_C2_C3": {
+   "auc": 0.608,
+   "ci": [
+    0.497,
+    0.709
+   ],
+   "p_auc_le_0.5": 0.0278,
+   "n": 140
+  },
+  "auc_residual_nonparametric_grid": {
+   "auc": 0.692,
+   "ci": [
+    0.599,
+    0.78
+   ],
+   "p_auc_le_0.5": 0.0,
+   "n": 140
+  },
+  "auc_residual_nonparametric_grid20": {
+   "auc": 0.688,
+   "ci": [
+    0.594,
+    0.779
+   ],
+   "p_auc_le_0.5": 0.0003,
+   "n": 140
+  },
+  "auc_residual_fit_in_top_decile_stratum": {
+   "auc": 0.628,
+   "ci": [
+    0.52,
+    0.732
+   ],
+   "p_auc_le_0.5": 0.0097,
+   "n": 140
+  },
+  "fit_sample_top_decile": {
+   "n": 24451,
+   "coef_rC1": -0.0202,
+   "coef_rC2": 0.5033,
+   "R2": 0.26
+  },
+  "auc_residual_on_C1_only": {
+   "auc": 0.638,
+   "ci": [
+    0.538,
+    0.738
+   ],
+   "p_auc_le_0.5": 0.005,
+   "n": 140
+  },
+  "auc_residual_grid_on_C1_only": {
+   "auc": 0.711,
+   "ci": [
+    0.619,
+    0.799
+   ],
+   "p_auc_le_0.5": 0.0,
+   "n": 140
+  },
+  "auc_residual_grid_on_C2_only": {
+   "auc": 0.693,
+   "ci": [
+    0.6,
+    0.783
+   ],
+   "p_auc_le_0.5": 0.0,
+   "n": 140
+  },
+  "auc_residual_on_C2_only": {
+   "auc": 0.609,
+   "ci": [
+    0.501,
+    0.712
+   ],
+   "p_auc_le_0.5": 0.0248,
+   "n": 140
+  },
+  "auc_C2_residualised_on_C1": {
+   "auc": 0.621,
+   "ci": [
+    0.513,
+    0.721
+   ],
+   "p_auc_le_0.5": 0.0135,
+   "n": 140
+  },
+  "paired_delta_residual_minus_raw": {
+   "delta": -0.151,
+   "ci": [
+    -0.235,
+    -0.073
+   ],
+   "p_delta_le_0": 0.9998,
+   "p_delta_ge_0": 0.0003
+  },
+  "paired_delta_residual_minus_C2": {
+   "delta": -0.116,
+   "ci": [
+    -0.265,
+    0.042
+   ],
+   "p_delta_le_0": 0.9275,
+   "p_delta_ge_0": 0.0727
+  },
+  "_delta_reading": "delta = AUC(residual) - AUC(raw after_density); p_delta_le_0 = fraction of paired replicates where the residual does NOT beat raw; p_delta_ge_0 = fraction where it is not worse"
+ },
+ "q4_logistic_lofo": {
+  "C1+C2 (pure centrality)": {
+   "auc": 0.678,
+   "ci": [
+    0.575,
+    0.773
+   ],
+   "n": 140
+  },
+  "C1+C2+after_density": {
+   "auc": 0.7,
+   "ci": [
+    0.6,
+    0.789
+   ],
+   "n": 140
+  },
+  "C1+C2+C3": {
+   "auc": 0.654,
+   "ci": [
+    0.547,
+    0.756
+   ],
+   "n": 140
+  },
+  "C1+C2+C3+after_density": {
+   "auc": 0.678,
+   "ci": [
+    0.58,
+    0.769
+   ],
+   "n": 140
+  },
+  "after_density alone (untrained)": {
+   "auc": 0.758,
+   "ci": [
+    0.667,
+    0.838
+   ],
+   "n": 140
+  },
+  "paired_delta_(C1C2+after_density)_minus_(C1C2)": {
+   "delta": 0.022,
+   "ci": [
+    -0.013,
+    0.062
+   ],
+   "p_delta_le_0": 0.1145,
+   "p_delta_ge_0": 0.888
+  },
+  "by_field_auc": {
+   "cs.CL": {
+    "n": 47,
+    "n_earth": 30,
+    "C1+C2": 0.808,
+    "C1+C2+after_density": 0.837,
+    "after_density alone": 0.8,
+    "C1 alone": 0.775,
+    "C2 alone": 0.79,
+    "residual": 0.508,
+    "residual_nonparametric": 0.718
+   },
+   "cs.AI": {
+    "n": 12,
+    "n_earth": 10,
+    "C1+C2": 0.2,
+    "C1+C2+after_density": 0.3,
+    "after_density alone": 0.5,
+    "C1 alone": 0.3,
+    "C2 alone": 0.1,
+    "residual": 0.75,
+    "residual_nonparametric": 0.7
+   },
+   "cs.CV": {
+    "n": 37,
+    "n_earth": 26,
+    "C1+C2": 0.661,
+    "C1+C2+after_density": 0.755,
+    "after_density alone": 0.846,
+    "C1 alone": 0.566,
+    "C2 alone": 0.738,
+    "residual": 0.703,
+    "residual_nonparametric": 0.773
+   },
+   "cs.LG": {
+    "n": 44,
+    "n_earth": 30,
+    "C1+C2": 0.814,
+    "C1+C2+after_density": 0.793,
+    "after_density alone": 0.729,
+    "C1 alone": 0.8,
+    "C2 alone": 0.812,
+    "residual": 0.64,
+    "residual_nonparametric": 0.652
+   }
+  }
+ },
+ "robustness_full_future_window_yr<=2021": {
+  "n": 102,
+  "n_earth": 60,
+  "n_popular": 42,
+  "after_density": {
+   "auc": 0.765,
+   "ci": [
+    0.665,
+    0.853
+   ],
+   "n": 102
+  },
+  "C1": {
+   "auc": 0.703,
+   "ci": [
+    0.601,
+    0.803
+   ],
+   "n": 102
+  },
+  "C2": {
+   "auc": 0.702,
+   "ci": [
+    0.591,
+    0.805
+   ],
+   "n": 102
+  },
+  "C3": {
+   "auc": 0.483,
+   "ci": [
+    0.365,
+    0.6
+   ],
+   "n": 102
+  },
+  "residual_on_C1_C2": {
+   "auc": 0.639,
+   "ci": [
+    0.523,
+    0.751
+   ],
+   "p_auc_le_0.5": 0.0112,
+   "n": 102
+  },
+  "residual_nonparametric": {
+   "auc": 0.718,
+   "ci": [
+    0.613,
+    0.811
+   ],
+   "p_auc_le_0.5": 0.0,
+   "n": 102
+  },
+  "residual_on_C1_only": {
+   "auc": 0.645,
+   "ci": [
+    0.524,
+    0.757
+   ],
+   "p_auc_le_0.5": 0.0112,
+   "n": 102
+  },
+  "paired_delta_residual_minus_raw": {
+   "delta": -0.126,
+   "ci": [
+    -0.22,
+    -0.042
+   ],
+   "p_delta_le_0": 0.9978,
+   "p_delta_ge_0": 0.0022
+  }
+ },
+ "_caveats": [
+  "C2 is measured on the SAME later-literature that after_density samples, so for a genuine originator part of C2 is an EFFECT of the paper (the field's later centre moved toward it). Residualising on C2 therefore controls for a mediator of the very mechanism claimed and is an over-strict, lower-bound test. C1 carries no future information and is not subject to this objection.",
+  "C1/C2 are GLOBAL centroids; after_density is a LOCAL top-20 later-neighbour density. What survives residualisation is 'a tight later family' beyond 'the field-wide idiom'.",
+  "Year cohorts 2022-2023 have truncated future windows (only 2 / 1 later years exist in the corpus, which ends mid-2026); percentiles are within-field-year so cohorts are internally comparable, and the yr<=2021 block re-runs everything with full 3-year windows.",
+  "Labels are the same expert nominations used in the manuscript and carry the known fame-contamination caveat; this analysis inherits it."
+ ]
+}
