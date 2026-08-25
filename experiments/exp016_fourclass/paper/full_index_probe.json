@@ -1,0 +1,98 @@
+{
+ "_what": "exact whole-field neighbourhood search vs the published 15,000-anchor sample",
+ "config": {
+  "neighbourhood_sizes": [
+   20,
+   100,
+   200,
+   400
+  ],
+  "ref_per_field_year": 400,
+  "search": "exact, no approximation"
+ },
+ "n": 140,
+ "n_pos": 96,
+ "anchor_sample_published_m20": {
+  "auc": 0.758,
+  "ci": [
+   0.668,
+   0.841
+  ],
+  "n": 140
+ },
+ "full_index": {
+  "m=20": {
+   "auc": 0.673,
+   "ci": [
+    0.579,
+    0.765
+   ],
+   "n": 140,
+   "coverage_pct_of_median_field": 0.0183,
+   "delta_vs_anchor": {
+    "delta": -0.085,
+    "ci": [
+     -0.154,
+     -0.017
+    ],
+    "p_one_sided": 0.9915
+   },
+   "spearman_vs_anchor": 0.787
+  },
+  "m=100": {
+   "auc": 0.731,
+   "ci": [
+    0.64,
+    0.817
+   ],
+   "n": 140,
+   "coverage_pct_of_median_field": 0.0916,
+   "delta_vs_anchor": {
+    "delta": -0.027,
+    "ci": [
+     -0.08,
+     0.024
+    ],
+    "p_one_sided": 0.85
+   },
+   "spearman_vs_anchor": 0.881
+  },
+  "m=200": {
+   "auc": 0.75,
+   "ci": [
+    0.663,
+    0.834
+   ],
+   "n": 140,
+   "coverage_pct_of_median_field": 0.1832,
+   "delta_vs_anchor": {
+    "delta": -0.009,
+    "ci": [
+     -0.06,
+     0.042
+    ],
+    "p_one_sided": 0.6225
+   },
+   "spearman_vs_anchor": 0.884
+  },
+  "m=400": {
+   "auc": 0.751,
+   "ci": [
+    0.666,
+    0.833
+   ],
+   "n": 140,
+   "coverage_pct_of_median_field": 0.3663,
+   "delta_vs_anchor": {
+    "delta": -0.007,
+    "ci": [
+     -0.061,
+     0.047
+    ],
+    "p_one_sided": 0.5955
+   },
+   "spearman_vs_anchor": 0.866
+  }
+ },
+ "anchor_coverage_pct": 0.1333
+}
