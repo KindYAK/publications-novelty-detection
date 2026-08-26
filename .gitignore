@@ -63,3 +63,6 @@ experiments/*/data/idea_metadata.json
 Thumbs.db
 .DS_Store
 nul
+
+# generated public release repo (its own git repo; rebuild with paper/make_repo.py)
+experiments/exp016_fourclass/paper/repo/

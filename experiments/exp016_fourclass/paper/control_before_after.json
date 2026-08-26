@@ -1,0 +1,57 @@
+{
+ "n": 139,
+ "n_earth": 95,
+ "n_popular": 44,
+ "anchor_seed": 1,
+ "m": 20,
+ "ref_per_year_per_field": 400,
+ "auc": {
+  "after-density (within-year pct)": {
+   "auc": 0.73,
+   "ci": [
+    0.64,
+    0.812
+   ]
+  },
+  "before-density (within-year pct)": {
+   "auc": 0.55,
+   "ci": [
+    0.437,
+    0.663
+   ]
+  },
+  "after minus before (within-year pct)": {
+   "auc": 0.701,
+   "ci": [
+    0.608,
+    0.784
+   ]
+  },
+  "after-density (raw)": {
+   "auc": 0.734,
+   "ci": [
+    0.646,
+    0.815
+   ]
+  },
+  "before-density (raw)": {
+   "auc": 0.697,
+   "ci": [
+    0.606,
+    0.787
+   ]
+  }
+ },
+ "corr_AD_BD": 0.784,
+ "medians": {
+  "earth": {
+   "AD": 0.6596,
+   "BD": 0.571
+  },
+  "popular": {
+   "AD": 0.6239,
+   "BD": 0.5258
+  }
+ },
+ "n_corr": 17789
+}
