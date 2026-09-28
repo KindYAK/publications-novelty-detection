@@ -1,0 +1,2333 @@
+[
+ {
+  "id": "r1",
+  "author": [
+   {
+    "family": "Bu",
+    "given": "Y."
+   },
+   {
+    "family": "Waltman",
+    "given": "L."
+   },
+   {
+    "family": "Huang",
+    "given": "Y."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">A multidimensional framework for characterizing the citation impact of scientific publications</span>",
+  "container-title": "<span class=\"nocase\">Quantitative Science Studies</span>",
+  "volume": "2",
+  "issue": "1",
+  "page": "155–183",
+  "DOI": "10.1162/qss_a_00109"
+ },
+ {
+  "id": "r2",
+  "author": [
+   {
+    "family": "Funk",
+    "given": "R. J."
+   },
+   {
+    "family": "Owen-Smith",
+    "given": "J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">A dynamic network measure of technological change</span>",
+  "container-title": "<span class=\"nocase\">Management Science</span>",
+  "volume": "63",
+  "issue": "3",
+  "page": "791–817",
+  "DOI": "10.1287/mnsc.2015.2366"
+ },
+ {
+  "id": "r3",
+  "author": [
+   {
+    "family": "Wu",
+    "given": "L."
+   },
+   {
+    "family": "Wang",
+    "given": "D."
+   },
+   {
+    "family": "Evans",
+    "given": "J. A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Large teams develop and small teams disrupt science and technology</span>",
+  "container-title": "<span class=\"nocase\">Nature</span>",
+  "volume": "566",
+  "issue": "7744",
+  "page": "378–382",
+  "DOI": "10.1038/s41586-019-0941-9"
+ },
+ {
+  "id": "r4",
+  "author": [
+   {
+    "family": "Bornmann",
+    "given": "L."
+   },
+   {
+    "family": "Tekles",
+    "given": "A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Disruption index depends on length of citation window</span>",
+  "container-title": "<span class=\"nocase\">Profesional de la Información</span>",
+  "volume": "28",
+  "issue": "2",
+  "DOI": "10.3145/epi.2019.mar.07",
+  "page": "e280207"
+ },
+ {
+  "id": "r5",
+  "author": [
+   {
+    "family": "Petersen",
+    "given": "A. M."
+   },
+   {
+    "family": "Arroyave",
+    "given": "F."
+   },
+   {
+    "family": "Pammolli",
+    "given": "F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">The disruption index is biased by citation inflation</span>",
+  "container-title": "<span class=\"nocase\">Quantitative Science Studies</span>",
+  "volume": "5",
+  "issue": "4",
+  "page": "936–953",
+  "DOI": "10.1162/qss_a_00333"
+ },
+ {
+  "id": "r6",
+  "author": [
+   {
+    "family": "Holst",
+    "given": "V."
+   },
+   {
+    "family": "Algaba",
+    "given": "A."
+   },
+   {
+    "family": "Tori",
+    "given": "F."
+   },
+   {
+    "family": "Wenmackers",
+    "given": "S."
+   },
+   {
+    "family": "Ginis",
+    "given": "V."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">Dataset artefacts can partially drive the measured decline in disruption</span>",
+  "container-title": "<span class=\"nocase\">Nature, 656(8127), E7-E13 (Matters Arising)</span>",
+  "DOI": "10.1038/s41586-026-10787-y"
+ },
+ {
+  "id": "r7",
+  "author": [
+   {
+    "family": "Penner",
+    "given": "O."
+   },
+   {
+    "family": "Pan",
+    "given": "R. K."
+   },
+   {
+    "family": "Petersen",
+    "given": "A. M."
+   },
+   {
+    "family": "Kaski",
+    "given": "K."
+   },
+   {
+    "family": "Fortunato",
+    "given": "S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">On the predictability of future impact in science</span>",
+  "container-title": "<span class=\"nocase\">Scientific Reports</span>",
+  "volume": "3",
+  "page": "3052",
+  "DOI": "10.1038/srep03052"
+ },
+ {
+  "id": "r8",
+  "author": [
+   {
+    "family": "Clauset",
+    "given": "A."
+   },
+   {
+    "family": "Larremore",
+    "given": "D. B."
+   },
+   {
+    "family": "Sinatra",
+    "given": "R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Data-driven predictions in the science of science</span>",
+  "container-title": "<span class=\"nocase\">Science</span>",
+  "volume": "355",
+  "issue": "6324",
+  "page": "477–480",
+  "DOI": "10.1126/science.aal4217"
+ },
+ {
+  "id": "r9",
+  "author": [
+   {
+    "family": "Park",
+    "given": "G."
+   },
+   {
+    "family": "Yi",
+    "given": "S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Prediction of high-impact research: a historical review and research opportunities</span>",
+  "container-title": "<span class=\"nocase\">Scientometrics</span>",
+  "volume": "131",
+  "issue": "6",
+  "page": "4001–4047",
+  "DOI": "10.1007/s11192-026-05660-8"
+ },
+ {
+  "id": "r10",
+  "author": [
+   {
+    "family": "Kelly",
+    "given": "B."
+   },
+   {
+    "family": "Papanikolaou",
+    "given": "D."
+   },
+   {
+    "family": "Seru",
+    "given": "A."
+   },
+   {
+    "family": "Taddy",
+    "given": "M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Measuring technological innovation over the long run</span>",
+  "container-title": "<span class=\"nocase\">American Economic Review: Insights</span>",
+  "volume": "3",
+  "issue": "3",
+  "page": "303–320",
+  "DOI": "10.1257/aeri.20190499"
+ },
+ {
+  "id": "r11",
+  "author": [
+   {
+    "family": "Arts",
+    "given": "S."
+   },
+   {
+    "family": "Melluso",
+    "given": "N."
+   },
+   {
+    "family": "Veugelers",
+    "given": "R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Beyond citations: Measuring novel scientific ideas and their impact in publication text</span>",
+  "container-title": "<span class=\"nocase\">The Review of Economics and Statistics</span>",
+  "DOI": "10.1162/rest_a_01561",
+  "status": "Advance online publication"
+ },
+ {
+  "id": "r12",
+  "author": [
+   {
+    "family": "Park",
+    "given": "M."
+   },
+   {
+    "family": "Leahey",
+    "given": "E."
+   },
+   {
+    "family": "Funk",
+    "given": "R. J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Papers and patents are becoming less disruptive over time</span>",
+  "container-title": "<span class=\"nocase\">Nature</span>",
+  "volume": "613",
+  "issue": "7942",
+  "page": "138–144",
+  "DOI": "10.1038/s41586-022-05543-x"
+ },
+ {
+  "id": "r13",
+  "author": [
+   {
+    "family": "Macher",
+    "given": "J. T."
+   },
+   {
+    "family": "Rutzer",
+    "given": "C."
+   },
+   {
+    "family": "Weder",
+    "given": "R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Is there a secular decline in disruptive patents? Correcting for measurement bias</span>",
+  "container-title": "<span class=\"nocase\">Research Policy</span>",
+  "volume": "53",
+  "issue": "5",
+  "page": "104992",
+  "DOI": "10.1016/j.respol.2024.104992"
+ },
+ {
+  "id": "r14",
+  "author": [
+   {
+    "family": "Park",
+    "given": "M."
+   },
+   {
+    "family": "Leahey",
+    "given": "E."
+   },
+   {
+    "family": "Funk",
+    "given": "R. J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Reply to: Dataset artefacts can partially drive the measured decline in disruption</span>",
+  "container-title": "<span class=\"nocase\">Nature</span>",
+  "volume": "656",
+  "issue": "8127",
+  "page": "E14–E21",
+  "DOI": "10.1038/s41586-026-10788-x"
+ },
+ {
+  "id": "r15",
+  "author": [
+   {
+    "family": "Leibel",
+    "given": "C."
+   },
+   {
+    "family": "Bornmann",
+    "given": "L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">What do we know about the disruption index in scientometrics? An overview of the literature</span>",
+  "container-title": "<span class=\"nocase\">Scientometrics</span>",
+  "volume": "129",
+  "issue": "1",
+  "page": "601–639",
+  "DOI": "10.1007/s11192-023-04873-5"
+ },
+ {
+  "id": "r16",
+  "author": [
+   {
+    "family": "Ruan",
+    "given": "X."
+   },
+   {
+    "family": "Lyu",
+    "given": "D."
+   },
+   {
+    "family": "Gong",
+    "given": "K."
+   },
+   {
+    "family": "Cheng",
+    "given": "Y."
+   },
+   {
+    "family": "Li",
+    "given": "J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Rethinking the disruption index as a measure of scientific and technological advances</span>",
+  "container-title": "<span class=\"nocase\">Technological Forecasting and Social Change</span>",
+  "volume": "172",
+  "page": "121071",
+  "DOI": "10.1016/j.techfore.2021.121071"
+ },
+ {
+  "id": "r17",
+  "author": [
+   {
+    "family": "Bornmann",
+    "given": "L."
+   },
+   {
+    "family": "Devarakonda",
+    "given": "S."
+   },
+   {
+    "family": "Tekles",
+    "given": "A."
+   },
+   {
+    "family": "Chacko",
+    "given": "G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Are disruption index indicators convergently valid? The comparison of several indicator variants with assessments by peers</span>",
+  "container-title": "<span class=\"nocase\">Quantitative Science Studies</span>",
+  "volume": "1",
+  "issue": "3",
+  "page": "1242–1259",
+  "DOI": "10.1162/qss_a_00068"
+ },
+ {
+  "id": "r18",
+  "author": [
+   {
+    "family": "Bornmann",
+    "given": "L."
+   },
+   {
+    "family": "Tekles",
+    "given": "A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Convergent validity of several indicators measuring disruptiveness with milestone assignments to physics papers by experts</span>",
+  "container-title": "<span class=\"nocase\">Journal of Informetrics</span>",
+  "volume": "15",
+  "issue": "3",
+  "page": "101159",
+  "DOI": "10.1016/j.joi.2021.101159"
+ },
+ {
+  "id": "r19",
+  "author": [
+   {
+    "family": "Leibel",
+    "given": "C."
+   },
+   {
+    "family": "Tekles",
+    "given": "A."
+   },
+   {
+    "family": "Aksnes",
+    "given": "D. W."
+   },
+   {
+    "family": "Bornmann",
+    "given": "L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Is groundbreaking research disruptive? The covariation of disruption indices with researchers' self-assessments</span>",
+  "container-title": "<span class=\"nocase\">Quantitative Science Studies</span>",
+  "volume": "7",
+  "page": "521–542",
+  "DOI": "10.1162/qss.a.462"
+ },
+ {
+  "id": "r20",
+  "author": [
+   {
+    "family": "Uzzi",
+    "given": "B."
+   },
+   {
+    "family": "Mukherjee",
+    "given": "S."
+   },
+   {
+    "family": "Stringer",
+    "given": "M."
+   },
+   {
+    "family": "Jones",
+    "given": "B."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Atypical combinations and scientific impact</span>",
+  "container-title": "<span class=\"nocase\">Science</span>",
+  "volume": "342",
+  "issue": "6157",
+  "page": "468–472",
+  "DOI": "10.1126/science.1240474"
+ },
+ {
+  "id": "r21",
+  "author": [
+   {
+    "family": "Wang",
+    "given": "J."
+   },
+   {
+    "family": "Veugelers",
+    "given": "R."
+   },
+   {
+    "family": "Stephan",
+    "given": "P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Bias against novelty in science: A cautionary tale for users of bibliometric indicators</span>",
+  "container-title": "<span class=\"nocase\">Research Policy</span>",
+  "volume": "46",
+  "issue": "8",
+  "page": "1416–1436",
+  "DOI": "10.1016/j.respol.2017.06.006"
+ },
+ {
+  "id": "r22",
+  "author": [
+   {
+    "family": "Lee",
+    "given": "Y.-N."
+   },
+   {
+    "family": "Walsh",
+    "given": "J. P."
+   },
+   {
+    "family": "Wang",
+    "given": "J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Creativity in scientific teams: Unpacking novelty and impact</span>",
+  "container-title": "<span class=\"nocase\">Research Policy</span>",
+  "volume": "44",
+  "issue": "3",
+  "page": "684–697",
+  "DOI": "10.1016/j.respol.2014.10.007"
+ },
+ {
+  "id": "r23",
+  "author": [
+   {
+    "family": "Foster",
+    "given": "J. G."
+   },
+   {
+    "family": "Rzhetsky",
+    "given": "A."
+   },
+   {
+    "family": "Evans",
+    "given": "J. A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Tradition and innovation in scientists' research strategies</span>",
+  "container-title": "<span class=\"nocase\">American Sociological Review</span>",
+  "volume": "80",
+  "issue": "5",
+  "page": "875–908",
+  "DOI": "10.1177/0003122415601618"
+ },
+ {
+  "id": "r24",
+  "author": [
+   {
+    "family": "Boudreau",
+    "given": "K. J."
+   },
+   {
+    "family": "Guinan",
+    "given": "E. C."
+   },
+   {
+    "family": "Lakhani",
+    "given": "K. R."
+   },
+   {
+    "family": "Riedl",
+    "given": "C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Looking across and looking beyond the knowledge frontier: Intellectual distance, novelty, and resource allocation in science</span>",
+  "container-title": "<span class=\"nocase\">Management Science</span>",
+  "volume": "62",
+  "issue": "10",
+  "page": "2765–2783",
+  "DOI": "10.1287/mnsc.2015.2285"
+ },
+ {
+  "id": "r25",
+  "author": [
+   {
+    "family": "Hofstra",
+    "given": "B."
+   },
+   {
+    "family": "Kulkarni",
+    "given": "V. V."
+   },
+   {
+    "family": "Munoz-Najar Galvez",
+    "given": "S."
+   },
+   {
+    "family": "He",
+    "given": "B."
+   },
+   {
+    "family": "Jurafsky",
+    "given": "D."
+   },
+   {
+    "family": "McFarland",
+    "given": "D. A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">The diversity-innovation paradox in science</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the National Academy of Sciences, 117(17)</span>",
+  "page": "9284–9291",
+  "DOI": "10.1073/pnas.1915378117"
+ },
+ {
+  "id": "r26",
+  "author": [
+   {
+    "family": "Shibayama",
+    "given": "S."
+   },
+   {
+    "family": "Yin",
+    "given": "D."
+   },
+   {
+    "family": "Matsumoto",
+    "given": "K."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Measuring novelty in science with word embedding</span>",
+  "container-title": "<span class=\"nocase\">PLOS ONE</span>",
+  "volume": "16",
+  "issue": "7",
+  "page": "e0254034",
+  "DOI": "10.1371/journal.pone.0254034"
+ },
+ {
+  "id": "r27",
+  "author": [
+   {
+    "family": "Shibayama",
+    "given": "S."
+   },
+   {
+    "family": "Wang",
+    "given": "J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Measuring originality in science</span>",
+  "container-title": "<span class=\"nocase\">Scientometrics</span>",
+  "volume": "122",
+  "page": "409–427",
+  "DOI": "10.1007/s11192-019-03263-0"
+ },
+ {
+  "id": "r28",
+  "author": [
+   {
+    "family": "Bornmann",
+    "given": "L."
+   },
+   {
+    "family": "Tekles",
+    "given": "A."
+   },
+   {
+    "family": "Zhang",
+    "given": "H. H."
+   },
+   {
+    "family": "Ye",
+    "given": "F. Y."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">Do we measure novelty when we analyze unusual combinations of cited references? A validation study of bibliometric novelty indicators based on F1000Prime data</span>",
+  "container-title": "<span class=\"nocase\">Journal of Informetrics, 13(4), 100979, 101544, 2024)</span>",
+  "DOI": "10.1016/j.joi.2019.100979"
+ },
+ {
+  "id": "r29",
+  "author": [
+   {
+    "family": "Arts",
+    "given": "S."
+   },
+   {
+    "family": "Hou",
+    "given": "J."
+   },
+   {
+    "family": "Gomez",
+    "given": "J. C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Natural language processing to identify the creation and impact of new technologies in patent text: Code, data, and new measures</span>",
+  "container-title": "<span class=\"nocase\">Research Policy</span>",
+  "volume": "50",
+  "issue": "2",
+  "page": "104144",
+  "DOI": "10.1016/j.respol.2020.104144"
+ },
+ {
+  "id": "r30",
+  "author": [
+   {
+    "family": "Zhao",
+    "given": "Y."
+   },
+   {
+    "family": "Zhang",
+    "given": "C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">A review on the novelty measurements of academic papers</span>",
+  "container-title": "<span class=\"nocase\">Scientometrics</span>",
+  "volume": "130",
+  "issue": "2",
+  "page": "727–753",
+  "DOI": "10.1007/s11192-025-05234-0"
+ },
+ {
+  "id": "r31",
+  "author": [
+   {
+    "family": "Wang",
+    "given": "D."
+   },
+   {
+    "family": "Song",
+    "given": "C."
+   },
+   {
+    "family": "Barabási",
+    "given": "A.-L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Quantifying long-term scientific impact</span>",
+  "container-title": "<span class=\"nocase\">Science</span>",
+  "volume": "342",
+  "issue": "6154",
+  "page": "127–132",
+  "DOI": "10.1126/science.1237825"
+ },
+ {
+  "id": "r32",
+  "author": [
+   {
+    "family": "Wang",
+    "given": "J."
+   },
+   {
+    "family": "Mei",
+    "given": "Y."
+   },
+   {
+    "family": "Hicks",
+    "given": "D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Comment on \"Quantifying long-term scientific impact\"</span>",
+  "container-title": "<span class=\"nocase\">Science</span>",
+  "volume": "345",
+  "issue": "6193",
+  "page": "149",
+  "DOI": "10.1126/science.1248770"
+ },
+ {
+  "id": "r33",
+  "author": [
+   {
+    "family": "van Raan",
+    "given": "A. F. J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Sleeping Beauties in science</span>",
+  "container-title": "<span class=\"nocase\">Scientometrics</span>",
+  "volume": "59",
+  "issue": "3",
+  "page": "467–472",
+  "DOI": "10.1023/B:SCIE.0000018543.82441.f1"
+ },
+ {
+  "id": "r34",
+  "author": [
+   {
+    "family": "Ke",
+    "given": "Q."
+   },
+   {
+    "family": "Ferrara",
+    "given": "E."
+   },
+   {
+    "family": "Radicchi",
+    "given": "F."
+   },
+   {
+    "family": "Flammini",
+    "given": "A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">Defining and identifying Sleeping Beauties in science</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the National Academy of Sciences, 112(24)</span>",
+  "page": "7426–7431",
+  "DOI": "10.1073/pnas.1424329112"
+ },
+ {
+  "id": "r35",
+  "author": [
+   {
+    "family": "Small",
+    "given": "H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1973
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Co-citation in the scientific literature: A new measure of the relationship between two documents</span>",
+  "container-title": "<span class=\"nocase\">Journal of the American Society for Information Science</span>",
+  "volume": "24",
+  "issue": "4",
+  "page": "265–269",
+  "DOI": "10.1002/asi.4630240406"
+ },
+ {
+  "id": "r36",
+  "author": [
+   {
+    "family": "van Eck",
+    "given": "N. J."
+   },
+   {
+    "family": "Waltman",
+    "given": "L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Software survey: VOSviewer, a computer program for bibliometric mapping</span>",
+  "container-title": "<span class=\"nocase\">Scientometrics</span>",
+  "volume": "84",
+  "issue": "2",
+  "page": "523–538",
+  "DOI": "10.1007/s11192-009-0146-3"
+ },
+ {
+  "id": "r37",
+  "author": [
+   {
+    "family": "Boyack",
+    "given": "K. W."
+   },
+   {
+    "family": "Klavans",
+    "given": "R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Co-citation analysis, bibliographic coupling, and direct citation: Which citation approach represents the research front most accurately?</span>",
+  "container-title": "<span class=\"nocase\">Journal of the American Society for Information Science and Technology</span>",
+  "volume": "61",
+  "issue": "12",
+  "page": "2389–2404",
+  "DOI": "10.1002/asi.21419"
+ },
+ {
+  "id": "r38",
+  "author": [
+   {
+    "family": "Cohan",
+    "given": "A."
+   },
+   {
+    "family": "Feldman",
+    "given": "S."
+   },
+   {
+    "family": "Beltagy",
+    "given": "I."
+   },
+   {
+    "family": "Downey",
+    "given": "D."
+   },
+   {
+    "family": "Weld",
+    "given": "D. S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">SPECTER: Document-level representation learning using citation-informed transformers</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics (ACL 2020)</span>",
+  "page": "2270–2282",
+  "DOI": "10.18653/v1/2020.acl-main.207"
+ },
+ {
+  "id": "r39",
+  "author": [
+   {
+    "family": "Ostendorff",
+    "given": "M."
+   },
+   {
+    "family": "Rethmeier",
+    "given": "N."
+   },
+   {
+    "family": "Augenstein",
+    "given": "I."
+   },
+   {
+    "family": "Gipp",
+    "given": "B."
+   },
+   {
+    "family": "Rehm",
+    "given": "G."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">Neighborhood contrastive learning for scientific document representations with citation embeddings</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing (EMNLP 2022)</span>",
+  "page": "11670–11688",
+  "DOI": "10.18653/v1/2022.emnlp-main.802"
+ },
+ {
+  "id": "r40",
+  "author": [
+   {
+    "family": "Tshitoyan",
+    "given": "V."
+   },
+   {
+    "family": "Dagdelen",
+    "given": "J."
+   },
+   {
+    "family": "Weston",
+    "given": "L."
+   },
+   {
+    "family": "Dunn",
+    "given": "A."
+   },
+   {
+    "family": "Rong",
+    "given": "Z."
+   },
+   {
+    "family": "Kononova",
+    "given": "O."
+   },
+   {
+    "family": "Persson",
+    "given": "K. A."
+   },
+   {
+    "family": "Ceder",
+    "given": "G."
+   },
+   {
+    "family": "Jain",
+    "given": "A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Unsupervised word embeddings capture latent knowledge from materials science literature</span>",
+  "container-title": "<span class=\"nocase\">Nature</span>",
+  "volume": "571",
+  "issue": "7763",
+  "page": "95–98",
+  "DOI": "10.1038/s41586-019-1335-8"
+ },
+ {
+  "id": "r41",
+  "author": [
+   {
+    "family": "Xie",
+    "given": "Q."
+   },
+   {
+    "family": "Waltman",
+    "given": "L."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">A comparison of citation-based clustering and topic modeling for science mapping</span>",
+  "container-title": "<span class=\"nocase\">Scientometrics</span>",
+  "volume": "130",
+  "issue": "5",
+  "page": "2497–2522",
+  "DOI": "10.1007/s11192-025-05324-z"
+ },
+ {
+  "id": "r42",
+  "author": [
+   {
+    "family": "Constantino",
+    "given": "I."
+   },
+   {
+    "family": "Kojaku",
+    "given": "S."
+   },
+   {
+    "family": "Fortunato",
+    "given": "S."
+   },
+   {
+    "family": "Ahn",
+    "given": "Y.-Y."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Representing the disciplinary structure of physics: A comparative evaluation of graph and text embedding methods</span>",
+  "container-title": "<span class=\"nocase\">Quantitative Science Studies</span>",
+  "volume": "6",
+  "page": "263–280",
+  "DOI": "10.1162/qss_a_00349"
+ },
+ {
+  "id": "r43",
+  "author": [
+   {
+    "family": "Zheng",
+    "given": "L."
+   },
+   {
+    "family": "Chiang",
+    "given": "W.-L."
+   },
+   {
+    "family": "Sheng",
+    "given": "Y."
+   },
+   {
+    "family": "Zhuang",
+    "given": "S."
+   },
+   {
+    "family": "Wu",
+    "given": "Z."
+   },
+   {
+    "family": "Zhuang",
+    "given": "Y."
+   },
+   {
+    "family": "Lin",
+    "given": "Z."
+   },
+   {
+    "family": "Li",
+    "given": "Z."
+   },
+   {
+    "family": "Li",
+    "given": "D."
+   },
+   {
+    "family": "Xing",
+    "given": "E. P."
+   },
+   {
+    "family": "Zhang",
+    "given": "H."
+   },
+   {
+    "family": "Gonzalez",
+    "given": "J. E."
+   },
+   {
+    "family": "Stoica",
+    "given": "I."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena</span>",
+  "container-title": "<span class=\"nocase\">Advances in Neural Information Processing Systems 36 (NeurIPS 2023), Datasets and Benchmarks Track</span>",
+  "URL": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html"
+ },
+ {
+  "id": "r44",
+  "author": [
+   {
+    "family": "Wang",
+    "given": "P."
+   },
+   {
+    "family": "Li",
+    "given": "L."
+   },
+   {
+    "family": "Chen",
+    "given": "L."
+   },
+   {
+    "family": "Cai",
+    "given": "Z."
+   },
+   {
+    "family": "Zhu",
+    "given": "D."
+   },
+   {
+    "family": "Lin",
+    "given": "B."
+   },
+   {
+    "family": "Cao",
+    "given": "Y."
+   },
+   {
+    "family": "Kong",
+    "given": "L."
+   },
+   {
+    "family": "Liu",
+    "given": "Q."
+   },
+   {
+    "family": "Liu",
+    "given": "T."
+   },
+   {
+    "family": "Sui",
+    "given": "Z."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">Large language models are not fair evaluators</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), ACL 2024</span>",
+  "URL": "https://aclanthology.org/2024.acl-long.511/"
+ },
+ {
+  "id": "r45",
+  "author": [
+   {
+    "family": "Bavaresco",
+    "given": "A."
+   },
+   {
+    "family": "Bernardi",
+    "given": "R."
+   },
+   {
+    "family": "Bertolazzi",
+    "given": "L."
+   },
+   {
+    "family": "Elliott",
+    "given": "D."
+   },
+   {
+    "family": "Fernández",
+    "given": "R."
+   },
+   {
+    "family": "Gatt",
+    "given": "A."
+   },
+   {
+    "family": "Ghaleb",
+    "given": "E."
+   },
+   {
+    "family": "Giulianelli",
+    "given": "M."
+   },
+   {
+    "family": "Hanna",
+    "given": "M."
+   },
+   {
+    "family": "Koller",
+    "given": "A."
+   },
+   {
+    "family": "Martins",
+    "given": "A."
+   },
+   {
+    "family": "Mondorf",
+    "given": "P."
+   },
+   {
+    "family": "Neplenbroek",
+    "given": "V."
+   },
+   {
+    "family": "Pezzelle",
+    "given": "S."
+   },
+   {
+    "family": "Plank",
+    "given": "B."
+   },
+   {
+    "family": "Schlangen",
+    "given": "D."
+   },
+   {
+    "family": "Suglia",
+    "given": "A."
+   },
+   {
+    "family": "Surikuchi",
+    "given": "A. K."
+   },
+   {
+    "family": "Takmaz",
+    "given": "E."
+   },
+   {
+    "family": "Testoni",
+    "given": "A."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">LLMs instead of human judges? A large scale empirical study across 20 NLP evaluation tasks</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers), ACL 2025</span>",
+  "page": "238–255",
+  "DOI": "10.18653/v1/2025.acl-short.20"
+ },
+ {
+  "id": "r46",
+  "author": [
+   {
+    "family": "Thelwall",
+    "given": "M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Can ChatGPT evaluate research quality?</span>",
+  "container-title": "<span class=\"nocase\">Journal of Data and Information Science</span>",
+  "volume": "9",
+  "issue": "2",
+  "page": "1–21",
+  "DOI": "10.2478/jdis-2024-0013"
+ },
+ {
+  "id": "r47",
+  "author": [
+   {
+    "family": "Liang",
+    "given": "W."
+   },
+   {
+    "family": "Zhang",
+    "given": "Y."
+   },
+   {
+    "family": "Cao",
+    "given": "H."
+   },
+   {
+    "family": "Wang",
+    "given": "B."
+   },
+   {
+    "family": "Ding",
+    "given": "D. Y."
+   },
+   {
+    "family": "Yang",
+    "given": "X."
+   },
+   {
+    "family": "Vodrahalli",
+    "given": "K."
+   },
+   {
+    "family": "He",
+    "given": "S."
+   },
+   {
+    "family": "Smith",
+    "given": "D. S."
+   },
+   {
+    "family": "Yin",
+    "given": "Y."
+   },
+   {
+    "family": "McFarland",
+    "given": "D. A."
+   },
+   {
+    "family": "Zou",
+    "given": "J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Can large language models provide useful feedback on research papers? A large-scale empirical analysis</span>",
+  "container-title": "<span class=\"nocase\">NEJM AI</span>",
+  "volume": "1",
+  "issue": "8",
+  "DOI": "10.1056/AIoa2400196"
+ },
+ {
+  "id": "r48",
+  "author": [
+   {
+    "family": "Gilardi",
+    "given": "F."
+   },
+   {
+    "family": "Alizadeh",
+    "given": "M."
+   },
+   {
+    "family": "Kubli",
+    "given": "M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">ChatGPT outperforms crowd workers for text-annotation tasks</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the National Academy of Sciences of the United States of America, 120(30), e2305016120</span>",
+  "DOI": "10.1073/pnas.2305016120"
+ },
+ {
+  "id": "r49",
+  "author": [
+   {
+    "family": "Ziems",
+    "given": "C."
+   },
+   {
+    "family": "Held",
+    "given": "W."
+   },
+   {
+    "family": "Shaikh",
+    "given": "O."
+   },
+   {
+    "family": "Chen",
+    "given": "J."
+   },
+   {
+    "family": "Zhang",
+    "given": "Z."
+   },
+   {
+    "family": "Yang",
+    "given": "D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Can large language models transform computational social science?</span>",
+  "container-title": "<span class=\"nocase\">Computational Linguistics</span>",
+  "volume": "50",
+  "issue": "1",
+  "page": "237–291",
+  "URL": "https://aclanthology.org/2024.cl-1.8/"
+ },
+ {
+  "id": "r50",
+  "author": [
+   {
+    "family": "Carlini",
+    "given": "N."
+   },
+   {
+    "family": "Ippolito",
+    "given": "D."
+   },
+   {
+    "family": "Jagielski",
+    "given": "M."
+   },
+   {
+    "family": "Lee",
+    "given": "K."
+   },
+   {
+    "family": "Tramèr",
+    "given": "F."
+   },
+   {
+    "family": "Zhang",
+    "given": "C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">Quantifying memorization across neural language models</span>",
+  "container-title": "<span class=\"nocase\">International Conference on Learning Representations (ICLR 2023)</span>",
+  "URL": "https://openreview.net/forum?id=TatRHT_1cK"
+ },
+ {
+  "id": "r51",
+  "author": [
+   {
+    "family": "Kandpal",
+    "given": "N."
+   },
+   {
+    "family": "Deng",
+    "given": "H."
+   },
+   {
+    "family": "Roberts",
+    "given": "A."
+   },
+   {
+    "family": "Wallace",
+    "given": "E."
+   },
+   {
+    "family": "Raffel",
+    "given": "C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">Large language models struggle to learn long-tail knowledge</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the 40th International Conference on Machine Learning (ICML 2023), PMLR 202</span>",
+  "page": "15696–15707",
+  "URL": "https://proceedings.mlr.press/v202/kandpal23a.html"
+ },
+ {
+  "id": "r52",
+  "author": [
+   {
+    "family": "Mallen",
+    "given": "A."
+   },
+   {
+    "family": "Asai",
+    "given": "A."
+   },
+   {
+    "family": "Zhong",
+    "given": "V."
+   },
+   {
+    "family": "Das",
+    "given": "R."
+   },
+   {
+    "family": "Khashabi",
+    "given": "D."
+   },
+   {
+    "family": "Hajishirzi",
+    "given": "H."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">When not to trust language models: Investigating effectiveness of parametric and non-parametric memories</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), ACL 2023</span>",
+  "page": "9802–9822",
+  "DOI": "10.18653/v1/2023.acl-long.546"
+ },
+ {
+  "id": "r53",
+  "author": [
+   {
+    "family": "Ratner",
+    "given": "A."
+   },
+   {
+    "family": "Bach",
+    "given": "S. H."
+   },
+   {
+    "family": "Ehrenberg",
+    "given": "H."
+   },
+   {
+    "family": "Fries",
+    "given": "J."
+   },
+   {
+    "family": "Wu",
+    "given": "S."
+   },
+   {
+    "family": "Ré",
+    "given": "C."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">Snorkel: Rapid training data creation with weak supervision</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the VLDB Endowment, 11(3)</span>",
+  "page": "269–282",
+  "DOI": "10.14778/3157794.3157797"
+ },
+ {
+  "id": "r54",
+  "author": [
+   {
+    "family": "Reidsma",
+    "given": "D."
+   },
+   {
+    "family": "Carletta",
+    "given": "J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Reliability measurement without limits</span>",
+  "container-title": "<span class=\"nocase\">Computational Linguistics</span>",
+  "volume": "34",
+  "issue": "3",
+  "page": "319–326",
+  "URL": "https://aclanthology.org/J08-3001/"
+ },
+ {
+  "id": "r55",
+  "author": [
+   {
+    "family": "Teufel",
+    "given": "S."
+   },
+   {
+    "family": "Siddharthan",
+    "given": "A."
+   },
+   {
+    "family": "Tidhar",
+    "given": "D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">Automatic classification of citation function</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the 2006 Conference on Empirical Methods in Natural Language Processing, EMNLP 2006</span>",
+  "page": "103–110",
+  "URL": "https://aclanthology.org/W06-1613/"
+ },
+ {
+  "id": "r56",
+  "author": [
+   {
+    "family": "Valenzuela",
+    "given": "M."
+   },
+   {
+    "family": "Ha",
+    "given": "P."
+   },
+   {
+    "family": "Etzioni",
+    "given": "O."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">Identifying meaningful citations</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the AAAI-15 Workshop on Scholarly Big Data</span>",
+  "page": "21–26",
+  "URL": "https://aaai.org/papers/ws1501-15-10185/"
+ },
+ {
+  "id": "r57",
+  "author": [
+   {
+    "family": "Cohan",
+    "given": "A."
+   },
+   {
+    "family": "Ammar",
+    "given": "W."
+   },
+   {
+    "family": "van Zuylen",
+    "given": "M."
+   },
+   {
+    "family": "Cady",
+    "given": "F."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "type": "paper-conference",
+  "title": "<span class=\"nocase\">Structural scaffolds for citation intent classification in scientific publications</span>",
+  "container-title": "<span class=\"nocase\">Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL-HLT 2019</span>",
+  "page": "3586–3596",
+  "DOI": "10.18653/v1/N19-1361"
+ },
+ {
+  "id": "r58",
+  "author": [
+   {
+    "family": "Jurgens",
+    "given": "D."
+   },
+   {
+    "family": "Kumar",
+    "given": "S."
+   },
+   {
+    "family": "Hoover",
+    "given": "R."
+   },
+   {
+    "family": "McFarland",
+    "given": "D."
+   },
+   {
+    "family": "Jurafsky",
+    "given": "D."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "type": "article-journal",
+  "title": "<span class=\"nocase\">Measuring the evolution of a scientific field through citation frames</span>",
+  "container-title": "<span class=\"nocase\">Transactions of the Association for Computational Linguistics</span>",
+  "volume": "6",
+  "page": "391–406",
+  "DOI": "10.1162/tacl_a_00028"
+ },
+ {
+  "id": "r59",
+  "author": [
+   {
+    "family": "Kinney",
+    "given": "R."
+   },
+   {
+    "family": "Anastasiades",
+    "given": "C."
+   },
+   {
+    "family": "Authur",
+    "given": "R."
+   },
+   {
+    "family": "Beltagy",
+    "given": "I."
+   },
+   {
+    "family": "Bragg",
+    "given": "J."
+   },
+   {
+    "family": "Buraczynski",
+    "given": "A."
+   },
+   {
+    "family": "Cachola",
+    "given": "I."
+   },
+   {
+    "family": "Candra",
+    "given": "S."
+   },
+   {
+    "family": "Chandrasekhar",
+    "given": "Y."
+   },
+   {
+    "family": "Cohan",
+    "given": "A."
+   },
+   {
+    "family": "Crawford",
+    "given": "M."
+   },
+   {
+    "family": "Downey",
+    "given": "D."
+   },
+   {
+    "family": "Dunkelberger",
+    "given": "J."
+   },
+   {
+    "family": "Etzioni",
+    "given": "O."
+   },
+   {
+    "family": "Evans",
+    "given": "R."
+   },
+   {
+    "family": "Feldman",
+    "given": "S."
+   },
+   {
+    "family": "Gorney",
+    "given": "J."
+   },
+   {
+    "family": "Graham",
+    "given": "D."
+   },
+   {
+    "family": "Hu",
+    "given": "F."
+   },
+   {
+    "family": "Huff",
+    "given": "R."
+   },
+   {
+    "family": "King",
+    "given": "D."
+   },
+   {
+    "family": "Kohlmeier",
+    "given": "S."
+   },
+   {
+    "family": "Kuehl",
+    "given": "B."
+   },
+   {
+    "family": "Langan",
+    "given": "M."
+   },
+   {
+    "family": "Lin",
+    "given": "D."
+   },
+   {
+    "family": "Liu",
+    "given": "H."
+   },
+   {
+    "family": "Lo",
+    "given": "K."
+   },
+   {
+    "family": "Lochner",
+    "given": "J."
+   },
+   {
+    "family": "MacMillan",
+    "given": "K."
+   },
+   {
+    "family": "Murray",
+    "given": "T."
+   },
+   {
+    "family": "Newell",
+    "given": "C."
+   },
+   {
+    "family": "Rao",
+    "given": "S."
+   },
+   {
+    "family": "Rohatgi",
+    "given": "S."
+   },
+   {
+    "family": "Sayre",
+    "given": "P."
+   },
+   {
+    "family": "Shen",
+    "given": "Z."
+   },
+   {
+    "family": "Singh",
+    "given": "A."
+   },
+   {
+    "family": "Soldaini",
+    "given": "L."
+   },
+   {
+    "family": "Subramanian",
+    "given": "S."
+   },
+   {
+    "family": "Tanaka",
+    "given": "A."
+   },
+   {
+    "family": "Wade",
+    "given": "A. D."
+   },
+   {
+    "family": "Wagner",
+    "given": "L."
+   },
+   {
+    "family": "Wang",
+    "given": "L. L."
+   },
+   {
+    "family": "Wilhelm",
+    "given": "C."
+   },
+   {
+    "family": "Wu",
+    "given": "C."
+   },
+   {
+    "family": "Yang",
+    "given": "J."
+   },
+   {
+    "family": "Zamarron",
+    "given": "A."
+   },
+   {
+    "family": "Van Zuylen",
+    "given": "M."
+   },
+   {
+    "family": "Weld",
+    "given": "D. S."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "type": "article",
+  "title": "<span class=\"nocase\">The Semantic Scholar open data platform</span>",
+  "publisher": "arXiv",
+  "DOI": "10.48550/arXiv.2301.10140"
+ },
+ {
+  "id": "r60",
+  "author": [
+   {
+    "family": "Priem",
+    "given": "J."
+   },
+   {
+    "family": "Piwowar",
+    "given": "H."
+   },
+   {
+    "family": "Orr",
+    "given": "R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "type": "article",
+  "title": "<span class=\"nocase\">OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts</span>",
+  "publisher": "arXiv",
+  "DOI": "10.48550/arXiv.2205.01833"
+ },
+ {
+  "id": "r61",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Small",
+    "given": "H."
+   },
+   {
+    "family": "Boyack",
+    "given": "K. W."
+   },
+   {
+    "family": "Klavans",
+    "given": "R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "title": "<span class=\"nocase\">Identifying emerging topics in science and technology</span>",
+  "container-title": "<span class=\"nocase\">Research Policy</span>",
+  "volume": "43",
+  "issue": "8",
+  "page": "1450–1467",
+  "DOI": "10.1016/j.respol.2014.02.005"
+ },
+ {
+  "id": "r62",
+  "type": "article-journal",
+  "author": [
+   {
+    "family": "Rotolo",
+    "given": "D."
+   },
+   {
+    "family": "Hicks",
+    "given": "D."
+   },
+   {
+    "family": "Martin",
+    "given": "B. R."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "title": "<span class=\"nocase\">What is an emerging technology?</span>",
+  "container-title": "<span class=\"nocase\">Research Policy</span>",
+  "volume": "44",
+  "issue": "10",
+  "page": "1827–1843",
+  "DOI": "10.1016/j.respol.2015.06.006"
+ }
+]
