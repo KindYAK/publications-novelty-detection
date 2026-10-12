@@ -1,0 +1,6 @@
+*.typ
+esm_blocks.md
+esm_repro_note.md
+figures/*.png
+Who_Started_the_Wave_Scientometrics.pdf
+_check_*
