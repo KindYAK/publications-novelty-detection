@@ -73,7 +73,8 @@ def main():
                     cols["prior_nov"][ti] = float(1 - np.partition(sb, -5)[-5:].mean())
                 if after.sum() >= KA:
                     sa = s[after]
-                    ka_idx = np.argpartition(-sa, KA)[:KA]
+                    # exactly KA later anchors: take them all (argpartition needs kth < len)
+                    ka_idx = np.argpartition(-sa, KA)[:KA] if len(sa) > KA else np.arange(len(sa))
                     cols["after_density"][ti] = float(sa[ka_idx].mean())
                     cols["after_cit"][ti] = float(la[after][ka_idx].mean())
         for c, v in cols.items():
