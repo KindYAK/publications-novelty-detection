@@ -906,9 +906,11 @@
   "windows": [
    {
     "W_years": 1,
+    "horizon_date": "2025-03-12",
     "n": 140,
     "n_earth": 96,
     "n_popular": 44,
+    "n_gold_in_partial_boundary_year": 0,
     "n_dropped": 0,
     "n_dropped_window_not_observable": 0,
     "n_dropped_fewer_than_m_anchors_in_window": 0,
@@ -934,15 +936,15 @@
     "anchors_in_window_p10": 417.9,
     "median_year": 2019,
     "raw_median_earth": 0.5805,
-    "raw_median_popular": 0.5491,
-    "horizon_date": "2025-03-12",
-    "n_gold_in_partial_boundary_year": 0
+    "raw_median_popular": 0.5491
    },
    {
     "W_years": 2,
+    "horizon_date": "2024-03-12",
     "n": 139,
     "n_earth": 95,
     "n_popular": 44,
+    "n_gold_in_partial_boundary_year": 0,
     "n_dropped": 1,
     "n_dropped_window_not_observable": 1,
     "n_dropped_fewer_than_m_anchors_in_window": 0,
@@ -968,15 +970,15 @@
     "anchors_in_window_p10": 1065.8,
     "median_year": 2019,
     "raw_median_earth": 0.6221,
-    "raw_median_popular": 0.5824,
-    "horizon_date": "2024-03-12",
-    "n_gold_in_partial_boundary_year": 0
+    "raw_median_popular": 0.5824
    },
    {
     "W_years": 3,
+    "horizon_date": "2023-03-12",
     "n": 123,
     "n_earth": 80,
     "n_popular": 43,
+    "n_gold_in_partial_boundary_year": 3,
     "n_dropped": 17,
     "n_dropped_window_not_observable": 17,
     "n_dropped_fewer_than_m_anchors_in_window": 0,
@@ -1002,15 +1004,15 @@
     "anchors_in_window_p10": 1907.0,
     "median_year": 2019,
     "raw_median_earth": 0.6307,
-    "raw_median_popular": 0.6077,
-    "horizon_date": "2023-03-12",
-    "n_gold_in_partial_boundary_year": 3
+    "raw_median_popular": 0.6077
    },
    {
     "W_years": 5,
+    "horizon_date": "2021-03-12",
     "n": 91,
     "n_earth": 50,
     "n_popular": 41,
+    "n_gold_in_partial_boundary_year": 2,
     "n_dropped": 49,
     "n_dropped_window_not_observable": 49,
     "n_dropped_fewer_than_m_anchors_in_window": 0,
@@ -1036,9 +1038,7 @@
     "anchors_in_window_p10": 3266.0,
     "median_year": 2018,
     "raw_median_earth": 0.6361,
-    "raw_median_popular": 0.6198,
-    "horizon_date": "2021-03-12",
-    "n_gold_in_partial_boundary_year": 2
+    "raw_median_popular": 0.6198
    }
   ],
   "anchor_sensitivity": [
