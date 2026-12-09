@@ -64,5 +64,16 @@ Thumbs.db
 .DS_Store
 nul
 
-# generated public release repo (its own git repo; rebuild with paper/make_repo.py)
+# generated public release repo (its own git repo)
 experiments/exp016_fourclass/paper/repo/
+
+# Local caches and intermediate data, rebuilt by the scripts next to them
+experiments/exp005_summary_anomaly/chunked/
+experiments/exp005_summary_anomaly/embeddings/
+experiments/exp005_summary_anomaly/idealists/
+experiments/exp005_summary_anomaly/idealists_comprehensive/
+experiments/exp005_summary_anomaly/summaries/
+experiments/exp016_fourclass/paper/emb_cache/
+experiments/exp016_fourclass/paper/centrality_controls.parquet
+experiments/exp016_fourclass/paper/citation_frames_open.parquet
+.gradio/
