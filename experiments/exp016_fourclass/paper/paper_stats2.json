@@ -88,25 +88,6 @@
   "resource": 17
  },
  "negative_genre_listing": {
-  "resource": [
-   "Albumentations: fast and flexible image augmentations",
-   "BERTScore: Evaluating Text Generation with BERT",
-   "Benchmarking Deep Reinforcement Learning for Continuous Cont",
-   "Dota 2 with Large Scale Deep Reinforcement Learning",
-   "EMNIST: an extension of MNIST to handwritten letters",
-   "Fashion-MNIST: a Novel Image Dataset for Benchmarking Machin",
-   "GLUE: A Multi-Task Benchmark and Analysis Platform for Natur",
-   "HuggingFace's Transformers: State-of-the-art Natural Languag",
-   "Know What You Don't Know: Unanswerable Questions for SQuAD",
-   "On the Opportunities and Risks of Foundation Models",
-   "OpenAI Gym",
-   "PyTorch: An Imperative Style, High-Performance Deep Learning",
-   "SQuAD: 100,000+ Questions for Machine Comprehension of Text",
-   "SuperGLUE: A Stickier Benchmark for General-Purpose Language",
-   "TensorFlow: Large-Scale Machine Learning on Heterogeneous Di",
-   "XGBoost: A Scalable Tree Boosting System",
-   "XNLI: Evaluating Cross-lingual Sentence Representations"
-  ],
   "method-variant": [
    "A Call for Clarity in Reporting BLEU Scores",
    "A ConvNet for the 2020s",
@@ -135,19 +116,28 @@
    "Squeeze-and-Excitation Networks",
    "YOLOv4: Optimal Speed and Accuracy of Object Detection",
    "mT5: A massively multilingual pre-trained text-to-text trans"
+  ],
+  "resource": [
+   "Albumentations: fast and flexible image augmentations",
+   "BERTScore: Evaluating Text Generation with BERT",
+   "Benchmarking Deep Reinforcement Learning for Continuous Cont",
+   "Dota 2 with Large Scale Deep Reinforcement Learning",
+   "EMNIST: an extension of MNIST to handwritten letters",
+   "Fashion-MNIST: a Novel Image Dataset for Benchmarking Machin",
+   "GLUE: A Multi-Task Benchmark and Analysis Platform for Natur",
+   "HuggingFace's Transformers: State-of-the-art Natural Languag",
+   "Know What You Don't Know: Unanswerable Questions for SQuAD",
+   "On the Opportunities and Risks of Foundation Models",
+   "OpenAI Gym",
+   "PyTorch: An Imperative Style, High-Performance Deep Learning",
+   "SQuAD: 100,000+ Questions for Machine Comprehension of Text",
+   "SuperGLUE: A Stickier Benchmark for General-Purpose Language",
+   "TensorFlow: Large-Scale Machine Learning on Heterogeneous Di",
+   "XGBoost: A Scalable Tree Boosting System",
+   "XNLI: Evaluating Cross-lingual Sentence Representations"
   ]
  },
  "genre_split": {
-  "resource": {
-   "n_neg": 17,
-   "after_density": 0.818,
-   "ci": [
-    0.704,
-    0.915
-   ],
-   "own_citations": 0.689,
-   "median_orig_neg": 0.516
-  },
   "method-variant": {
    "n_neg": 27,
    "after_density": 0.72,
@@ -157,6 +147,16 @@
    ],
    "own_citations": 0.601,
    "median_orig_neg": 0.732
+  },
+  "resource": {
+   "n_neg": 17,
+   "after_density": 0.818,
+   "ci": [
+    0.704,
+    0.915
+   ],
+   "own_citations": 0.689,
+   "median_orig_neg": 0.516
   },
   "all negatives": {
    "n_neg": 44,

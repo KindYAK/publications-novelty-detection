@@ -191,9 +191,9 @@ def main():
     out["negative_genre_counts"] = pd.Series(genre).value_counts().to_dict()
     out["negative_genre_listing"] = {gname: sorted(tmap.get(a, a)[:60] for a in neg.index
                                                    if genre[a] == gname)
-                                     for gname in set(genre.values())}
+                                     for gname in sorted(set(genre.values()))}
     gsplit = {}
-    for gname in set(genre.values()):
+    for gname in sorted(set(genre.values())):
         keep = [a for a in hi.index if hi.loc[a, "y"] == 1 or genre.get(a) == gname]
         sub = hi.loc[keep]
         a, lo, up = boot(sub["y"].values, sub["r_after_density"].values, 3)

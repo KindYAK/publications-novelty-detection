@@ -74,6 +74,8 @@ def main():
 
     miss = [a for a in ids if a not in out]
     print(f"resolved {len(out)}/{len(ids)}, missing: {miss}")
+    if not out:
+        raise SystemExit("nothing was fetched from the arXiv API; frames_meta.json is left as it is")
     (HERE / "frames_meta.json").write_text(json.dumps(out, indent=1))
     ex = pd.DataFrame([{"aidn": k, "first": v["surnames"][0] if v["surnames"] else None,
                         "n": v["n_authors"], "yr": v["year"], "title": v["title"][:60]}
