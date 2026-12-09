@@ -33,7 +33,7 @@
    "precision": null,
    "recall": null,
    "f1": null,
-   "note": "not testable: the standard needs citers, and a paper below the top decile rarely has enough framed mentions to qualify"
+   "note": "not testable: the pool of this standard was restricted at the outset to papers in the top citation decile of their field and year with at least fifty citations, so no paper below the impact threshold was scored"
   },
   "ordinary": {
    "support": 0,
@@ -41,7 +41,7 @@
    "precision": null,
    "recall": null,
    "f1": null,
-   "note": "not testable: the standard needs citers, and a paper below the top decile rarely has enough framed mentions to qualify"
+   "note": "not testable: the pool of this standard was restricted at the outset to papers in the top citation decile of their field and year with at least fifty citations, so no paper below the impact threshold was scored"
   }
  },
  "strata": {

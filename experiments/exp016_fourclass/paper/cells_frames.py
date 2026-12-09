@@ -78,8 +78,9 @@ def main():
         rec = {"support": int(yt.sum()), "predicted": int(yp.sum())}
         if yt.sum() == 0:
             rec.update({"precision": None, "recall": None, "f1": None,
-                        "note": "not testable: the standard needs citers, and a paper below the "
-                                "top decile rarely has enough framed mentions to qualify"})
+                        "note": "not testable: the pool of this standard was restricted at the outset "
+                                "to papers in the top citation decile of their field and year with at "
+                                "least fifty citations, so no paper below the impact threshold was scored"})
         else:
             rec.update({"precision": p, "recall": r, "f1": f})
         out["cells"][name] = rec
