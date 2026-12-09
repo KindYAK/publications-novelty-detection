@@ -103,7 +103,8 @@ def main():
                 aug[aid] = "POPULAR-DERIV"; added_pd += 1
     print(f"\n  [re-labeling, CONCORDANT only] added {added_eq} clear earth-quakers + {added_pd} clear popular")
     aug_res = evaluate(df, aug, "AUGMENTED GOLD (+ blind доразметка labels)")
-    json.dump({"base": base_res, "augmented": aug_res}, open(HERE / "metrics4.json", "w"), indent=2)
+    json.dump({"config": {"impact_threshold": HI, "originator_threshold": THR},
+               "base": base_res, "augmented": aug_res}, open(HERE / "metrics4.json", "w"), indent=2)
     print("\nsaved metrics4.json")
 
 
