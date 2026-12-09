@@ -8,7 +8,11 @@
    400
   ],
   "ref_per_field_year": 400,
-  "search": "exact, no approximation"
+  "search": "exact, no approximation",
+  "percentile": {
+   "full_index": "within publication year, fields pooled",
+   "full_index_field_year": "within field and year"
+  }
  },
  "n": 140,
  "n_pos": 96,
@@ -92,6 +96,72 @@
     "p_one_sided": 0.5955
    },
    "spearman_vs_anchor": 0.866
+  }
+ },
+ "full_index_field_year": {
+  "m=20": {
+   "auc": 0.695,
+   "ci": [
+    0.595,
+    0.784
+   ],
+   "n": 140,
+   "delta_vs_anchor": {
+    "delta": -0.063,
+    "ci": [
+     -0.122,
+     -0.006
+    ],
+    "p_one_sided": 0.9832
+   }
+  },
+  "m=100": {
+   "auc": 0.748,
+   "ci": [
+    0.659,
+    0.833
+   ],
+   "n": 140,
+   "delta_vs_anchor": {
+    "delta": -0.01,
+    "ci": [
+     -0.039,
+     0.019
+    ],
+    "p_one_sided": 0.7472
+   }
+  },
+  "m=200": {
+   "auc": 0.765,
+   "ci": [
+    0.681,
+    0.845
+   ],
+   "n": 140,
+   "delta_vs_anchor": {
+    "delta": 0.007,
+    "ci": [
+     -0.019,
+     0.033
+    ],
+    "p_one_sided": 0.3013
+   }
+  },
+  "m=400": {
+   "auc": 0.77,
+   "ci": [
+    0.687,
+    0.849
+   ],
+   "n": 140,
+   "delta_vs_anchor": {
+    "delta": 0.012,
+    "ci": [
+     -0.016,
+     0.042
+    ],
+    "p_one_sided": 0.1963
+   }
   }
  },
  "anchor_coverage_pct": 0.1333

@@ -10,6 +10,11 @@ whether the main-contrast AUC improves.
 An exact search is affordable here because only the evaluated papers need scoring: the 140 contrast
 papers plus a reference sample per field-year used to turn the raw statistic into a percentile.
 
+The percentile is taken two ways. `full_index` ranks within publication year over the four fields
+pooled, which is the figure the manuscript quotes. `full_index_field_year` ranks within field and
+year, as the manuscript defines the normalisation of the axis itself. Both leave the conclusion
+where it is.
+
 Writes full_index_probe.json.
 """
 import json
@@ -116,15 +121,22 @@ def main():
     parts = []
     for topic, cat in CATS.items():
         print("field", cat, flush=True)
-        parts.append(field_scores(cat, gold, rng))
-    F = pd.concat(parts, ignore_index=True)
-    F = F.sort_values("ad_full_20", ascending=False).drop_duplicates("aidn")
+        f = field_scores(cat, gold, rng)
+        f["topic"] = topic
+        for m in MS:                                   # percentile within this field and year
+            f[f"r_fy_{m}"] = f.groupby("yr")[f"ad_full_{m}"].rank(pct=True)
+        parts.append(f)
+    A = pd.concat(parts, ignore_index=True)
+    F = A.sort_values("ad_full_20", ascending=False).drop_duplicates("aidn")
     keep = ["aidn"]
-    for m in MS:
+    for m in MS:                                       # percentile within year, fields pooled
         F[f"r_ad_full_{m}"] = F.groupby("yr")[f"ad_full_{m}"].rank(pct=True)
         keep.append(f"r_ad_full_{m}")
 
     d = corp.merge(F[keep], on="aidn", how="left")
+    # for the field-year percentile, take the row of the field the corpus assigns the paper to
+    G = A.merge(corp[["aidn", "topic"]], on=["aidn", "topic"]).drop_duplicates("aidn")
+    d = d.merge(G[["aidn"] + [f"r_fy_{m}" for m in MS]], on="aidn", how="left")
     d = d.set_index("aidn")
     me = [a for a in earth if a in d.index]
     mp = [a for a in popd if a in d.index]
@@ -135,10 +147,12 @@ def main():
     y = hi["y"].values
     res = {"_what": "exact whole-field neighbourhood search vs the published 15,000-anchor sample",
            "config": {"neighbourhood_sizes": MS, "ref_per_field_year": REF_PER_YEAR,
-                      "search": "exact, no approximation"},
+                      "search": "exact, no approximation",
+                      "percentile": {"full_index": "within publication year, fields pooled",
+                                     "full_index_field_year": "within field and year"}},
            "n": int(len(hi)), "n_pos": int(y.sum()),
            "anchor_sample_published_m20": boot(y, hi["r_after_density"].values, seed=2),
-           "full_index": {}}
+           "full_index": {}, "full_index_field_year": {}}
     field_n = {"cs.CL": 72236, "cs.CV": 146136, "cs.LG": 161664, "cs.AI": 62471}
     med_n = float(np.median(list(field_n.values())))
     for m in MS:
@@ -151,6 +165,12 @@ def main():
         rec["spearman_vs_anchor"] = round(float(
             hi.loc[ok, [c, "r_after_density"]].corr(method="spearman").iloc[0, 1]), 3)
         res["full_index"][f"m={m}"] = rec
+        c2 = f"r_fy_{m}"
+        ok2 = hi[c2].notna()
+        rec2 = boot(y[ok2.values], hi.loc[ok2, c2].values)
+        rec2["delta_vs_anchor"] = paired(y[ok2.values], hi.loc[ok2, c2].values,
+                                         hi.loc[ok2, "r_after_density"].values)
+        res["full_index_field_year"][f"m={m}"] = rec2
     res["anchor_coverage_pct"] = round(100.0 * 20 / 15000, 4)
     (HERE / "full_index_probe.json").write_text(json.dumps(res, indent=1))
     print(json.dumps(res, indent=1))
