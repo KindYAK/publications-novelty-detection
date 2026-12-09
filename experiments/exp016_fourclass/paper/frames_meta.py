@@ -20,7 +20,7 @@ EXP16 = HERE.parent
 sys.path.insert(0, str(EXP16))
 from explore import load_gold, norm  # noqa: E402
 
-API = "http://export.arxiv.org/api/query"
+API = "https://export.arxiv.org/api/query"
 BATCH = 60
 
 

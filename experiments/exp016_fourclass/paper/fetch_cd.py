@@ -110,7 +110,7 @@ def main():
 
     done = {}
     if OUT.exists():
-        done = {r.aidn: r for r in pd.read_parquet(OUT).itertuples()}
+        done = {r.aidn: r for r in pd.read_parquet(OUT).itertuples(index=False)}
         print(f"  resuming: {len(done)} already fetched", flush=True)
 
     rows = []

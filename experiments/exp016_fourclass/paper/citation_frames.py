@@ -42,7 +42,7 @@ FT = ROOT / "data/processed/v3/fulltext"
 sys.path.insert(0, str(EXP16))
 from explore import load_gold, norm  # noqa: E402
 
-RG = shutil.which("rg") or "/opt/conda/bin/rg"
+RG = shutil.which("rg") or "rg"
 WORKERS = 40
 WIN = 320            # chars before a title match that should contain the reference-list entry head
 NEAR = 120           # a framing cue counts only if it lies this close to the citation marker
