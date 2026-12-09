@@ -26,6 +26,14 @@ def f3(x):
     return f"{float(x):.3f}"
 
 
+def f2(x):
+    return f"{float(x):.2f}"
+
+
+def i0(x):
+    return f"{int(x)}"
+
+
 CHECKS = [
     # file, json path, formatter, label
     ("paper_stats.json", "singles_hi_impact/after_density/auc", f3, "axis AUC"),
@@ -108,6 +116,89 @@ CHECKS = [
     ("examples.json", "ALBERT/axis", lambda x: f"{float(x):.2f}", "ALBERT axis"),
     ("examples.json", "EfficientNet/axis", lambda x: f"{float(x):.2f}", "EfficientNet axis"),
     ("examples.json", "OpenAI Gym/axis", lambda x: f"{float(x):.2f}", "OpenAI Gym axis"),
+    # ---- added December 2026: one route from every table of the submitted paper to a result file
+    ("paper_stats.json", "corpus/n", lambda x: f"{int(x):,}", "corpus size"),
+    ("cells_frames.json", "n", lambda x: f"{int(x):,}", "citation-frame contrast"),
+    ("paper_stats.json", "singles_hi_impact/originator axis v2/auc", f3, "O2 AUC"),
+    # Table 1
+    ("paper_stats2.json", "impact_threshold_citations_by_year/2016", i0, "Table 1 threshold 2016"),
+    ("paper_stats2.json", "impact_threshold_citations_by_year/2017", i0, "Table 1 threshold 2017"),
+    ("paper_stats2.json", "impact_threshold_citations_by_year/2018", i0, "Table 1 threshold 2018"),
+    # Table 3: paired differences, one-sided p, per-fold means
+    ("paper_stats2.json", "delta_auc/after_density − own citations/delta", f3, "axis minus citations"),
+    ("paper_stats2.json", "delta_auc/after_density − own citations/p_one_sided", f3,
+     "axis minus citations p"),
+    ("paper_stats2.json", "delta_auc/after_density − FULL-9 (pooled OOF)/delta", f3, "axis minus FULL-9"),
+    ("paper_stats2.json", "delta_auc/after_density − FULL-9 (pooled OOF)/p_one_sided", f3,
+     "axis minus FULL-9 p"),
+    ("paper_stats2.json", "delta_auc/after_density − PURE-4 (pooled OOF)/delta", f3, "axis minus PURE-4"),
+    ("paper_stats2.json", "delta_auc/O2 − after_density/delta", f3, "O2 minus axis"),
+    ("paper_stats2.json", "delta_auc/O2 − after_density/p_one_sided", f3, "O2 minus axis p"),
+    ("paper_stats2.json", "pooled_vs_perfold/after_density/mean_per_fold", f3, "axis per-fold mean"),
+    ("paper_stats2.json", "pooled_vs_perfold/FULL-9/mean_per_fold", f3, "FULL-9 per-fold mean"),
+    ("paper_stats2.json", "pooled_vs_perfold/PURE-4/mean_per_fold", f3, "PURE-4 per-fold mean"),
+    ("paper_stats2.json", "pooled_vs_perfold/own citations/mean_per_fold", f3, "citations per-fold mean"),
+    # Section 4.2 and Online Resource S6
+    ("paper_stats.json", "ablation_full9/per_feature/after_density/delta", f3, "leave-axis-out drop"),
+    ("paper_stats2.json", "max_statistic/null_free_max_ci/0", f3, "max-statistic lower"),
+    ("paper_stats2.json", "max_statistic/null_free_max_ci/1", f3, "max-statistic upper"),
+    ("paper_stats2.json", "contested/auc_without_contested", f3, "without contested"),
+    ("paper_stats2.json", "contested/n", i0, "without contested n"),
+    # Table 4
+    ("paper_stats.json", "per_field/0/v1", f3, "Table 4 cs.CL axis"),
+    ("paper_stats.json", "per_field/1/v1", f3, "Table 4 cs.CV axis"),
+    ("paper_stats.json", "per_field/2/v1", f3, "Table 4 cs.LG axis"),
+    # Table 5 and the text under it
+    ("control_before_after.json", "auc/after-density (within-year pct)/auc", f3, "forward density, fresh draw"),
+    ("control_before_after.json", "auc/before-density (within-year pct)/auc", f3, "backward density"),
+    ("control_before_after.json", "auc/after minus before (within-year pct)/auc", f3, "density difference"),
+    ("control_before_after.json", "auc/before-density (raw)/auc", f3, "backward density, raw"),
+    ("control_before_after.json", "corr_AD_BD", f2, "forward-backward correlation"),
+    ("control_before_after.json", "n_corr", lambda x: f"{int(x):,}", "papers scored both ways"),
+    ("paper_stats2.json", "genre_split/resource/after_density", f3, "against resources"),
+    ("paper_stats2.json", "genre_split/resource/own_citations", f3, "citations against resources"),
+    ("paper_stats2.json", "genre_split/method-variant/after_density", f3, "against method variants"),
+    ("paper_stats2.json", "genre_split/method-variant/own_citations", f3,
+     "citations against method variants"),
+    ("paper_stats2.json", "genre_split/positives median_orig", f3, "originator median"),
+    ("paper_stats2.json", "genre_split/method-variant/median_orig_neg", f3, "method-variant median"),
+    ("paper_stats2.json", "genre_split/resource/median_orig_neg", f3, "resource median"),
+    # Table 7, left column (the right column is pinned above)
+    ("../metrics4.json", "base/EARTH-QUAKER/P", f2, "Table 7 left CE precision"),
+    ("../metrics4.json", "base/EARTH-QUAKER/R", f2, "Table 7 left CE recall"),
+    ("../metrics4.json", "base/EARTH-QUAKER/F1", f2, "Table 7 left CE F1"),
+    ("../metrics4.json", "base/POPULAR-DERIV/P", f2, "Table 7 left PD precision"),
+    ("../metrics4.json", "base/POPULAR-DERIV/R", f2, "Table 7 left PD recall"),
+    ("../metrics4.json", "base/POPULAR-DERIV/F1", f2, "Table 7 left PD F1"),
+    ("../metrics4.json", "base/ORDINARY/R", f2, "Table 7 left ordinary recall"),
+    ("../metrics4.json", "base/ORDINARY/F1", f2, "Table 7 left ordinary F1"),
+    ("../metrics4.json", "base/FORGOTTEN-PION/P", f2, "Table 7 left FP precision"),
+    ("../metrics4.json", "base/FORGOTTEN-PION/F1", f2, "Table 7 left FP F1"),
+    # Table 8
+    ("baselines_text.json", "auc/r_kelly_forward/auc", f3, "Kelly forward"),
+    ("baselines_text.json", "auc/r_kelly_backward/auc", f3, "Kelly backward"),
+    ("baselines_text.json", "auc/r_kelly_ratio/auc", f3, "Kelly ratio"),
+    ("baselines_text.json", "auc/r_arts_new_terms/auc", f3, "Arts new terms"),
+    ("baselines_text.json", "auc/r_arts_reuse/auc", f3, "Arts reuse"),
+    ("baselines_text.json", "auc/r_arts_reuse_per_term/auc", f3, "Arts reuse per term"),
+    ("baselines_delta.json", "r_arts_reuse_per_term/p_one_sided", f3, "Arts reuse per term p"),
+    ("cd_score.json", "auc/with_references/DI5_nok/auc", f3, "disruption, five references"),
+    ("cd_score.json", "auc/with_references/after_density/auc", f3, "axis on the same 79"),
+    ("cd_score.json", "delta/with_references/DI1_nok/after_density_minus_this", f3,
+     "axis minus disruption"),
+    # Section 4.7: exact search
+    ("full_index_probe.json", "full_index/m=200/auc", f3, "exact search, m = 200"),
+    # Section 4.8 and Table S2
+    ("citation_frames_open.json", "pool", lambda x: f"{int(x):,}", "open pool"),
+    ("citation_frames_open.json", "n_fulltexts", lambda x: f"{int(x):,}", "full texts scanned"),
+    ("citation_frames_eval.json", "n_scored_papers_after_excluding_nominations",
+     lambda x: f"{int(x):,}", "papers with a score"),
+    ("citation_frames_eval.json", "D_attenuation/0/n", lambda x: f"{int(x):,}", "Table S2 n at 5"),
+    ("citation_frames_eval.json", "D_attenuation/0/auc", f3, "Table S2 axis at 5"),
+    ("citation_frames_eval.json", "D_attenuation/2/n", lambda x: f"{int(x):,}", "Table S2 n at 20"),
+    ("citation_frames_eval.json", "D_attenuation/2/auc", f3, "Table S2 axis at 20"),
+    # Section 5.3
+    ("paper_stats2.json", "underrated_placement/median_impact_pct", f3, "underrated median impact"),
 ]
 
 OPTIONAL = {"citation_frames.json", "citation_frames_open.json", "cells_frames.json"}
