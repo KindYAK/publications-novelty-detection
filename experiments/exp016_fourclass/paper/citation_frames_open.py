@@ -213,6 +213,7 @@ def main():
     agg.to_csv(HERE / "citation_frames_open_papers.csv")
 
     out = {"pool": int(len(pool_ids)), "indexable": int(kept), "shingles": int(len(idx)),
+           "n_fulltexts": int(len(files)), "n_citing_files": int(M["file"].nunique()),
            "n_links": int(len(M)), "n_cited_papers": int(M["aidn"].nunique()),
            "config": {"gram": GRAM, "per_title": PER_TITLE, "years": [YR_LO, YR_HI],
                       "min_cites": MIN_CITES, "cit_pct": CIT_PCT},

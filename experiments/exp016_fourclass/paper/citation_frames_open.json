@@ -2,6 +2,8 @@
  "pool": 14149,
  "indexable": 13370,
  "shingles": 36995,
+ "n_fulltexts": 442208,
+ "n_citing_files": 319567,
  "n_links": 2989195,
  "n_cited_papers": 13314,
  "config": {

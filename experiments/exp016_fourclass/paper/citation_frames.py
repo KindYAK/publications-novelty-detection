@@ -25,6 +25,7 @@ Writes citation_frames.json and citation_frames.parquet (one row per resolved me
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 from collections import Counter, defaultdict
@@ -41,7 +42,7 @@ FT = ROOT / "data/processed/v3/fulltext"
 sys.path.insert(0, str(EXP16))
 from explore import load_gold, norm  # noqa: E402
 
-RG = "/opt/conda/bin/rg"
+RG = shutil.which("rg") or "/opt/conda/bin/rg"
 WORKERS = 40
 WIN = 320            # chars before a title match that should contain the reference-list entry head
 NEAR = 120           # a framing cue counts only if it lies this close to the citation marker
@@ -344,6 +345,7 @@ def main():
     agg.to_csv(HERE / "citation_frames_papers.csv")
     (HERE / "citation_frames.json").write_text(json.dumps({
         "n_patterns": len(pats), "n_candidate_files": len(files),
+        "n_citing_files": int(M["file"].nunique()),
         "n_links": int(len(M)), "n_mentions": int(M["n_mentions"].sum()),
         "by_kind": {k: int(v) for k, v in M["kind"].value_counts().items()},
         "papers_with_frames": int((agg["framed"] > 0).sum())}, indent=1))
